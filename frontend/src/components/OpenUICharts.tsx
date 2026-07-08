@@ -10,14 +10,16 @@ import {
   Pie,
   PieChart,
   ResponsiveContainer,
+  Sector,
   Tooltip,
   XAxis,
   YAxis,
 } from "recharts";
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import type { ReactNode } from "react";
 import type { ResultRow, AvailableFields, RowValue } from "../types/api";
 import { buildChartTitle } from "../utils/chartLabels";
+import { FloatingRecordDetails } from "./FloatingRecordDetails";
 import "./ChartConfigurator.css";
 
 interface XYChartProps {
@@ -39,7 +41,7 @@ interface PieChartProps {
 interface ChartShellProps {
   title: string;
   valid: boolean;
-  children: (onSelectRow: ChartRowSelectHandler) => ReactNode;
+  children: (onSelectRow: ChartRowSelectHandler, selectedRowKey: string | null) => ReactNode;
   analyticsPanel?: ReactNode;
 }
 
@@ -75,6 +77,37 @@ const lineChartBlue = "#2563eb";
 // currency and percentage keywords removed; detailed record formatting removed.
 const maxAxisLabelLength = 18;
 
+function serializeRowForComparison(row: ResultRow | null | undefined): string {
+  if (row === null || row === undefined) {
+    return "";
+  }
+
+  if (Array.isArray(row)) {
+    return `[${row.map((item) => serializeRowForComparison(item)).join(",")}]`;
+  }
+
+  if (typeof row === "object") {
+    const entries = Object.entries(row as Record<string, unknown>).sort(([left], [right]) => left.localeCompare(right));
+    return `{${entries
+      .map(([key, value]) => `${JSON.stringify(key)}:${serializeRowForComparison(value as ResultRow | null | undefined)}`)
+      .join(",")}}`;
+  }
+
+  return JSON.stringify(row);
+}
+
+function areRowsEquivalent(left: ResultRow | null | undefined, right: ResultRow | null | undefined) {
+  return serializeRowForComparison(left) === serializeRowForComparison(right);
+}
+
+function getRowSelectionKey(row: ResultRow | null | undefined): string | null {
+  if (!row) {
+    return null;
+  }
+
+  return serializeRowForComparison(row);
+}
+
 function formatAxisLabel(value: unknown) {
   const label = String(value ?? "").trim();
 
@@ -99,7 +132,7 @@ export function OpenUIBarChart({ title, x, y, rows, availableFields }: XYChartPr
     settings.topN,
   );
 
-  const renderChart = (onSelectRow: ChartRowSelectHandler) => (
+  const renderChart = (onSelectRow: ChartRowSelectHandler, selectedRowKey: string | null) => (
     <BarChart
       data={chartRows}
       margin={xyChartMargin}
@@ -125,11 +158,30 @@ export function OpenUIBarChart({ title, x, y, rows, availableFields }: XYChartPr
         radius={[8, 8, 0, 0]}
         maxBarSize={72}
         animationDuration={650}
-        onClick={(data, index) => {
-          const row = (data as any)?.payload ?? (typeof index === "number" ? chartRows[index] : null);
-          console.log("[OpenUICharts] Bar click handler fired", { data, index, row });
+        shape={(barProps) => {
+          const row = (barProps as any)?.payload ?? null;
+          const isSelected = getRowSelectionKey(row) === selectedRowKey;
+          const adjustedY = isSelected ? Number(barProps.y) - 3 : Number(barProps.y);
+          const adjustedHeight = isSelected ? Number(barProps.height) + 4 : Number(barProps.height);
+
+          return (
+            <rect
+              x={barProps.x}
+              y={adjustedY}
+              width={barProps.width}
+              height={adjustedHeight}
+              rx={8}
+              fill={barProps.fill}
+              opacity={selectedRowKey ? (isSelected ? 1 : 0.55) : 1}
+              stroke={isSelected ? "#ffffff" : "none"}
+              strokeWidth={isSelected ? 2.5 : 0}
+              filter={isSelected ? "drop-shadow(0 4px 10px rgba(15, 23, 42, 0.2))" : undefined}
+            />
+          );
+        }}
+        onClick={(data) => {
+          const row = (data as any)?.payload ?? null;
           if (row) {
-            console.log("[OpenUICharts] Selected row:", row);
             onSelectRow(row);
           }
         }}
@@ -183,7 +235,7 @@ export function OpenUIHorizontalBarChart({ title, x, y, rows, availableFields }:
     settings.topN,
   );
 
-  const renderChart = (onSelectRow: ChartRowSelectHandler) => (
+  const renderChart = (onSelectRow: ChartRowSelectHandler, selectedRowKey: string | null) => (
     <BarChart
       data={chartRows}
       layout="vertical"
@@ -209,11 +261,30 @@ export function OpenUIHorizontalBarChart({ title, x, y, rows, availableFields }:
         radius={[0, 8, 8, 0]}
         maxBarSize={48}
         animationDuration={650}
-        onClick={(data, index) => {
-          const row = (data as any)?.payload ?? (typeof index === "number" ? chartRows[index] : null);
-          console.log("[OpenUICharts] Horizontal Bar click handler fired", { data, index, row });
+        shape={(barProps) => {
+          const row = (barProps as any)?.payload ?? null;
+          const isSelected = getRowSelectionKey(row) === selectedRowKey;
+          const adjustedX = isSelected ? Number(barProps.x) - 3 : Number(barProps.x);
+          const adjustedWidth = isSelected ? Number(barProps.width) + 4 : Number(barProps.width);
+
+          return (
+            <rect
+              x={adjustedX}
+              y={barProps.y}
+              width={adjustedWidth}
+              height={barProps.height}
+              rx={8}
+              fill={barProps.fill}
+              opacity={selectedRowKey ? (isSelected ? 1 : 0.55) : 1}
+              stroke={isSelected ? "#ffffff" : "none"}
+              strokeWidth={isSelected ? 2.5 : 0}
+              filter={isSelected ? "drop-shadow(0 4px 10px rgba(15, 23, 42, 0.2))" : undefined}
+            />
+          );
+        }}
+        onClick={(data) => {
+          const row = (data as any)?.payload ?? null;
           if (row) {
-            console.log("[OpenUICharts] Selected row:", row);
             onSelectRow(row);
           }
         }}
@@ -267,83 +338,142 @@ export function OpenUILineChart({ title, x, y, rows, availableFields }: XYChartP
     settings.topN,
   );
 
-  const renderChart = (onSelectRow: ChartRowSelectHandler) => (
-    <AreaChart
-      data={chartRows}
-      margin={lineChartMargin}
-    >
-      <defs>
-        <linearGradient id="lineGradient" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0%" stopColor={lineChartBlue} stopOpacity={0.28} />
-          <stop offset="45%" stopColor={lineChartBlue} stopOpacity={0.12} />
-          <stop offset="100%" stopColor={lineChartBlue} stopOpacity={0} />
-        </linearGradient>
-        <filter id="lineActiveDotShadow" x="-60%" y="-60%" width="220%" height="220%">
-          <feDropShadow dx="0" dy="3" stdDeviation="3" floodColor="#1d4ed8" floodOpacity="0.22" />
-        </filter>
-      </defs>
-      <CartesianGrid vertical={false} stroke="#e5e7eb" strokeDasharray="3 6" strokeWidth={1} />
-      <XAxis
-        dataKey={selectedDimension}
-        tick={axisTickStyle}
-        tickFormatter={formatAxisLabel}
-        axisLine={false}
-        tickLine={{ stroke: "#cbd5e1", strokeWidth: 1 }}
-        height={42}
-        padding={{ left: 20, right: 20 }}
-        interval={0}
-        angle={-30}
-        textAnchor="end"
-      />
-      <YAxis
-        tick={axisTickStyle}
-        axisLine={false}
-        tickLine={{ stroke: "#cbd5e1", strokeWidth: 1 }}
-        width={52}
-      />
-      <Tooltip content={(props) => renderLineTooltip(props, selectedMeasure)} cursor={{ stroke: "#93c5fd", strokeWidth: 1, strokeDasharray: "4 4" }} />
-      <Legend
-        verticalAlign="bottom"
-        align="center"
-        iconType="square"
-        iconSize={9}
-        height={28}
-        wrapperStyle={{ color: "#334155", fontSize: 12, fontWeight: 700, paddingTop: 4 }}
-      />
-      <Area
-        type="monotone"
-        dataKey={selectedMeasure || ""}
-        stroke="none"
-        fill="url(#lineGradient)"
-        fillOpacity={1}
-        legendType="none"
-        activeDot={false}
-        dot={false}
-        isAnimationActive={false}
-      />
-      <Line
-        type="monotone"
-        dataKey={selectedMeasure || ""}
-        name={selectedMeasure}
-        stroke={lineChartBlue}
-        strokeWidth={3}
-        strokeLinecap="round"
-        strokeLinejoin="round"
-        dot={{ r: 5, fill: "#ffffff", stroke: lineChartBlue, strokeWidth: 2 }}
-        activeDot={{ r: 7, fill: "#ffffff", stroke: lineChartBlue, strokeWidth: 3, filter: "url(#lineActiveDotShadow)" }}
-        animationDuration={800}
-        animationEasing="ease-in-out"
-        onClick={(data, index) => {
-          const row = (data as any)?.payload ?? (typeof index === "number" ? chartRows[index] : null);
-          console.log("[OpenUICharts] Line click handler fired", { data, index, row });
-          if (row) {
-            console.log("[OpenUICharts] Selected row:", row);
-            onSelectRow(row);
-          }
-        }}
-      />
-    </AreaChart>
-  );
+  const renderChart = (onSelectRow: ChartRowSelectHandler, selectedRowKey: string | null) => (
+  <AreaChart
+  data={chartRows}
+  margin={lineChartMargin}
+  onClick={(state: any) => {
+    const index = Number(state?.activeTooltipIndex ?? state?.activeIndex);
+
+    if (Number.isNaN(index)) {
+      return;
+    }
+
+    const row = chartRows[index];
+
+    if (row) {
+      onSelectRow(row);
+    }
+  }}
+>
+    <defs>
+      <linearGradient id="lineGradient" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stopColor={lineChartBlue} stopOpacity={0.28} />
+        <stop offset="45%" stopColor={lineChartBlue} stopOpacity={0.12} />
+        <stop offset="100%" stopColor={lineChartBlue} stopOpacity={0} />
+      </linearGradient>
+
+      <filter id="lineActiveDotShadow" x="-60%" y="-60%" width="220%" height="220%">
+        <feDropShadow
+          dx="0"
+          dy="3"
+          stdDeviation="3"
+          floodColor="#1d4ed8"
+          floodOpacity="0.22"
+        />
+      </filter>
+    </defs>
+
+    <CartesianGrid
+      vertical={false}
+      stroke="#e5e7eb"
+      strokeDasharray="3 6"
+      strokeWidth={1}
+    />
+
+    <XAxis
+      dataKey={selectedDimension}
+      tick={axisTickStyle}
+      tickFormatter={formatAxisLabel}
+      axisLine={false}
+      tickLine={{ stroke: "#cbd5e1", strokeWidth: 1 }}
+      height={42}
+      padding={{ left: 20, right: 20 }}
+      interval={0}
+      angle={-30}
+      textAnchor="end"
+    />
+
+    <YAxis
+      tick={axisTickStyle}
+      axisLine={false}
+      tickLine={{ stroke: "#cbd5e1", strokeWidth: 1 }}
+      width={52}
+    />
+
+    <Tooltip
+      content={(props) => renderLineTooltip(props, selectedMeasure)}
+      cursor={{
+        stroke: "#93c5fd",
+        strokeWidth: 1,
+        strokeDasharray: "4 4",
+      }}
+    />
+
+    <Legend
+      verticalAlign="bottom"
+      align="center"
+      iconType="square"
+      iconSize={9}
+      height={28}
+      wrapperStyle={{
+        color: "#334155",
+        fontSize: 12,
+        fontWeight: 700,
+        paddingTop: 4,
+      }}
+    />
+
+    <Area
+      type="monotone"
+      dataKey={selectedMeasure || ""}
+      stroke="none"
+      fill="url(#lineGradient)"
+      fillOpacity={1}
+      legendType="none"
+      activeDot={false}
+      dot={false}
+      isAnimationActive={false}
+    />
+
+    <Line
+      type="monotone"
+      dataKey={selectedMeasure || ""}
+      name={selectedMeasure}
+      stroke={lineChartBlue}
+      strokeWidth={3}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      dot={(dotProps) => {
+        const row = (dotProps as any)?.payload ?? null;
+        const isSelected = getRowSelectionKey(row) === selectedRowKey;
+        const radius = isSelected ? 10 : 5;
+        const strokeWidth = isSelected ? 3.5 : 2;
+
+        return (
+          <circle
+            cx={dotProps.cx}
+            cy={dotProps.cy}
+            r={radius}
+            fill="#ffffff"
+            stroke={lineChartBlue}
+            strokeWidth={strokeWidth}
+            filter={isSelected ? "url(#lineActiveDotShadow)" : undefined}
+          />
+        );
+      }}
+      activeDot={{
+        r: 7,
+        fill: "#ffffff",
+        stroke: lineChartBlue,
+        strokeWidth: 3,
+        filter: "url(#lineActiveDotShadow)",
+      }}
+      animationDuration={800}
+      animationEasing="ease-in-out"
+    />
+  </AreaChart>
+);
 
   return (
     <ChartShell
@@ -379,6 +509,7 @@ export function OpenUILineChart({ title, x, y, rows, availableFields }: XYChartP
 
 export function OpenUIPieChart({ title, name, value, rows, availableFields }: PieChartProps) {
   const [settings, setSettings] = useChartSettings(name, value);
+  const [activeIndex, setActiveIndex] = useState<number | null>(null);
 
   const selectedName = settings.dimension;
   const selectedValue = settings.measure;
@@ -391,42 +522,75 @@ export function OpenUIPieChart({ title, name, value, rows, availableFields }: Pi
     settings.topN,
   );
 
-  const renderChart = (onSelectRow: ChartRowSelectHandler) => (
-    <PieChart
-      margin={pieChartMargin}
-    >
-      <Tooltip contentStyle={tooltipStyle} labelStyle={tooltipLabelStyle} />
-      <Legend verticalAlign="bottom" height={28} iconType="circle" wrapperStyle={{ paddingTop: 4 }} />
-      <Pie
-        data={chartRows}
-        dataKey={selectedValue}
-        nameKey={selectedName}
-        cx="50%"
-        cy="46%"
-        innerRadius="44%"
-        outerRadius="78%"
-        label={renderPieLabel}
-        labelLine={false}
-        paddingAngle={2}
-        animationDuration={650}
-        onClick={(data, index) => {
-          const row = (data as any)?.payload ?? (typeof index === "number" ? chartRows[index] : null);
-          console.log("[OpenUICharts] Pie/Donut click handler fired", { data, index, row });
-          if (row) {
-            console.log("[OpenUICharts] Selected row:", row);
-            onSelectRow(row);
+  const clearPieSelection = () => {
+    setActiveIndex(null);
+  };
+
+  useEffect(() => {
+    clearPieSelection();
+  }, [selectedName, selectedValue]);
+
+  const renderChart = (onSelectRow: ChartRowSelectHandler) => {
+    const pieProps = {
+      data: chartRows,
+      dataKey: selectedValue,
+      nameKey: selectedName,
+      cx: "50%",
+      cy: "46%",
+      innerRadius: "44%",
+      outerRadius: "78%",
+      activeIndex: activeIndex === null ? undefined : activeIndex,
+      activeShape: activeIndex === null ? undefined : (props: any) => (
+        <Sector
+          {...props}
+          outerRadius={Number(props.outerRadius) + 14}
+          stroke="#ffffff"
+          strokeWidth={4}
+          filter="drop-shadow(0 4px 10px rgba(15, 23, 42, 0.25))"
+        />
+      ),
+      label: renderPieLabel,
+      labelLine: false,
+      paddingAngle: 2,
+      animationDuration: 650,
+      onClick: (data: any, index: number) => {
+        const row = data?.payload ?? null;
+        const nextIndex = typeof index === "number" ? index : null;
+
+        if (nextIndex === null) {
+          return;
+        }
+
+        setActiveIndex((currentIndex) => {
+          if (currentIndex === nextIndex) {
+            return null;
           }
-        }}
-      >
-        {chartRows.map((row, index) => (
-          <Cell
-            key={`${String(selectedName ? row[selectedName] : index)}-${index}`}
-            fill={chartColors[index % chartColors.length]}
-          />
-        ))}
-      </Pie>
-    </PieChart>
-  );
+
+          return nextIndex;
+        });
+
+        if (row) {
+          onSelectRow(row);
+        }
+      },
+    };
+
+    return (
+      <PieChart margin={pieChartMargin}>
+        <Tooltip contentStyle={tooltipStyle} labelStyle={tooltipLabelStyle} />
+        <Legend verticalAlign="bottom" height={28} iconType="circle" wrapperStyle={{ paddingTop: 4 }} />
+        <Pie {...(pieProps as any)}>
+          {chartRows.map((row, index) => (
+            <Cell
+              key={`${String(selectedName ? row[selectedName] : index)}-${index}`}
+              fill={chartColors[index % chartColors.length]}
+              fillOpacity={activeIndex === null ? 1 : activeIndex === index ? 1 : 0.55}
+            />
+          ))}
+        </Pie>
+      </PieChart>
+    );
+  };
 
   return (
     <ChartShell
@@ -535,7 +699,70 @@ function ChartShell({
   children,
   analyticsPanel,
 }: ChartShellProps) {
-  const noopSelectRow: ChartRowSelectHandler = () => {};
+  const [selectedRow, setSelectedRow] = useState<ResultRow | null>(null);
+  const [selectedRowKey, setSelectedRowKey] = useState<string | null>(null);
+  const [isOverlayTransitioning, setIsOverlayTransitioning] = useState(false);
+  const chartFrameRef = useRef<HTMLDivElement | null>(null);
+
+  useEffect(() => {
+    if (!selectedRow) {
+      return;
+    }
+
+    const handleDocumentMouseDown = (event: MouseEvent) => {
+      const target = event.target;
+
+      if (target instanceof Node && chartFrameRef.current && !chartFrameRef.current.contains(target)) {
+        clearSelection();
+      }
+    };
+
+    const handleDocumentKeyDown = (event: KeyboardEvent) => {
+      if (event.key === "Escape") {
+        clearSelection();
+      }
+    };
+
+    document.addEventListener("mousedown", handleDocumentMouseDown);
+    document.addEventListener("keydown", handleDocumentKeyDown);
+
+    return () => {
+      document.removeEventListener("mousedown", handleDocumentMouseDown);
+      document.removeEventListener("keydown", handleDocumentKeyDown);
+    };
+  }, [selectedRow]);
+
+  useEffect(() => {
+    if (!selectedRow) {
+      setIsOverlayTransitioning(false);
+      return;
+    }
+
+    setIsOverlayTransitioning(true);
+
+    const timerId = window.setTimeout(() => {
+      setIsOverlayTransitioning(false);
+    }, 180);
+
+    return () => {
+      window.clearTimeout(timerId);
+    };
+  }, [selectedRow]);
+
+  const clearSelection = () => {
+    setSelectedRow(null);
+    setSelectedRowKey(null);
+  };
+
+  const handleSelectRow: ChartRowSelectHandler = (row) => {
+    if (selectedRow && areRowsEquivalent(selectedRow, row)) {
+      clearSelection();
+      return;
+    }
+
+    setSelectedRow(row);
+    setSelectedRowKey(getRowSelectionKey(row));
+  };
 
   return (
     <section className="panel chart-panel" aria-label={title}>
@@ -558,11 +785,24 @@ function ChartShell({
                 <p>Rendered from the backend OpenUI plan.</p>
               </div>
             </div>
-            <div className="chart-frame">
+            <div
+                ref={chartFrameRef}
+                className="chart-frame"
+                >
               <ResponsiveContainer width="100%" height="100%">
-                {children(noopSelectRow)}
+                {children(handleSelectRow, selectedRowKey)}
               </ResponsiveContainer>
-              {/* Record details panel removed */}
+              {selectedRow ? (
+                <div
+                    className={`floating-record-details-shell${
+                        isOverlayTransitioning
+                        ? " floating-record-details-shell--updating"
+                        : ""
+                    }`}
+                    >
+                  <FloatingRecordDetails row={selectedRow} onClose={clearSelection} />
+                </div>
+              ) : null}
             </div>
           </div>
 
