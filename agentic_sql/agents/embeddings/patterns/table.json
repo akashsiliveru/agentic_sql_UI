@@ -1,0 +1,4712 @@
+[
+    {
+        "id": "tb001",
+        "pattern_id": "sales_invoice_list",
+        "pattern_name": "Sales Invoice List",
+        "question": "Show all sales invoices.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Sales",
+        "primary_entity": "sales_invoice",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "invoice",
+            "billing",
+            "sales",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Transactions",
+            "Report",
+            "History",
+            "Invoice"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed transactional list of sales invoices with all related records.",
+        "embedding_text": "Sales Invoice List | Show all sales invoices. | List | Listing | Records | Details | Register | Transactions | Report | History | Invoice"
+    },
+    {
+        "id": "tb002",
+        "pattern_id": "sales_invoice_list",
+        "pattern_name": "Sales Invoice List",
+        "question": "List sales invoices.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Sales",
+        "primary_entity": "sales_invoice",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "invoice",
+            "billing",
+            "sales",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Transactions",
+            "Report",
+            "History",
+            "Invoice"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed transactional list of sales invoices with all related records.",
+        "embedding_text": "Sales Invoice List | List sales invoices. | List | Listing | Records | Details | Register | Transactions | Report | History | Invoice"
+    },
+    {
+        "id": "tb003",
+        "pattern_id": "sales_invoice_list",
+        "pattern_name": "Sales Invoice List",
+        "question": "Display invoice records.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Sales",
+        "primary_entity": "sales_invoice",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "invoice",
+            "billing",
+            "sales",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Transactions",
+            "Report",
+            "History",
+            "Invoice"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed transactional list of sales invoices with all related records.",
+        "embedding_text": "Sales Invoice List | Display invoice records. | List | Listing | Records | Details | Register | Transactions | Report | History | Invoice"
+    },
+    {
+        "id": "tb004",
+        "pattern_id": "sales_invoice_list",
+        "pattern_name": "Sales Invoice List",
+        "question": "View sales invoice details.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Sales",
+        "primary_entity": "sales_invoice",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "invoice",
+            "billing",
+            "sales",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Transactions",
+            "Report",
+            "History",
+            "Invoice"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed transactional list of sales invoices with all related records.",
+        "embedding_text": "Sales Invoice List | View sales invoice details. | List | Listing | Records | Details | Register | Transactions | Report | History | Invoice"
+    },
+    {
+        "id": "tb005",
+        "pattern_id": "sales_invoice_list",
+        "pattern_name": "Sales Invoice List",
+        "question": "Fetch all invoices.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Sales",
+        "primary_entity": "sales_invoice",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "invoice",
+            "billing",
+            "sales",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Transactions",
+            "Report",
+            "History",
+            "Invoice"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed transactional list of sales invoices with all related records.",
+        "embedding_text": "Sales Invoice List | Fetch all invoices. | List | Listing | Records | Details | Register | Transactions | Report | History | Invoice"
+    },
+    {
+        "id": "tb006",
+        "pattern_id": "sales_invoice_list",
+        "pattern_name": "Sales Invoice List",
+        "question": "Invoice report.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Sales",
+        "primary_entity": "sales_invoice",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "invoice",
+            "billing",
+            "sales",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Transactions",
+            "Report",
+            "History",
+            "Invoice"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed transactional list of sales invoices with all related records.",
+        "embedding_text": "Sales Invoice List | Invoice report. | List | Listing | Records | Details | Register | Transactions | Report | History | Invoice"
+    },
+    {
+        "id": "tb007",
+        "pattern_id": "sales_invoice_list",
+        "pattern_name": "Sales Invoice List",
+        "question": "Sales invoice table.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Sales",
+        "primary_entity": "sales_invoice",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "invoice",
+            "billing",
+            "sales",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Transactions",
+            "Report",
+            "History",
+            "Invoice"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed transactional list of sales invoices with all related records.",
+        "embedding_text": "Sales Invoice List | Sales invoice table. | List | Listing | Records | Details | Register | Transactions | Report | History | Invoice"
+    },
+    {
+        "id": "tb008",
+        "pattern_id": "sales_invoice_list",
+        "pattern_name": "Sales Invoice List",
+        "question": "Invoice listing.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Sales",
+        "primary_entity": "sales_invoice",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "invoice",
+            "billing",
+            "sales",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Transactions",
+            "Report",
+            "History",
+            "Invoice"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed transactional list of sales invoices with all related records.",
+        "embedding_text": "Sales Invoice List | Invoice listing. | List | Listing | Records | Details | Register | Transactions | Report | History | Invoice"
+    },
+    {
+        "id": "tb009",
+        "pattern_id": "sales_invoice_list",
+        "pattern_name": "Sales Invoice List",
+        "question": "Show invoice history.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Sales",
+        "primary_entity": "sales_invoice",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "invoice",
+            "billing",
+            "sales",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Transactions",
+            "Report",
+            "History",
+            "Invoice"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed transactional list of sales invoices with all related records.",
+        "embedding_text": "Sales Invoice List | Show invoice history. | List | Listing | Records | Details | Register | Transactions | Report | History | Invoice"
+    },
+    {
+        "id": "tb010",
+        "pattern_id": "sales_invoice_list",
+        "pattern_name": "Sales Invoice List",
+        "question": "Invoice register.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Sales",
+        "primary_entity": "sales_invoice",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "invoice",
+            "billing",
+            "sales",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Transactions",
+            "Report",
+            "History",
+            "Invoice"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed transactional list of sales invoices with all related records.",
+        "embedding_text": "Sales Invoice List | Invoice register. | List | Listing | Records | Details | Register | Transactions | Report | History | Invoice"
+    },
+    {
+        "id": "tb011",
+        "pattern_id": "purchase_invoice_list",
+        "pattern_name": "Purchase Invoice List",
+        "question": "Show all purchase invoices.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Purchasing",
+        "primary_entity": "purchase_invoice",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "invoice",
+            "purchase",
+            "billing",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Transactions",
+            "Report",
+            "History",
+            "Invoice",
+            "Bill"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed transactional list of purchase invoices with all related records.",
+        "embedding_text": "Purchase Invoice List | Show all purchase invoices. | List | Listing | Records | Details | Register | Transactions | Report | History | Invoice | Bill"
+    },
+    {
+        "id": "tb012",
+        "pattern_id": "purchase_invoice_list",
+        "pattern_name": "Purchase Invoice List",
+        "question": "List purchase invoices.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Purchasing",
+        "primary_entity": "purchase_invoice",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "invoice",
+            "purchase",
+            "billing",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Transactions",
+            "Report",
+            "History",
+            "Invoice",
+            "Bill"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed transactional list of purchase invoices with all related records.",
+        "embedding_text": "Purchase Invoice List | List purchase invoices. | List | Listing | Records | Details | Register | Transactions | Report | History | Invoice | Bill"
+    },
+    {
+        "id": "tb013",
+        "pattern_id": "purchase_invoice_list",
+        "pattern_name": "Purchase Invoice List",
+        "question": "Display purchase invoice records.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Purchasing",
+        "primary_entity": "purchase_invoice",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "invoice",
+            "purchase",
+            "billing",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Transactions",
+            "Report",
+            "History",
+            "Invoice",
+            "Bill"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed transactional list of purchase invoices with all related records.",
+        "embedding_text": "Purchase Invoice List | Display purchase invoice records. | List | Listing | Records | Details | Register | Transactions | Report | History | Invoice | Bill"
+    },
+    {
+        "id": "tb014",
+        "pattern_id": "purchase_invoice_list",
+        "pattern_name": "Purchase Invoice List",
+        "question": "View purchase invoice details.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Purchasing",
+        "primary_entity": "purchase_invoice",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "invoice",
+            "purchase",
+            "billing",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Transactions",
+            "Report",
+            "History",
+            "Invoice",
+            "Bill"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed transactional list of purchase invoices with all related records.",
+        "embedding_text": "Purchase Invoice List | View purchase invoice details. | List | Listing | Records | Details | Register | Transactions | Report | History | Invoice | Bill"
+    },
+    {
+        "id": "tb015",
+        "pattern_id": "purchase_invoice_list",
+        "pattern_name": "Purchase Invoice List",
+        "question": "Fetch all purchase invoices.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Purchasing",
+        "primary_entity": "purchase_invoice",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "invoice",
+            "purchase",
+            "billing",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Transactions",
+            "Report",
+            "History",
+            "Invoice",
+            "Bill"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed transactional list of purchase invoices with all related records.",
+        "embedding_text": "Purchase Invoice List | Fetch all purchase invoices. | List | Listing | Records | Details | Register | Transactions | Report | History | Invoice | Bill"
+    },
+    {
+        "id": "tb016",
+        "pattern_id": "purchase_invoice_list",
+        "pattern_name": "Purchase Invoice List",
+        "question": "Purchase invoice report.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Purchasing",
+        "primary_entity": "purchase_invoice",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "invoice",
+            "purchase",
+            "billing",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Transactions",
+            "Report",
+            "History",
+            "Invoice",
+            "Bill"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed transactional list of purchase invoices with all related records.",
+        "embedding_text": "Purchase Invoice List | Purchase invoice report. | List | Listing | Records | Details | Register | Transactions | Report | History | Invoice | Bill"
+    },
+    {
+        "id": "tb017",
+        "pattern_id": "purchase_invoice_list",
+        "pattern_name": "Purchase Invoice List",
+        "question": "Purchase invoice table.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Purchasing",
+        "primary_entity": "purchase_invoice",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "invoice",
+            "purchase",
+            "billing",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Transactions",
+            "Report",
+            "History",
+            "Invoice",
+            "Bill"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed transactional list of purchase invoices with all related records.",
+        "embedding_text": "Purchase Invoice List | Purchase invoice table. | List | Listing | Records | Details | Register | Transactions | Report | History | Invoice | Bill"
+    },
+    {
+        "id": "tb018",
+        "pattern_id": "purchase_invoice_list",
+        "pattern_name": "Purchase Invoice List",
+        "question": "Purchase invoice listing.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Purchasing",
+        "primary_entity": "purchase_invoice",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "invoice",
+            "purchase",
+            "billing",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Transactions",
+            "Report",
+            "History",
+            "Invoice",
+            "Bill"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed transactional list of purchase invoices with all related records.",
+        "embedding_text": "Purchase Invoice List | Purchase invoice listing. | List | Listing | Records | Details | Register | Transactions | Report | History | Invoice | Bill"
+    },
+    {
+        "id": "tb019",
+        "pattern_id": "purchase_invoice_list",
+        "pattern_name": "Purchase Invoice List",
+        "question": "Show purchase invoice history.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Purchasing",
+        "primary_entity": "purchase_invoice",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "invoice",
+            "purchase",
+            "billing",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Transactions",
+            "Report",
+            "History",
+            "Invoice",
+            "Bill"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed transactional list of purchase invoices with all related records.",
+        "embedding_text": "Purchase Invoice List | Show purchase invoice history. | List | Listing | Records | Details | Register | Transactions | Report | History | Invoice | Bill"
+    },
+    {
+        "id": "tb020",
+        "pattern_id": "purchase_invoice_list",
+        "pattern_name": "Purchase Invoice List",
+        "question": "Purchase invoice register.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Purchasing",
+        "primary_entity": "purchase_invoice",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "invoice",
+            "purchase",
+            "billing",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Transactions",
+            "Report",
+            "History",
+            "Invoice",
+            "Bill"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed transactional list of purchase invoices with all related records.",
+        "embedding_text": "Purchase Invoice List | Purchase invoice register. | List | Listing | Records | Details | Register | Transactions | Report | History | Invoice | Bill"
+    },
+    {
+        "id": "tb021",
+        "pattern_id": "customer_list",
+        "pattern_name": "Customer List",
+        "question": "Show all customers.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Sales",
+        "primary_entity": "customer",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "customer",
+            "client",
+            "master_data",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Directory",
+            "Report",
+            "Information",
+            "Customer",
+            "Client",
+            "Account"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed list of customer master records.",
+        "embedding_text": "Customer List | Show all customers. | List | Listing | Records | Details | Register | Directory | Report | Information | Customer | Client | Account"
+    },
+    {
+        "id": "tb022",
+        "pattern_id": "customer_list",
+        "pattern_name": "Customer List",
+        "question": "List customers.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Sales",
+        "primary_entity": "customer",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "customer",
+            "client",
+            "master_data",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Directory",
+            "Report",
+            "Information",
+            "Customer",
+            "Client",
+            "Account"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed list of customer master records.",
+        "embedding_text": "Customer List | List customers. | List | Listing | Records | Details | Register | Directory | Report | Information | Customer | Client | Account"
+    },
+    {
+        "id": "tb023",
+        "pattern_id": "customer_list",
+        "pattern_name": "Customer List",
+        "question": "Display customer records.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Sales",
+        "primary_entity": "customer",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "customer",
+            "client",
+            "master_data",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Directory",
+            "Report",
+            "Information",
+            "Customer",
+            "Client",
+            "Account"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed list of customer master records.",
+        "embedding_text": "Customer List | Display customer records. | List | Listing | Records | Details | Register | Directory | Report | Information | Customer | Client | Account"
+    },
+    {
+        "id": "tb024",
+        "pattern_id": "customer_list",
+        "pattern_name": "Customer List",
+        "question": "View customer details.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Sales",
+        "primary_entity": "customer",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "customer",
+            "client",
+            "master_data",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Directory",
+            "Report",
+            "Information",
+            "Customer",
+            "Client",
+            "Account"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed list of customer master records.",
+        "embedding_text": "Customer List | View customer details. | List | Listing | Records | Details | Register | Directory | Report | Information | Customer | Client | Account"
+    },
+    {
+        "id": "tb025",
+        "pattern_id": "customer_list",
+        "pattern_name": "Customer List",
+        "question": "Fetch all customers.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Sales",
+        "primary_entity": "customer",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "customer",
+            "client",
+            "master_data",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Directory",
+            "Report",
+            "Information",
+            "Customer",
+            "Client",
+            "Account"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed list of customer master records.",
+        "embedding_text": "Customer List | Fetch all customers. | List | Listing | Records | Details | Register | Directory | Report | Information | Customer | Client | Account"
+    },
+    {
+        "id": "tb026",
+        "pattern_id": "customer_list",
+        "pattern_name": "Customer List",
+        "question": "Customer report.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Sales",
+        "primary_entity": "customer",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "customer",
+            "client",
+            "master_data",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Directory",
+            "Report",
+            "Information",
+            "Customer",
+            "Client",
+            "Account"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed list of customer master records.",
+        "embedding_text": "Customer List | Customer report. | List | Listing | Records | Details | Register | Directory | Report | Information | Customer | Client | Account"
+    },
+    {
+        "id": "tb027",
+        "pattern_id": "customer_list",
+        "pattern_name": "Customer List",
+        "question": "Customer master table.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Sales",
+        "primary_entity": "customer",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "customer",
+            "client",
+            "master_data",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Directory",
+            "Report",
+            "Information",
+            "Customer",
+            "Client",
+            "Account"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed list of customer master records.",
+        "embedding_text": "Customer List | Customer master table. | List | Listing | Records | Details | Register | Directory | Report | Information | Customer | Client | Account"
+    },
+    {
+        "id": "tb028",
+        "pattern_id": "customer_list",
+        "pattern_name": "Customer List",
+        "question": "Customer listing.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Sales",
+        "primary_entity": "customer",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "customer",
+            "client",
+            "master_data",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Directory",
+            "Report",
+            "Information",
+            "Customer",
+            "Client",
+            "Account"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed list of customer master records.",
+        "embedding_text": "Customer List | Customer listing. | List | Listing | Records | Details | Register | Directory | Report | Information | Customer | Client | Account"
+    },
+    {
+        "id": "tb029",
+        "pattern_id": "customer_list",
+        "pattern_name": "Customer List",
+        "question": "Show customer directory.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Sales",
+        "primary_entity": "customer",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "customer",
+            "client",
+            "master_data",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Directory",
+            "Report",
+            "Information",
+            "Customer",
+            "Client",
+            "Account"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed list of customer master records.",
+        "embedding_text": "Customer List | Show customer directory. | List | Listing | Records | Details | Register | Directory | Report | Information | Customer | Client | Account"
+    },
+    {
+        "id": "tb030",
+        "pattern_id": "customer_list",
+        "pattern_name": "Customer List",
+        "question": "Customer register.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Sales",
+        "primary_entity": "customer",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "customer",
+            "client",
+            "master_data",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Directory",
+            "Report",
+            "Information",
+            "Customer",
+            "Client",
+            "Account"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed list of customer master records.",
+        "embedding_text": "Customer List | Customer register. | List | Listing | Records | Details | Register | Directory | Report | Information | Customer | Client | Account"
+    },
+    {
+        "id": "tb031",
+        "pattern_id": "supplier_list",
+        "pattern_name": "Supplier List",
+        "question": "Show all suppliers.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Purchasing",
+        "primary_entity": "supplier",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "supplier",
+            "vendor",
+            "master_data",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Directory",
+            "Report",
+            "Information",
+            "Supplier",
+            "Vendor"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed list of supplier master records.",
+        "embedding_text": "Supplier List | Show all suppliers. | List | Listing | Records | Details | Register | Directory | Report | Information | Supplier | Vendor"
+    },
+    {
+        "id": "tb032",
+        "pattern_id": "supplier_list",
+        "pattern_name": "Supplier List",
+        "question": "List suppliers.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Purchasing",
+        "primary_entity": "supplier",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "supplier",
+            "vendor",
+            "master_data",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Directory",
+            "Report",
+            "Information",
+            "Supplier",
+            "Vendor"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed list of supplier master records.",
+        "embedding_text": "Supplier List | List suppliers. | List | Listing | Records | Details | Register | Directory | Report | Information | Supplier | Vendor"
+    },
+    {
+        "id": "tb033",
+        "pattern_id": "supplier_list",
+        "pattern_name": "Supplier List",
+        "question": "Display supplier records.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Purchasing",
+        "primary_entity": "supplier",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "supplier",
+            "vendor",
+            "master_data",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Directory",
+            "Report",
+            "Information",
+            "Supplier",
+            "Vendor"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed list of supplier master records.",
+        "embedding_text": "Supplier List | Display supplier records. | List | Listing | Records | Details | Register | Directory | Report | Information | Supplier | Vendor"
+    },
+    {
+        "id": "tb034",
+        "pattern_id": "supplier_list",
+        "pattern_name": "Supplier List",
+        "question": "View supplier details.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Purchasing",
+        "primary_entity": "supplier",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "supplier",
+            "vendor",
+            "master_data",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Directory",
+            "Report",
+            "Information",
+            "Supplier",
+            "Vendor"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed list of supplier master records.",
+        "embedding_text": "Supplier List | View supplier details. | List | Listing | Records | Details | Register | Directory | Report | Information | Supplier | Vendor"
+    },
+    {
+        "id": "tb035",
+        "pattern_id": "supplier_list",
+        "pattern_name": "Supplier List",
+        "question": "Fetch all suppliers.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Purchasing",
+        "primary_entity": "supplier",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "supplier",
+            "vendor",
+            "master_data",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Directory",
+            "Report",
+            "Information",
+            "Supplier",
+            "Vendor"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed list of supplier master records.",
+        "embedding_text": "Supplier List | Fetch all suppliers. | List | Listing | Records | Details | Register | Directory | Report | Information | Supplier | Vendor"
+    },
+    {
+        "id": "tb036",
+        "pattern_id": "supplier_list",
+        "pattern_name": "Supplier List",
+        "question": "Supplier report.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Purchasing",
+        "primary_entity": "supplier",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "supplier",
+            "vendor",
+            "master_data",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Directory",
+            "Report",
+            "Information",
+            "Supplier",
+            "Vendor"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed list of supplier master records.",
+        "embedding_text": "Supplier List | Supplier report. | List | Listing | Records | Details | Register | Directory | Report | Information | Supplier | Vendor"
+    },
+    {
+        "id": "tb037",
+        "pattern_id": "supplier_list",
+        "pattern_name": "Supplier List",
+        "question": "Supplier master table.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Purchasing",
+        "primary_entity": "supplier",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "supplier",
+            "vendor",
+            "master_data",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Directory",
+            "Report",
+            "Information",
+            "Supplier",
+            "Vendor"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed list of supplier master records.",
+        "embedding_text": "Supplier List | Supplier master table. | List | Listing | Records | Details | Register | Directory | Report | Information | Supplier | Vendor"
+    },
+    {
+        "id": "tb038",
+        "pattern_id": "supplier_list",
+        "pattern_name": "Supplier List",
+        "question": "Supplier listing.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Purchasing",
+        "primary_entity": "supplier",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "supplier",
+            "vendor",
+            "master_data",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Directory",
+            "Report",
+            "Information",
+            "Supplier",
+            "Vendor"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed list of supplier master records.",
+        "embedding_text": "Supplier List | Supplier listing. | List | Listing | Records | Details | Register | Directory | Report | Information | Supplier | Vendor"
+    },
+    {
+        "id": "tb039",
+        "pattern_id": "supplier_list",
+        "pattern_name": "Supplier List",
+        "question": "Show supplier directory.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Purchasing",
+        "primary_entity": "supplier",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "supplier",
+            "vendor",
+            "master_data",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Directory",
+            "Report",
+            "Information",
+            "Supplier",
+            "Vendor"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed list of supplier master records.",
+        "embedding_text": "Supplier List | Show supplier directory. | List | Listing | Records | Details | Register | Directory | Report | Information | Supplier | Vendor"
+    },
+    {
+        "id": "tb040",
+        "pattern_id": "supplier_list",
+        "pattern_name": "Supplier List",
+        "question": "Supplier register.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Purchasing",
+        "primary_entity": "supplier",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "supplier",
+            "vendor",
+            "master_data",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Directory",
+            "Report",
+            "Information",
+            "Supplier",
+            "Vendor"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed list of supplier master records.",
+        "embedding_text": "Supplier List | Supplier register. | List | Listing | Records | Details | Register | Directory | Report | Information | Supplier | Vendor"
+    },
+    {
+        "id": "tb041",
+        "pattern_id": "payment_history",
+        "pattern_name": "Payment History",
+        "question": "Show all payments.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Payments",
+        "primary_entity": "payment",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "payment",
+            "transaction",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Transactions",
+            "Report",
+            "Statement",
+            "History",
+            "Payment"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed transactional list of payment records.",
+        "embedding_text": "Payment History | Show all payments. | List | Listing | Records | Details | Register | Transactions | Report | Statement | History | Payment"
+    },
+    {
+        "id": "tb042",
+        "pattern_id": "payment_history",
+        "pattern_name": "Payment History",
+        "question": "List payment transactions.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Payments",
+        "primary_entity": "payment",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "payment",
+            "transaction",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Transactions",
+            "Report",
+            "Statement",
+            "History",
+            "Payment"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed transactional list of payment records.",
+        "embedding_text": "Payment History | List payment transactions. | List | Listing | Records | Details | Register | Transactions | Report | Statement | History | Payment"
+    },
+    {
+        "id": "tb043",
+        "pattern_id": "payment_history",
+        "pattern_name": "Payment History",
+        "question": "Display payment records.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Payments",
+        "primary_entity": "payment",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "payment",
+            "transaction",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Transactions",
+            "Report",
+            "Statement",
+            "History",
+            "Payment"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed transactional list of payment records.",
+        "embedding_text": "Payment History | Display payment records. | List | Listing | Records | Details | Register | Transactions | Report | Statement | History | Payment"
+    },
+    {
+        "id": "tb044",
+        "pattern_id": "payment_history",
+        "pattern_name": "Payment History",
+        "question": "View payment details.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Payments",
+        "primary_entity": "payment",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "payment",
+            "transaction",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Transactions",
+            "Report",
+            "Statement",
+            "History",
+            "Payment"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed transactional list of payment records.",
+        "embedding_text": "Payment History | View payment details. | List | Listing | Records | Details | Register | Transactions | Report | Statement | History | Payment"
+    },
+    {
+        "id": "tb045",
+        "pattern_id": "payment_history",
+        "pattern_name": "Payment History",
+        "question": "Fetch payment history.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Payments",
+        "primary_entity": "payment",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "payment",
+            "transaction",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Transactions",
+            "Report",
+            "Statement",
+            "History",
+            "Payment"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed transactional list of payment records.",
+        "embedding_text": "Payment History | Fetch payment history. | List | Listing | Records | Details | Register | Transactions | Report | Statement | History | Payment"
+    },
+    {
+        "id": "tb046",
+        "pattern_id": "payment_history",
+        "pattern_name": "Payment History",
+        "question": "Payment report.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Payments",
+        "primary_entity": "payment",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "payment",
+            "transaction",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Transactions",
+            "Report",
+            "Statement",
+            "History",
+            "Payment"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed transactional list of payment records.",
+        "embedding_text": "Payment History | Payment report. | List | Listing | Records | Details | Register | Transactions | Report | Statement | History | Payment"
+    },
+    {
+        "id": "tb047",
+        "pattern_id": "payment_history",
+        "pattern_name": "Payment History",
+        "question": "Payment transaction table.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Payments",
+        "primary_entity": "payment",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "payment",
+            "transaction",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Transactions",
+            "Report",
+            "Statement",
+            "History",
+            "Payment"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed transactional list of payment records.",
+        "embedding_text": "Payment History | Payment transaction table. | List | Listing | Records | Details | Register | Transactions | Report | Statement | History | Payment"
+    },
+    {
+        "id": "tb048",
+        "pattern_id": "payment_history",
+        "pattern_name": "Payment History",
+        "question": "Payment listing.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Payments",
+        "primary_entity": "payment",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "payment",
+            "transaction",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Transactions",
+            "Report",
+            "Statement",
+            "History",
+            "Payment"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed transactional list of payment records.",
+        "embedding_text": "Payment History | Payment listing. | List | Listing | Records | Details | Register | Transactions | Report | Statement | History | Payment"
+    },
+    {
+        "id": "tb049",
+        "pattern_id": "payment_history",
+        "pattern_name": "Payment History",
+        "question": "Show payment ledger.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Payments",
+        "primary_entity": "payment",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "payment",
+            "transaction",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Transactions",
+            "Report",
+            "Statement",
+            "History",
+            "Payment"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed transactional list of payment records.",
+        "embedding_text": "Payment History | Show payment ledger. | List | Listing | Records | Details | Register | Transactions | Report | Statement | History | Payment"
+    },
+    {
+        "id": "tb050",
+        "pattern_id": "payment_history",
+        "pattern_name": "Payment History",
+        "question": "Payment register.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Payments",
+        "primary_entity": "payment",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "payment",
+            "transaction",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Transactions",
+            "Report",
+            "Statement",
+            "History",
+            "Payment"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed transactional list of payment records.",
+        "embedding_text": "Payment History | Payment register. | List | Listing | Records | Details | Register | Transactions | Report | Statement | History | Payment"
+    },
+    {
+        "id": "tb051",
+        "pattern_id": "collection_history",
+        "pattern_name": "Collection History",
+        "question": "Show all collections.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Collections",
+        "primary_entity": "collection",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "collections",
+            "receipts",
+            "transaction",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Transactions",
+            "Report",
+            "Statement",
+            "History",
+            "Collections",
+            "Receipts"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed transactional list of collection records.",
+        "embedding_text": "Collection History | Show all collections. | List | Listing | Records | Details | Register | Transactions | Report | Statement | History | Collections | Receipts"
+    },
+    {
+        "id": "tb052",
+        "pattern_id": "collection_history",
+        "pattern_name": "Collection History",
+        "question": "List collection transactions.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Collections",
+        "primary_entity": "collection",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "collections",
+            "receipts",
+            "transaction",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Transactions",
+            "Report",
+            "Statement",
+            "History",
+            "Collections",
+            "Receipts"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed transactional list of collection records.",
+        "embedding_text": "Collection History | List collection transactions. | List | Listing | Records | Details | Register | Transactions | Report | Statement | History | Collections | Receipts"
+    },
+    {
+        "id": "tb053",
+        "pattern_id": "collection_history",
+        "pattern_name": "Collection History",
+        "question": "Display collection records.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Collections",
+        "primary_entity": "collection",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "collections",
+            "receipts",
+            "transaction",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Transactions",
+            "Report",
+            "Statement",
+            "History",
+            "Collections",
+            "Receipts"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed transactional list of collection records.",
+        "embedding_text": "Collection History | Display collection records. | List | Listing | Records | Details | Register | Transactions | Report | Statement | History | Collections | Receipts"
+    },
+    {
+        "id": "tb054",
+        "pattern_id": "collection_history",
+        "pattern_name": "Collection History",
+        "question": "View collection details.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Collections",
+        "primary_entity": "collection",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "collections",
+            "receipts",
+            "transaction",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Transactions",
+            "Report",
+            "Statement",
+            "History",
+            "Collections",
+            "Receipts"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed transactional list of collection records.",
+        "embedding_text": "Collection History | View collection details. | List | Listing | Records | Details | Register | Transactions | Report | Statement | History | Collections | Receipts"
+    },
+    {
+        "id": "tb055",
+        "pattern_id": "collection_history",
+        "pattern_name": "Collection History",
+        "question": "Fetch collection history.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Collections",
+        "primary_entity": "collection",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "collections",
+            "receipts",
+            "transaction",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Transactions",
+            "Report",
+            "Statement",
+            "History",
+            "Collections",
+            "Receipts"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed transactional list of collection records.",
+        "embedding_text": "Collection History | Fetch collection history. | List | Listing | Records | Details | Register | Transactions | Report | Statement | History | Collections | Receipts"
+    },
+    {
+        "id": "tb056",
+        "pattern_id": "collection_history",
+        "pattern_name": "Collection History",
+        "question": "Collection report.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Collections",
+        "primary_entity": "collection",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "collections",
+            "receipts",
+            "transaction",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Transactions",
+            "Report",
+            "Statement",
+            "History",
+            "Collections",
+            "Receipts"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed transactional list of collection records.",
+        "embedding_text": "Collection History | Collection report. | List | Listing | Records | Details | Register | Transactions | Report | Statement | History | Collections | Receipts"
+    },
+    {
+        "id": "tb057",
+        "pattern_id": "collection_history",
+        "pattern_name": "Collection History",
+        "question": "Collection transaction table.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Collections",
+        "primary_entity": "collection",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "collections",
+            "receipts",
+            "transaction",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Transactions",
+            "Report",
+            "Statement",
+            "History",
+            "Collections",
+            "Receipts"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed transactional list of collection records.",
+        "embedding_text": "Collection History | Collection transaction table. | List | Listing | Records | Details | Register | Transactions | Report | Statement | History | Collections | Receipts"
+    },
+    {
+        "id": "tb058",
+        "pattern_id": "collection_history",
+        "pattern_name": "Collection History",
+        "question": "Collection listing.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Collections",
+        "primary_entity": "collection",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "collections",
+            "receipts",
+            "transaction",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Transactions",
+            "Report",
+            "Statement",
+            "History",
+            "Collections",
+            "Receipts"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed transactional list of collection records.",
+        "embedding_text": "Collection History | Collection listing. | List | Listing | Records | Details | Register | Transactions | Report | Statement | History | Collections | Receipts"
+    },
+    {
+        "id": "tb059",
+        "pattern_id": "collection_history",
+        "pattern_name": "Collection History",
+        "question": "Show collection ledger.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Collections",
+        "primary_entity": "collection",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "collections",
+            "receipts",
+            "transaction",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Transactions",
+            "Report",
+            "Statement",
+            "History",
+            "Collections",
+            "Receipts"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed transactional list of collection records.",
+        "embedding_text": "Collection History | Show collection ledger. | List | Listing | Records | Details | Register | Transactions | Report | Statement | History | Collections | Receipts"
+    },
+    {
+        "id": "tb060",
+        "pattern_id": "collection_history",
+        "pattern_name": "Collection History",
+        "question": "Collection register.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Collections",
+        "primary_entity": "collection",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "collections",
+            "receipts",
+            "transaction",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Transactions",
+            "Report",
+            "Statement",
+            "History",
+            "Collections",
+            "Receipts"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed transactional list of collection records.",
+        "embedding_text": "Collection History | Collection register. | List | Listing | Records | Details | Register | Transactions | Report | Statement | History | Collections | Receipts"
+    },
+    {
+        "id": "tb061",
+        "pattern_id": "inventory_report",
+        "pattern_name": "Inventory Report",
+        "question": "Show inventory report.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Inventory",
+        "primary_entity": "inventory",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "inventory",
+            "stock",
+            "item",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Report",
+            "Data",
+            "Statement",
+            "Inventory",
+            "Stock",
+            "Item"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed list of inventory and item stock records.",
+        "embedding_text": "Inventory Report | Show inventory report. | List | Listing | Records | Details | Register | Report | Data | Statement | Inventory | Stock | Item"
+    },
+    {
+        "id": "tb062",
+        "pattern_id": "inventory_report",
+        "pattern_name": "Inventory Report",
+        "question": "List inventory items.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Inventory",
+        "primary_entity": "inventory",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "inventory",
+            "stock",
+            "item",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Report",
+            "Data",
+            "Statement",
+            "Inventory",
+            "Stock",
+            "Item"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed list of inventory and item stock records.",
+        "embedding_text": "Inventory Report | List inventory items. | List | Listing | Records | Details | Register | Report | Data | Statement | Inventory | Stock | Item"
+    },
+    {
+        "id": "tb063",
+        "pattern_id": "inventory_report",
+        "pattern_name": "Inventory Report",
+        "question": "Display stock records.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Inventory",
+        "primary_entity": "inventory",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "inventory",
+            "stock",
+            "item",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Report",
+            "Data",
+            "Statement",
+            "Inventory",
+            "Stock",
+            "Item"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed list of inventory and item stock records.",
+        "embedding_text": "Inventory Report | Display stock records. | List | Listing | Records | Details | Register | Report | Data | Statement | Inventory | Stock | Item"
+    },
+    {
+        "id": "tb064",
+        "pattern_id": "inventory_report",
+        "pattern_name": "Inventory Report",
+        "question": "View inventory details.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Inventory",
+        "primary_entity": "inventory",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "inventory",
+            "stock",
+            "item",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Report",
+            "Data",
+            "Statement",
+            "Inventory",
+            "Stock",
+            "Item"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed list of inventory and item stock records.",
+        "embedding_text": "Inventory Report | View inventory details. | List | Listing | Records | Details | Register | Report | Data | Statement | Inventory | Stock | Item"
+    },
+    {
+        "id": "tb065",
+        "pattern_id": "inventory_report",
+        "pattern_name": "Inventory Report",
+        "question": "Fetch inventory data.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Inventory",
+        "primary_entity": "inventory",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "inventory",
+            "stock",
+            "item",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Report",
+            "Data",
+            "Statement",
+            "Inventory",
+            "Stock",
+            "Item"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed list of inventory and item stock records.",
+        "embedding_text": "Inventory Report | Fetch inventory data. | List | Listing | Records | Details | Register | Report | Data | Statement | Inventory | Stock | Item"
+    },
+    {
+        "id": "tb066",
+        "pattern_id": "inventory_report",
+        "pattern_name": "Inventory Report",
+        "question": "Inventory listing.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Inventory",
+        "primary_entity": "inventory",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "inventory",
+            "stock",
+            "item",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Report",
+            "Data",
+            "Statement",
+            "Inventory",
+            "Stock",
+            "Item"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed list of inventory and item stock records.",
+        "embedding_text": "Inventory Report | Inventory listing. | List | Listing | Records | Details | Register | Report | Data | Statement | Inventory | Stock | Item"
+    },
+    {
+        "id": "tb067",
+        "pattern_id": "inventory_report",
+        "pattern_name": "Inventory Report",
+        "question": "Inventory table.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Inventory",
+        "primary_entity": "inventory",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "inventory",
+            "stock",
+            "item",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Report",
+            "Data",
+            "Statement",
+            "Inventory",
+            "Stock",
+            "Item"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed list of inventory and item stock records.",
+        "embedding_text": "Inventory Report | Inventory table. | List | Listing | Records | Details | Register | Report | Data | Statement | Inventory | Stock | Item"
+    },
+    {
+        "id": "tb068",
+        "pattern_id": "inventory_report",
+        "pattern_name": "Inventory Report",
+        "question": "Item stock report.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Inventory",
+        "primary_entity": "inventory",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "inventory",
+            "stock",
+            "item",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Report",
+            "Data",
+            "Statement",
+            "Inventory",
+            "Stock",
+            "Item"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed list of inventory and item stock records.",
+        "embedding_text": "Inventory Report | Item stock report. | List | Listing | Records | Details | Register | Report | Data | Statement | Inventory | Stock | Item"
+    },
+    {
+        "id": "tb069",
+        "pattern_id": "inventory_report",
+        "pattern_name": "Inventory Report",
+        "question": "Show item register.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Inventory",
+        "primary_entity": "inventory",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "inventory",
+            "stock",
+            "item",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Report",
+            "Data",
+            "Statement",
+            "Inventory",
+            "Stock",
+            "Item"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed list of inventory and item stock records.",
+        "embedding_text": "Inventory Report | Show item register. | List | Listing | Records | Details | Register | Report | Data | Statement | Inventory | Stock | Item"
+    },
+    {
+        "id": "tb070",
+        "pattern_id": "inventory_report",
+        "pattern_name": "Inventory Report",
+        "question": "Inventory statement.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Inventory",
+        "primary_entity": "inventory",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "inventory",
+            "stock",
+            "item",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Report",
+            "Data",
+            "Statement",
+            "Inventory",
+            "Stock",
+            "Item"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed list of inventory and item stock records.",
+        "embedding_text": "Inventory Report | Inventory statement. | List | Listing | Records | Details | Register | Report | Data | Statement | Inventory | Stock | Item"
+    },
+    {
+        "id": "tb071",
+        "pattern_id": "stock_movement",
+        "pattern_name": "Stock Movement",
+        "question": "Show stock movement.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Warehouse",
+        "primary_entity": "stock",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "warehouse",
+            "stock",
+            "movement",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Transactions",
+            "Report",
+            "History",
+            "Stock",
+            "Movement"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed transactional list of stock movement records across warehouses.",
+        "embedding_text": "Stock Movement | Show stock movement. | List | Listing | Records | Details | Register | Transactions | Report | History | Stock | Movement"
+    },
+    {
+        "id": "tb072",
+        "pattern_id": "stock_movement",
+        "pattern_name": "Stock Movement",
+        "question": "List stock transactions.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Warehouse",
+        "primary_entity": "stock",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "warehouse",
+            "stock",
+            "movement",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Transactions",
+            "Report",
+            "History",
+            "Stock",
+            "Movement"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed transactional list of stock movement records across warehouses.",
+        "embedding_text": "Stock Movement | List stock transactions. | List | Listing | Records | Details | Register | Transactions | Report | History | Stock | Movement"
+    },
+    {
+        "id": "tb073",
+        "pattern_id": "stock_movement",
+        "pattern_name": "Stock Movement",
+        "question": "Display stock movement records.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Warehouse",
+        "primary_entity": "stock",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "warehouse",
+            "stock",
+            "movement",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Transactions",
+            "Report",
+            "History",
+            "Stock",
+            "Movement"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed transactional list of stock movement records across warehouses.",
+        "embedding_text": "Stock Movement | Display stock movement records. | List | Listing | Records | Details | Register | Transactions | Report | History | Stock | Movement"
+    },
+    {
+        "id": "tb074",
+        "pattern_id": "stock_movement",
+        "pattern_name": "Stock Movement",
+        "question": "View stock ledger.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Warehouse",
+        "primary_entity": "stock",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "warehouse",
+            "stock",
+            "movement",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Transactions",
+            "Report",
+            "History",
+            "Stock",
+            "Movement"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed transactional list of stock movement records across warehouses.",
+        "embedding_text": "Stock Movement | View stock ledger. | List | Listing | Records | Details | Register | Transactions | Report | History | Stock | Movement"
+    },
+    {
+        "id": "tb075",
+        "pattern_id": "stock_movement",
+        "pattern_name": "Stock Movement",
+        "question": "Fetch stock movement history.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Warehouse",
+        "primary_entity": "stock",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "warehouse",
+            "stock",
+            "movement",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Transactions",
+            "Report",
+            "History",
+            "Stock",
+            "Movement"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed transactional list of stock movement records across warehouses.",
+        "embedding_text": "Stock Movement | Fetch stock movement history. | List | Listing | Records | Details | Register | Transactions | Report | History | Stock | Movement"
+    },
+    {
+        "id": "tb076",
+        "pattern_id": "stock_movement",
+        "pattern_name": "Stock Movement",
+        "question": "Stock movement report.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Warehouse",
+        "primary_entity": "stock",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "warehouse",
+            "stock",
+            "movement",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Transactions",
+            "Report",
+            "History",
+            "Stock",
+            "Movement"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed transactional list of stock movement records across warehouses.",
+        "embedding_text": "Stock Movement | Stock movement report. | List | Listing | Records | Details | Register | Transactions | Report | History | Stock | Movement"
+    },
+    {
+        "id": "tb077",
+        "pattern_id": "stock_movement",
+        "pattern_name": "Stock Movement",
+        "question": "Stock transaction table.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Warehouse",
+        "primary_entity": "stock",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "warehouse",
+            "stock",
+            "movement",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Transactions",
+            "Report",
+            "History",
+            "Stock",
+            "Movement"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed transactional list of stock movement records across warehouses.",
+        "embedding_text": "Stock Movement | Stock transaction table. | List | Listing | Records | Details | Register | Transactions | Report | History | Stock | Movement"
+    },
+    {
+        "id": "tb078",
+        "pattern_id": "stock_movement",
+        "pattern_name": "Stock Movement",
+        "question": "Stock movement listing.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Warehouse",
+        "primary_entity": "stock",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "warehouse",
+            "stock",
+            "movement",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Transactions",
+            "Report",
+            "History",
+            "Stock",
+            "Movement"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed transactional list of stock movement records across warehouses.",
+        "embedding_text": "Stock Movement | Stock movement listing. | List | Listing | Records | Details | Register | Transactions | Report | History | Stock | Movement"
+    },
+    {
+        "id": "tb079",
+        "pattern_id": "stock_movement",
+        "pattern_name": "Stock Movement",
+        "question": "Show stock transfer history.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Warehouse",
+        "primary_entity": "stock",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "warehouse",
+            "stock",
+            "movement",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Transactions",
+            "Report",
+            "History",
+            "Stock",
+            "Movement"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed transactional list of stock movement records across warehouses.",
+        "embedding_text": "Stock Movement | Show stock transfer history. | List | Listing | Records | Details | Register | Transactions | Report | History | Stock | Movement"
+    },
+    {
+        "id": "tb080",
+        "pattern_id": "stock_movement",
+        "pattern_name": "Stock Movement",
+        "question": "Stock movement register.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Warehouse",
+        "primary_entity": "stock",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "warehouse",
+            "stock",
+            "movement",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Transactions",
+            "Report",
+            "History",
+            "Stock",
+            "Movement"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed transactional list of stock movement records across warehouses.",
+        "embedding_text": "Stock Movement | Stock movement register. | List | Listing | Records | Details | Register | Transactions | Report | History | Stock | Movement"
+    },
+    {
+        "id": "tb081",
+        "pattern_id": "general_ledger",
+        "pattern_name": "General Ledger",
+        "question": "Show general ledger.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Finance",
+        "primary_entity": "ledger",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "ledger",
+            "journal_entry",
+            "finance",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Entries",
+            "Report",
+            "Statement",
+            "Ledger",
+            "Journal Entry"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed list of general ledger and journal entry records.",
+        "embedding_text": "General Ledger | Show general ledger. | List | Listing | Records | Details | Register | Entries | Report | Statement | Ledger | Journal Entry"
+    },
+    {
+        "id": "tb082",
+        "pattern_id": "general_ledger",
+        "pattern_name": "General Ledger",
+        "question": "List ledger entries.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Finance",
+        "primary_entity": "ledger",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "ledger",
+            "journal_entry",
+            "finance",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Entries",
+            "Report",
+            "Statement",
+            "Ledger",
+            "Journal Entry"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed list of general ledger and journal entry records.",
+        "embedding_text": "General Ledger | List ledger entries. | List | Listing | Records | Details | Register | Entries | Report | Statement | Ledger | Journal Entry"
+    },
+    {
+        "id": "tb083",
+        "pattern_id": "general_ledger",
+        "pattern_name": "General Ledger",
+        "question": "Display journal entries.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Finance",
+        "primary_entity": "ledger",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "ledger",
+            "journal_entry",
+            "finance",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Entries",
+            "Report",
+            "Statement",
+            "Ledger",
+            "Journal Entry"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed list of general ledger and journal entry records.",
+        "embedding_text": "General Ledger | Display journal entries. | List | Listing | Records | Details | Register | Entries | Report | Statement | Ledger | Journal Entry"
+    },
+    {
+        "id": "tb084",
+        "pattern_id": "general_ledger",
+        "pattern_name": "General Ledger",
+        "question": "View ledger details.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Finance",
+        "primary_entity": "ledger",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "ledger",
+            "journal_entry",
+            "finance",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Entries",
+            "Report",
+            "Statement",
+            "Ledger",
+            "Journal Entry"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed list of general ledger and journal entry records.",
+        "embedding_text": "General Ledger | View ledger details. | List | Listing | Records | Details | Register | Entries | Report | Statement | Ledger | Journal Entry"
+    },
+    {
+        "id": "tb085",
+        "pattern_id": "general_ledger",
+        "pattern_name": "General Ledger",
+        "question": "Fetch general ledger data.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Finance",
+        "primary_entity": "ledger",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "ledger",
+            "journal_entry",
+            "finance",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Entries",
+            "Report",
+            "Statement",
+            "Ledger",
+            "Journal Entry"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed list of general ledger and journal entry records.",
+        "embedding_text": "General Ledger | Fetch general ledger data. | List | Listing | Records | Details | Register | Entries | Report | Statement | Ledger | Journal Entry"
+    },
+    {
+        "id": "tb086",
+        "pattern_id": "general_ledger",
+        "pattern_name": "General Ledger",
+        "question": "Ledger report.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Finance",
+        "primary_entity": "ledger",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "ledger",
+            "journal_entry",
+            "finance",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Entries",
+            "Report",
+            "Statement",
+            "Ledger",
+            "Journal Entry"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed list of general ledger and journal entry records.",
+        "embedding_text": "General Ledger | Ledger report. | List | Listing | Records | Details | Register | Entries | Report | Statement | Ledger | Journal Entry"
+    },
+    {
+        "id": "tb087",
+        "pattern_id": "general_ledger",
+        "pattern_name": "General Ledger",
+        "question": "Journal entry table.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Finance",
+        "primary_entity": "ledger",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "ledger",
+            "journal_entry",
+            "finance",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Entries",
+            "Report",
+            "Statement",
+            "Ledger",
+            "Journal Entry"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed list of general ledger and journal entry records.",
+        "embedding_text": "General Ledger | Journal entry table. | List | Listing | Records | Details | Register | Entries | Report | Statement | Ledger | Journal Entry"
+    },
+    {
+        "id": "tb088",
+        "pattern_id": "general_ledger",
+        "pattern_name": "General Ledger",
+        "question": "Ledger listing.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Finance",
+        "primary_entity": "ledger",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "ledger",
+            "journal_entry",
+            "finance",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Entries",
+            "Report",
+            "Statement",
+            "Ledger",
+            "Journal Entry"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed list of general ledger and journal entry records.",
+        "embedding_text": "General Ledger | Ledger listing. | List | Listing | Records | Details | Register | Entries | Report | Statement | Ledger | Journal Entry"
+    },
+    {
+        "id": "tb089",
+        "pattern_id": "general_ledger",
+        "pattern_name": "General Ledger",
+        "question": "Show accounting ledger.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Finance",
+        "primary_entity": "ledger",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "ledger",
+            "journal_entry",
+            "finance",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Entries",
+            "Report",
+            "Statement",
+            "Ledger",
+            "Journal Entry"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed list of general ledger and journal entry records.",
+        "embedding_text": "General Ledger | Show accounting ledger. | List | Listing | Records | Details | Register | Entries | Report | Statement | Ledger | Journal Entry"
+    },
+    {
+        "id": "tb090",
+        "pattern_id": "general_ledger",
+        "pattern_name": "General Ledger",
+        "question": "General ledger statement.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Finance",
+        "primary_entity": "ledger",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "ledger",
+            "journal_entry",
+            "finance",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Entries",
+            "Report",
+            "Statement",
+            "Ledger",
+            "Journal Entry"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed list of general ledger and journal entry records.",
+        "embedding_text": "General Ledger | General ledger statement. | List | Listing | Records | Details | Register | Entries | Report | Statement | Ledger | Journal Entry"
+    },
+    {
+        "id": "tb091",
+        "pattern_id": "outstanding_invoice_list",
+        "pattern_name": "Outstanding Invoice List",
+        "question": "Show outstanding invoices.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Accounts Receivable",
+        "primary_entity": "sales_invoice",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "invoice",
+            "outstanding",
+            "receivables",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Report",
+            "Statement",
+            "Outstanding",
+            "Pending Payment",
+            "Invoice"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed list of unpaid or overdue invoice records.",
+        "embedding_text": "Outstanding Invoice List | Show outstanding invoices. | List | Listing | Records | Details | Register | Report | Statement | Outstanding | Pending Payment | Invoice"
+    },
+    {
+        "id": "tb092",
+        "pattern_id": "outstanding_invoice_list",
+        "pattern_name": "Outstanding Invoice List",
+        "question": "List unpaid invoices.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Accounts Receivable",
+        "primary_entity": "sales_invoice",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "invoice",
+            "outstanding",
+            "receivables",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Report",
+            "Statement",
+            "Outstanding",
+            "Pending Payment",
+            "Invoice"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed list of unpaid or overdue invoice records.",
+        "embedding_text": "Outstanding Invoice List | List unpaid invoices. | List | Listing | Records | Details | Register | Report | Statement | Outstanding | Pending Payment | Invoice"
+    },
+    {
+        "id": "tb093",
+        "pattern_id": "outstanding_invoice_list",
+        "pattern_name": "Outstanding Invoice List",
+        "question": "Display overdue invoice records.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Accounts Receivable",
+        "primary_entity": "sales_invoice",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "invoice",
+            "outstanding",
+            "receivables",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Report",
+            "Statement",
+            "Outstanding",
+            "Pending Payment",
+            "Invoice"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed list of unpaid or overdue invoice records.",
+        "embedding_text": "Outstanding Invoice List | Display overdue invoice records. | List | Listing | Records | Details | Register | Report | Statement | Outstanding | Pending Payment | Invoice"
+    },
+    {
+        "id": "tb094",
+        "pattern_id": "outstanding_invoice_list",
+        "pattern_name": "Outstanding Invoice List",
+        "question": "View outstanding invoice details.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Accounts Receivable",
+        "primary_entity": "sales_invoice",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "invoice",
+            "outstanding",
+            "receivables",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Report",
+            "Statement",
+            "Outstanding",
+            "Pending Payment",
+            "Invoice"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed list of unpaid or overdue invoice records.",
+        "embedding_text": "Outstanding Invoice List | View outstanding invoice details. | List | Listing | Records | Details | Register | Report | Statement | Outstanding | Pending Payment | Invoice"
+    },
+    {
+        "id": "tb095",
+        "pattern_id": "outstanding_invoice_list",
+        "pattern_name": "Outstanding Invoice List",
+        "question": "Fetch pending invoices.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Accounts Receivable",
+        "primary_entity": "sales_invoice",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "invoice",
+            "outstanding",
+            "receivables",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Report",
+            "Statement",
+            "Outstanding",
+            "Pending Payment",
+            "Invoice"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed list of unpaid or overdue invoice records.",
+        "embedding_text": "Outstanding Invoice List | Fetch pending invoices. | List | Listing | Records | Details | Register | Report | Statement | Outstanding | Pending Payment | Invoice"
+    },
+    {
+        "id": "tb096",
+        "pattern_id": "outstanding_invoice_list",
+        "pattern_name": "Outstanding Invoice List",
+        "question": "Outstanding invoice report.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Accounts Receivable",
+        "primary_entity": "sales_invoice",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "invoice",
+            "outstanding",
+            "receivables",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Report",
+            "Statement",
+            "Outstanding",
+            "Pending Payment",
+            "Invoice"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed list of unpaid or overdue invoice records.",
+        "embedding_text": "Outstanding Invoice List | Outstanding invoice report. | List | Listing | Records | Details | Register | Report | Statement | Outstanding | Pending Payment | Invoice"
+    },
+    {
+        "id": "tb097",
+        "pattern_id": "outstanding_invoice_list",
+        "pattern_name": "Outstanding Invoice List",
+        "question": "Unpaid invoice table.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Accounts Receivable",
+        "primary_entity": "sales_invoice",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "invoice",
+            "outstanding",
+            "receivables",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Report",
+            "Statement",
+            "Outstanding",
+            "Pending Payment",
+            "Invoice"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed list of unpaid or overdue invoice records.",
+        "embedding_text": "Outstanding Invoice List | Unpaid invoice table. | List | Listing | Records | Details | Register | Report | Statement | Outstanding | Pending Payment | Invoice"
+    },
+    {
+        "id": "tb098",
+        "pattern_id": "outstanding_invoice_list",
+        "pattern_name": "Outstanding Invoice List",
+        "question": "Outstanding invoice listing.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Accounts Receivable",
+        "primary_entity": "sales_invoice",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "invoice",
+            "outstanding",
+            "receivables",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Report",
+            "Statement",
+            "Outstanding",
+            "Pending Payment",
+            "Invoice"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed list of unpaid or overdue invoice records.",
+        "embedding_text": "Outstanding Invoice List | Outstanding invoice listing. | List | Listing | Records | Details | Register | Report | Statement | Outstanding | Pending Payment | Invoice"
+    },
+    {
+        "id": "tb099",
+        "pattern_id": "outstanding_invoice_list",
+        "pattern_name": "Outstanding Invoice List",
+        "question": "Show overdue invoice register.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Accounts Receivable",
+        "primary_entity": "sales_invoice",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "invoice",
+            "outstanding",
+            "receivables",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Report",
+            "Statement",
+            "Outstanding",
+            "Pending Payment",
+            "Invoice"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed list of unpaid or overdue invoice records.",
+        "embedding_text": "Outstanding Invoice List | Show overdue invoice register. | List | Listing | Records | Details | Register | Report | Statement | Outstanding | Pending Payment | Invoice"
+    },
+    {
+        "id": "tb100",
+        "pattern_id": "outstanding_invoice_list",
+        "pattern_name": "Outstanding Invoice List",
+        "question": "Pending invoice statement.",
+        "intent": "table",
+        "dashboard_type": "table",
+        "business_domain": "Accounts Receivable",
+        "primary_entity": "sales_invoice",
+        "visualization_candidates": [
+            {
+                "type": "table",
+                "score": 0.99
+            },
+            {
+                "type": "kpi_card",
+                "score": 0.5
+            }
+        ],
+        "secondary_chart": "",
+        "kpis": [],
+        "layout": "dashboard",
+        "tags": [
+            "invoice",
+            "outstanding",
+            "receivables",
+            "table",
+            "list",
+            "dashboard",
+            "records"
+        ],
+        "aliases": [
+            "List",
+            "Listing",
+            "Records",
+            "Details",
+            "Register",
+            "Report",
+            "Statement",
+            "Outstanding",
+            "Pending Payment",
+            "Invoice"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Retrieve a detailed list of unpaid or overdue invoice records.",
+        "embedding_text": "Outstanding Invoice List | Pending invoice statement. | List | Listing | Records | Details | Register | Report | Statement | Outstanding | Pending Payment | Invoice"
+    }
+]

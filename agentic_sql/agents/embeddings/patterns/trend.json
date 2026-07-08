@@ -1,0 +1,4708 @@
+[
+    {
+        "id": "t001",
+        "question": "Show monthly revenue trend.",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "posting_month",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.97
+            },
+            {
+                "type": "area_chart",
+                "score": 0.9
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "month_over_month_growth",
+            "average_monthly_revenue"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "revenue",
+            "sales",
+            "trend",
+            "monthly",
+            "growth",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Revenue",
+            "Sales",
+            "Turnover",
+            "Income",
+            "Growth",
+            "Trend",
+            "Month over Month",
+            "MoM",
+            "Timeline",
+            "Progression"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Visualize how revenue has changed on a monthly basis to identify growth patterns and seasonal fluctuations.",
+        "embedding_text": "Monthly Revenue Trend | Show monthly revenue trend. | Revenue | Sales | Turnover | Income | Growth | Trend | Month over Month | MoM | Timeline | Progression"
+    },
+    {
+        "id": "t002",
+        "question": "Revenue over time.",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "posting_month",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.97
+            },
+            {
+                "type": "area_chart",
+                "score": 0.9
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "month_over_month_growth",
+            "average_monthly_revenue"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "revenue",
+            "sales",
+            "trend",
+            "monthly",
+            "growth",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Revenue",
+            "Sales",
+            "Turnover",
+            "Income",
+            "Growth",
+            "Trend",
+            "Month over Month",
+            "MoM",
+            "Timeline",
+            "Progression"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Visualize how revenue has changed on a monthly basis to identify growth patterns and seasonal fluctuations.",
+        "embedding_text": "Monthly Revenue Trend | Revenue over time. | Revenue | Sales | Turnover | Income | Growth | Trend | Month over Month | MoM | Timeline | Progression"
+    },
+    {
+        "id": "t003",
+        "question": "How has revenue changed?",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "posting_month",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.97
+            },
+            {
+                "type": "area_chart",
+                "score": 0.9
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "month_over_month_growth",
+            "average_monthly_revenue"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "revenue",
+            "sales",
+            "trend",
+            "monthly",
+            "growth",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Revenue",
+            "Sales",
+            "Turnover",
+            "Income",
+            "Growth",
+            "Trend",
+            "Month over Month",
+            "MoM",
+            "Timeline",
+            "Progression"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Visualize how revenue has changed on a monthly basis to identify growth patterns and seasonal fluctuations.",
+        "embedding_text": "Monthly Revenue Trend | How has revenue changed? | Revenue | Sales | Turnover | Income | Growth | Trend | Month over Month | MoM | Timeline | Progression"
+    },
+    {
+        "id": "t004",
+        "question": "Monthly sales trend.",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "posting_month",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.97
+            },
+            {
+                "type": "area_chart",
+                "score": 0.9
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "month_over_month_growth",
+            "average_monthly_revenue"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "revenue",
+            "sales",
+            "trend",
+            "monthly",
+            "growth",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Revenue",
+            "Sales",
+            "Turnover",
+            "Income",
+            "Growth",
+            "Trend",
+            "Month over Month",
+            "MoM",
+            "Timeline",
+            "Progression"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Visualize how revenue has changed on a monthly basis to identify growth patterns and seasonal fluctuations.",
+        "embedding_text": "Monthly Revenue Trend | Monthly sales trend. | Revenue | Sales | Turnover | Income | Growth | Trend | Month over Month | MoM | Timeline | Progression"
+    },
+    {
+        "id": "t005",
+        "question": "Revenue growth by month.",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "posting_month",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.97
+            },
+            {
+                "type": "area_chart",
+                "score": 0.9
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "month_over_month_growth",
+            "average_monthly_revenue"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "revenue",
+            "sales",
+            "trend",
+            "monthly",
+            "growth",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Revenue",
+            "Sales",
+            "Turnover",
+            "Income",
+            "Growth",
+            "Trend",
+            "Month over Month",
+            "MoM",
+            "Timeline",
+            "Progression"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Visualize how revenue has changed on a monthly basis to identify growth patterns and seasonal fluctuations.",
+        "embedding_text": "Monthly Revenue Trend | Revenue growth by month. | Revenue | Sales | Turnover | Income | Growth | Trend | Month over Month | MoM | Timeline | Progression"
+    },
+    {
+        "id": "t006",
+        "question": "Revenue timeline.",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "posting_month",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.97
+            },
+            {
+                "type": "area_chart",
+                "score": 0.9
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "month_over_month_growth",
+            "average_monthly_revenue"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "revenue",
+            "sales",
+            "trend",
+            "monthly",
+            "growth",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Revenue",
+            "Sales",
+            "Turnover",
+            "Income",
+            "Growth",
+            "Trend",
+            "Month over Month",
+            "MoM",
+            "Timeline",
+            "Progression"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Visualize how revenue has changed on a monthly basis to identify growth patterns and seasonal fluctuations.",
+        "embedding_text": "Monthly Revenue Trend | Revenue timeline. | Revenue | Sales | Turnover | Income | Growth | Trend | Month over Month | MoM | Timeline | Progression"
+    },
+    {
+        "id": "t007",
+        "question": "Track revenue over time.",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "posting_month",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.97
+            },
+            {
+                "type": "area_chart",
+                "score": 0.9
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "month_over_month_growth",
+            "average_monthly_revenue"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "revenue",
+            "sales",
+            "trend",
+            "monthly",
+            "growth",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Revenue",
+            "Sales",
+            "Turnover",
+            "Income",
+            "Growth",
+            "Trend",
+            "Month over Month",
+            "MoM",
+            "Timeline",
+            "Progression"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Visualize how revenue has changed on a monthly basis to identify growth patterns and seasonal fluctuations.",
+        "embedding_text": "Monthly Revenue Trend | Track revenue over time. | Revenue | Sales | Turnover | Income | Growth | Trend | Month over Month | MoM | Timeline | Progression"
+    },
+    {
+        "id": "t008",
+        "question": "Quarterly revenue trend",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "posting_date",
+        "time_granularity": "quarterly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.95
+            },
+            {
+                "type": "area_chart",
+                "score": 0.88
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "quarter_over_quarter_growth",
+            "average_quarterly_revenue"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "revenue",
+            "sales",
+            "trend",
+            "quarterly",
+            "growth",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Revenue",
+            "Sales",
+            "Turnover",
+            "Growth",
+            "QoQ",
+            "Quarter over Quarter",
+            "Trend",
+            "Timeline"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Track quarterly revenue movement to understand growth trajectory across business quarters.",
+        "embedding_text": "Quarterly Revenue Trend | Quarterly revenue trend | Revenue | Sales | Turnover | Growth | QoQ | Quarter over Quarter | Trend | Timeline"
+    },
+    {
+        "id": "t009",
+        "question": "Revenue by quarter",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "posting_date",
+        "time_granularity": "quarterly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.95
+            },
+            {
+                "type": "area_chart",
+                "score": 0.88
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "quarter_over_quarter_growth",
+            "average_quarterly_revenue"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "revenue",
+            "sales",
+            "trend",
+            "quarterly",
+            "growth",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Revenue",
+            "Sales",
+            "Turnover",
+            "Growth",
+            "QoQ",
+            "Quarter over Quarter",
+            "Trend",
+            "Timeline"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Track quarterly revenue movement to understand growth trajectory across business quarters.",
+        "embedding_text": "Quarterly Revenue Trend | Revenue by quarter | Revenue | Sales | Turnover | Growth | QoQ | Quarter over Quarter | Trend | Timeline"
+    },
+    {
+        "id": "t010",
+        "question": "How is revenue trending each quarter?",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "posting_date",
+        "time_granularity": "quarterly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.95
+            },
+            {
+                "type": "area_chart",
+                "score": 0.88
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "quarter_over_quarter_growth",
+            "average_quarterly_revenue"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "revenue",
+            "sales",
+            "trend",
+            "quarterly",
+            "growth",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Revenue",
+            "Sales",
+            "Turnover",
+            "Growth",
+            "QoQ",
+            "Quarter over Quarter",
+            "Trend",
+            "Timeline"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Track quarterly revenue movement to understand growth trajectory across business quarters.",
+        "embedding_text": "Quarterly Revenue Trend | How is revenue trending each quarter? | Revenue | Sales | Turnover | Growth | QoQ | Quarter over Quarter | Trend | Timeline"
+    },
+    {
+        "id": "t011",
+        "question": "Quarter over quarter revenue growth",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "posting_date",
+        "time_granularity": "quarterly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.95
+            },
+            {
+                "type": "area_chart",
+                "score": 0.88
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "quarter_over_quarter_growth",
+            "average_quarterly_revenue"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "revenue",
+            "sales",
+            "trend",
+            "quarterly",
+            "growth",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Revenue",
+            "Sales",
+            "Turnover",
+            "Growth",
+            "QoQ",
+            "Quarter over Quarter",
+            "Trend",
+            "Timeline"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Track quarterly revenue movement to understand growth trajectory across business quarters.",
+        "embedding_text": "Quarterly Revenue Trend | Quarter over quarter revenue growth | Revenue | Sales | Turnover | Growth | QoQ | Quarter over Quarter | Trend | Timeline"
+    },
+    {
+        "id": "t012",
+        "question": "Quarterly sales performance over time",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "posting_date",
+        "time_granularity": "quarterly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.95
+            },
+            {
+                "type": "area_chart",
+                "score": 0.88
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "quarter_over_quarter_growth",
+            "average_quarterly_revenue"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "revenue",
+            "sales",
+            "trend",
+            "quarterly",
+            "growth",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Revenue",
+            "Sales",
+            "Turnover",
+            "Growth",
+            "QoQ",
+            "Quarter over Quarter",
+            "Trend",
+            "Timeline"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Track quarterly revenue movement to understand growth trajectory across business quarters.",
+        "embedding_text": "Quarterly Revenue Trend | Quarterly sales performance over time | Revenue | Sales | Turnover | Growth | QoQ | Quarter over Quarter | Trend | Timeline"
+    },
+    {
+        "id": "t013",
+        "question": "Revenue trend across quarters",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "posting_date",
+        "time_granularity": "quarterly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.95
+            },
+            {
+                "type": "area_chart",
+                "score": 0.88
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "quarter_over_quarter_growth",
+            "average_quarterly_revenue"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "revenue",
+            "sales",
+            "trend",
+            "quarterly",
+            "growth",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Revenue",
+            "Sales",
+            "Turnover",
+            "Growth",
+            "QoQ",
+            "Quarter over Quarter",
+            "Trend",
+            "Timeline"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Track quarterly revenue movement to understand growth trajectory across business quarters.",
+        "embedding_text": "Quarterly Revenue Trend | Revenue trend across quarters | Revenue | Sales | Turnover | Growth | QoQ | Quarter over Quarter | Trend | Timeline"
+    },
+    {
+        "id": "t014",
+        "question": "Yearly revenue trend",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "posting_year",
+        "time_granularity": "yearly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.9
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.88
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "year_over_year_growth",
+            "average_yearly_revenue"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "revenue",
+            "sales",
+            "trend",
+            "yearly",
+            "growth",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Revenue",
+            "Sales",
+            "Turnover",
+            "Growth",
+            "YoY",
+            "Year over Year",
+            "Annual",
+            "Trend",
+            "Historical"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Compare annual revenue figures over multiple years to evaluate long-term business growth.",
+        "embedding_text": "Yearly Revenue Trend | Yearly revenue trend | Revenue | Sales | Turnover | Growth | YoY | Year over Year | Annual | Trend | Historical"
+    },
+    {
+        "id": "t015",
+        "question": "Annual revenue growth",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "posting_year",
+        "time_granularity": "yearly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.9
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.88
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "year_over_year_growth",
+            "average_yearly_revenue"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "revenue",
+            "sales",
+            "trend",
+            "yearly",
+            "growth",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Revenue",
+            "Sales",
+            "Turnover",
+            "Growth",
+            "YoY",
+            "Year over Year",
+            "Annual",
+            "Trend",
+            "Historical"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Compare annual revenue figures over multiple years to evaluate long-term business growth.",
+        "embedding_text": "Yearly Revenue Trend | Annual revenue growth | Revenue | Sales | Turnover | Growth | YoY | Year over Year | Annual | Trend | Historical"
+    },
+    {
+        "id": "t016",
+        "question": "Year over year revenue comparison",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "posting_year",
+        "time_granularity": "yearly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.9
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.88
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "year_over_year_growth",
+            "average_yearly_revenue"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "revenue",
+            "sales",
+            "trend",
+            "yearly",
+            "growth",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Revenue",
+            "Sales",
+            "Turnover",
+            "Growth",
+            "YoY",
+            "Year over Year",
+            "Annual",
+            "Trend",
+            "Historical"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Compare annual revenue figures over multiple years to evaluate long-term business growth.",
+        "embedding_text": "Yearly Revenue Trend | Year over year revenue comparison | Revenue | Sales | Turnover | Growth | YoY | Year over Year | Annual | Trend | Historical"
+    },
+    {
+        "id": "t017",
+        "question": "How has revenue grown annually?",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "posting_year",
+        "time_granularity": "yearly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.9
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.88
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "year_over_year_growth",
+            "average_yearly_revenue"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "revenue",
+            "sales",
+            "trend",
+            "yearly",
+            "growth",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Revenue",
+            "Sales",
+            "Turnover",
+            "Growth",
+            "YoY",
+            "Year over Year",
+            "Annual",
+            "Trend",
+            "Historical"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Compare annual revenue figures over multiple years to evaluate long-term business growth.",
+        "embedding_text": "Yearly Revenue Trend | How has revenue grown annually? | Revenue | Sales | Turnover | Growth | YoY | Year over Year | Annual | Trend | Historical"
+    },
+    {
+        "id": "t018",
+        "question": "Revenue trend across years",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "posting_year",
+        "time_granularity": "yearly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.9
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.88
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "year_over_year_growth",
+            "average_yearly_revenue"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "revenue",
+            "sales",
+            "trend",
+            "yearly",
+            "growth",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Revenue",
+            "Sales",
+            "Turnover",
+            "Growth",
+            "YoY",
+            "Year over Year",
+            "Annual",
+            "Trend",
+            "Historical"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Compare annual revenue figures over multiple years to evaluate long-term business growth.",
+        "embedding_text": "Yearly Revenue Trend | Revenue trend across years | Revenue | Sales | Turnover | Growth | YoY | Year over Year | Annual | Trend | Historical"
+    },
+    {
+        "id": "t019",
+        "question": "Annual sales performance over time",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "posting_year",
+        "time_granularity": "yearly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.9
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.88
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "year_over_year_growth",
+            "average_yearly_revenue"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "revenue",
+            "sales",
+            "trend",
+            "yearly",
+            "growth",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Revenue",
+            "Sales",
+            "Turnover",
+            "Growth",
+            "YoY",
+            "Year over Year",
+            "Annual",
+            "Trend",
+            "Historical"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Compare annual revenue figures over multiple years to evaluate long-term business growth.",
+        "embedding_text": "Yearly Revenue Trend | Annual sales performance over time | Revenue | Sales | Turnover | Growth | YoY | Year over Year | Annual | Trend | Historical"
+    },
+    {
+        "id": "t020",
+        "question": "Show profit trend.",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Profitability",
+        "primary_measure": "profit",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.96
+            },
+            {
+                "type": "area_chart",
+                "score": 0.89
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_profit",
+            "profit_growth_rate",
+            "average_monthly_profit"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "profit",
+            "margin",
+            "earnings",
+            "trend",
+            "monthly",
+            "growth",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Profit",
+            "Margin",
+            "Earnings",
+            "Growth",
+            "Trend",
+            "Timeline",
+            "Progression",
+            "Historical"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Track profit movement over time to identify profitability trends and margin shifts.",
+        "embedding_text": "Profit Trend | Show profit trend. | Profit | Margin | Earnings | Growth | Trend | Timeline | Progression | Historical"
+    },
+    {
+        "id": "t021",
+        "question": "How has profit changed over time?",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Profitability",
+        "primary_measure": "profit",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.96
+            },
+            {
+                "type": "area_chart",
+                "score": 0.89
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_profit",
+            "profit_growth_rate",
+            "average_monthly_profit"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "profit",
+            "margin",
+            "earnings",
+            "trend",
+            "monthly",
+            "growth",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Profit",
+            "Margin",
+            "Earnings",
+            "Growth",
+            "Trend",
+            "Timeline",
+            "Progression",
+            "Historical"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Track profit movement over time to identify profitability trends and margin shifts.",
+        "embedding_text": "Profit Trend | How has profit changed over time? | Profit | Margin | Earnings | Growth | Trend | Timeline | Progression | Historical"
+    },
+    {
+        "id": "t022",
+        "question": "Monthly profit trend.",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Profitability",
+        "primary_measure": "profit",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.96
+            },
+            {
+                "type": "area_chart",
+                "score": 0.89
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_profit",
+            "profit_growth_rate",
+            "average_monthly_profit"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "profit",
+            "margin",
+            "earnings",
+            "trend",
+            "monthly",
+            "growth",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Profit",
+            "Margin",
+            "Earnings",
+            "Growth",
+            "Trend",
+            "Timeline",
+            "Progression",
+            "Historical"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Track profit movement over time to identify profitability trends and margin shifts.",
+        "embedding_text": "Profit Trend | Monthly profit trend. | Profit | Margin | Earnings | Growth | Trend | Timeline | Progression | Historical"
+    },
+    {
+        "id": "t023",
+        "question": "Profit growth analysis.",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Profitability",
+        "primary_measure": "profit",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.96
+            },
+            {
+                "type": "area_chart",
+                "score": 0.89
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_profit",
+            "profit_growth_rate",
+            "average_monthly_profit"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "profit",
+            "margin",
+            "earnings",
+            "trend",
+            "monthly",
+            "growth",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Profit",
+            "Margin",
+            "Earnings",
+            "Growth",
+            "Trend",
+            "Timeline",
+            "Progression",
+            "Historical"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Track profit movement over time to identify profitability trends and margin shifts.",
+        "embedding_text": "Profit Trend | Profit growth analysis. | Profit | Margin | Earnings | Growth | Trend | Timeline | Progression | Historical"
+    },
+    {
+        "id": "t024",
+        "question": "Track profit over time.",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Profitability",
+        "primary_measure": "profit",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.96
+            },
+            {
+                "type": "area_chart",
+                "score": 0.89
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_profit",
+            "profit_growth_rate",
+            "average_monthly_profit"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "profit",
+            "margin",
+            "earnings",
+            "trend",
+            "monthly",
+            "growth",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Profit",
+            "Margin",
+            "Earnings",
+            "Growth",
+            "Trend",
+            "Timeline",
+            "Progression",
+            "Historical"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Track profit movement over time to identify profitability trends and margin shifts.",
+        "embedding_text": "Profit Trend | Track profit over time. | Profit | Margin | Earnings | Growth | Trend | Timeline | Progression | Historical"
+    },
+    {
+        "id": "t025",
+        "question": "Profit timeline.",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Profitability",
+        "primary_measure": "profit",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.96
+            },
+            {
+                "type": "area_chart",
+                "score": 0.89
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_profit",
+            "profit_growth_rate",
+            "average_monthly_profit"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "profit",
+            "margin",
+            "earnings",
+            "trend",
+            "monthly",
+            "growth",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Profit",
+            "Margin",
+            "Earnings",
+            "Growth",
+            "Trend",
+            "Timeline",
+            "Progression",
+            "Historical"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Track profit movement over time to identify profitability trends and margin shifts.",
+        "embedding_text": "Profit Trend | Profit timeline. | Profit | Margin | Earnings | Growth | Trend | Timeline | Progression | Historical"
+    },
+    {
+        "id": "t026",
+        "question": "Profit performance history.",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Profitability",
+        "primary_measure": "profit",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.96
+            },
+            {
+                "type": "area_chart",
+                "score": 0.89
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_profit",
+            "profit_growth_rate",
+            "average_monthly_profit"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "profit",
+            "margin",
+            "earnings",
+            "trend",
+            "monthly",
+            "growth",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Profit",
+            "Margin",
+            "Earnings",
+            "Growth",
+            "Trend",
+            "Timeline",
+            "Progression",
+            "Historical"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Track profit movement over time to identify profitability trends and margin shifts.",
+        "embedding_text": "Profit Trend | Profit performance history. | Profit | Margin | Earnings | Growth | Trend | Timeline | Progression | Historical"
+    },
+    {
+        "id": "t027",
+        "question": "Show purchase trend.",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Purchasing",
+        "primary_measure": "purchase_amount",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.95
+            },
+            {
+                "type": "area_chart",
+                "score": 0.87
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_purchase_value",
+            "purchase_growth_rate",
+            "average_monthly_purchase"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "purchase",
+            "procurement",
+            "supplier",
+            "trend",
+            "monthly",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Purchase",
+            "Procurement",
+            "Buying",
+            "Spend",
+            "Trend",
+            "Timeline",
+            "Historical"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Analyze how procurement spend has evolved over time to monitor purchasing activity.",
+        "embedding_text": "Purchase Trend | Show purchase trend. | Purchase | Procurement | Buying | Spend | Trend | Timeline | Historical"
+    },
+    {
+        "id": "t028",
+        "question": "Purchase amount over time.",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Purchasing",
+        "primary_measure": "purchase_amount",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.95
+            },
+            {
+                "type": "area_chart",
+                "score": 0.87
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_purchase_value",
+            "purchase_growth_rate",
+            "average_monthly_purchase"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "purchase",
+            "procurement",
+            "supplier",
+            "trend",
+            "monthly",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Purchase",
+            "Procurement",
+            "Buying",
+            "Spend",
+            "Trend",
+            "Timeline",
+            "Historical"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Analyze how procurement spend has evolved over time to monitor purchasing activity.",
+        "embedding_text": "Purchase Trend | Purchase amount over time. | Purchase | Procurement | Buying | Spend | Trend | Timeline | Historical"
+    },
+    {
+        "id": "t029",
+        "question": "How has procurement spend changed?",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Purchasing",
+        "primary_measure": "purchase_amount",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.95
+            },
+            {
+                "type": "area_chart",
+                "score": 0.87
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_purchase_value",
+            "purchase_growth_rate",
+            "average_monthly_purchase"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "purchase",
+            "procurement",
+            "supplier",
+            "trend",
+            "monthly",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Purchase",
+            "Procurement",
+            "Buying",
+            "Spend",
+            "Trend",
+            "Timeline",
+            "Historical"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Analyze how procurement spend has evolved over time to monitor purchasing activity.",
+        "embedding_text": "Purchase Trend | How has procurement spend changed? | Purchase | Procurement | Buying | Spend | Trend | Timeline | Historical"
+    },
+    {
+        "id": "t030",
+        "question": "Monthly purchase trend.",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Purchasing",
+        "primary_measure": "purchase_amount",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.95
+            },
+            {
+                "type": "area_chart",
+                "score": 0.87
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_purchase_value",
+            "purchase_growth_rate",
+            "average_monthly_purchase"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "purchase",
+            "procurement",
+            "supplier",
+            "trend",
+            "monthly",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Purchase",
+            "Procurement",
+            "Buying",
+            "Spend",
+            "Trend",
+            "Timeline",
+            "Historical"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Analyze how procurement spend has evolved over time to monitor purchasing activity.",
+        "embedding_text": "Purchase Trend | Monthly purchase trend. | Purchase | Procurement | Buying | Spend | Trend | Timeline | Historical"
+    },
+    {
+        "id": "t031",
+        "question": "Track purchasing activity over time.",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Purchasing",
+        "primary_measure": "purchase_amount",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.95
+            },
+            {
+                "type": "area_chart",
+                "score": 0.87
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_purchase_value",
+            "purchase_growth_rate",
+            "average_monthly_purchase"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "purchase",
+            "procurement",
+            "supplier",
+            "trend",
+            "monthly",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Purchase",
+            "Procurement",
+            "Buying",
+            "Spend",
+            "Trend",
+            "Timeline",
+            "Historical"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Analyze how procurement spend has evolved over time to monitor purchasing activity.",
+        "embedding_text": "Purchase Trend | Track purchasing activity over time. | Purchase | Procurement | Buying | Spend | Trend | Timeline | Historical"
+    },
+    {
+        "id": "t032",
+        "question": "Purchase history analysis.",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Purchasing",
+        "primary_measure": "purchase_amount",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.95
+            },
+            {
+                "type": "area_chart",
+                "score": 0.87
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_purchase_value",
+            "purchase_growth_rate",
+            "average_monthly_purchase"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "purchase",
+            "procurement",
+            "supplier",
+            "trend",
+            "monthly",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Purchase",
+            "Procurement",
+            "Buying",
+            "Spend",
+            "Trend",
+            "Timeline",
+            "Historical"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Analyze how procurement spend has evolved over time to monitor purchasing activity.",
+        "embedding_text": "Purchase Trend | Purchase history analysis. | Purchase | Procurement | Buying | Spend | Trend | Timeline | Historical"
+    },
+    {
+        "id": "t033",
+        "question": "Customer growth trend",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Sales",
+        "primary_measure": "customer_count",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.94
+            },
+            {
+                "type": "area_chart",
+                "score": 0.86
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_customers",
+            "new_customer_growth_rate",
+            "customer_retention_rate"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "customer",
+            "client",
+            "growth",
+            "trend",
+            "monthly",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Customer",
+            "Client",
+            "Account",
+            "Growth",
+            "Increase",
+            "Trend",
+            "Timeline"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Track how the customer base has grown over time to measure acquisition and retention.",
+        "embedding_text": "Customer Growth Trend | Customer growth trend | Customer | Client | Account | Growth | Increase | Trend | Timeline"
+    },
+    {
+        "id": "t034",
+        "question": "How is my customer base growing?",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Sales",
+        "primary_measure": "customer_count",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.94
+            },
+            {
+                "type": "area_chart",
+                "score": 0.86
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_customers",
+            "new_customer_growth_rate",
+            "customer_retention_rate"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "customer",
+            "client",
+            "growth",
+            "trend",
+            "monthly",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Customer",
+            "Client",
+            "Account",
+            "Growth",
+            "Increase",
+            "Trend",
+            "Timeline"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Track how the customer base has grown over time to measure acquisition and retention.",
+        "embedding_text": "Customer Growth Trend | How is my customer base growing? | Customer | Client | Account | Growth | Increase | Trend | Timeline"
+    },
+    {
+        "id": "t035",
+        "question": "New customer acquisition over time",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Sales",
+        "primary_measure": "customer_count",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.94
+            },
+            {
+                "type": "area_chart",
+                "score": 0.86
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_customers",
+            "new_customer_growth_rate",
+            "customer_retention_rate"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "customer",
+            "client",
+            "growth",
+            "trend",
+            "monthly",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Customer",
+            "Client",
+            "Account",
+            "Growth",
+            "Increase",
+            "Trend",
+            "Timeline"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Track how the customer base has grown over time to measure acquisition and retention.",
+        "embedding_text": "Customer Growth Trend | New customer acquisition over time | Customer | Client | Account | Growth | Increase | Trend | Timeline"
+    },
+    {
+        "id": "t036",
+        "question": "Customer growth over time",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Sales",
+        "primary_measure": "customer_count",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.94
+            },
+            {
+                "type": "area_chart",
+                "score": 0.86
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_customers",
+            "new_customer_growth_rate",
+            "customer_retention_rate"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "customer",
+            "client",
+            "growth",
+            "trend",
+            "monthly",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Customer",
+            "Client",
+            "Account",
+            "Growth",
+            "Increase",
+            "Trend",
+            "Timeline"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Track how the customer base has grown over time to measure acquisition and retention.",
+        "embedding_text": "Customer Growth Trend | Customer growth over time | Customer | Client | Account | Growth | Increase | Trend | Timeline"
+    },
+    {
+        "id": "t037",
+        "question": "Track customer growth",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Sales",
+        "primary_measure": "customer_count",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.94
+            },
+            {
+                "type": "area_chart",
+                "score": 0.86
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_customers",
+            "new_customer_growth_rate",
+            "customer_retention_rate"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "customer",
+            "client",
+            "growth",
+            "trend",
+            "monthly",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Customer",
+            "Client",
+            "Account",
+            "Growth",
+            "Increase",
+            "Trend",
+            "Timeline"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Track how the customer base has grown over time to measure acquisition and retention.",
+        "embedding_text": "Customer Growth Trend | Track customer growth | Customer | Client | Account | Growth | Increase | Trend | Timeline"
+    },
+    {
+        "id": "t038",
+        "question": "Customer base expansion trend",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Sales",
+        "primary_measure": "customer_count",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.94
+            },
+            {
+                "type": "area_chart",
+                "score": 0.86
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_customers",
+            "new_customer_growth_rate",
+            "customer_retention_rate"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "customer",
+            "client",
+            "growth",
+            "trend",
+            "monthly",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Customer",
+            "Client",
+            "Account",
+            "Growth",
+            "Increase",
+            "Trend",
+            "Timeline"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Track how the customer base has grown over time to measure acquisition and retention.",
+        "embedding_text": "Customer Growth Trend | Customer base expansion trend | Customer | Client | Account | Growth | Increase | Trend | Timeline"
+    },
+    {
+        "id": "t039",
+        "question": "Monthly customer growth analysis",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Sales",
+        "primary_measure": "customer_count",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.94
+            },
+            {
+                "type": "area_chart",
+                "score": 0.86
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_customers",
+            "new_customer_growth_rate",
+            "customer_retention_rate"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "customer",
+            "client",
+            "growth",
+            "trend",
+            "monthly",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Customer",
+            "Client",
+            "Account",
+            "Growth",
+            "Increase",
+            "Trend",
+            "Timeline"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Track how the customer base has grown over time to measure acquisition and retention.",
+        "embedding_text": "Customer Growth Trend | Monthly customer growth analysis | Customer | Client | Account | Growth | Increase | Trend | Timeline"
+    },
+    {
+        "id": "t040",
+        "question": "Inventory movement trend",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Inventory",
+        "primary_measure": "inventory_value",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.93
+            },
+            {
+                "type": "area_chart",
+                "score": 0.88
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_inventory_value",
+            "stock_movement_rate",
+            "average_monthly_stock_value"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "inventory",
+            "stock",
+            "movement",
+            "trend",
+            "monthly",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Inventory",
+            "Stock",
+            "Movement",
+            "Trend",
+            "Timeline",
+            "Historical"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Visualize how inventory value has moved over time to spot stocking and depletion patterns.",
+        "embedding_text": "Inventory Movement Trend | Inventory movement trend | Inventory | Stock | Movement | Trend | Timeline | Historical"
+    },
+    {
+        "id": "t041",
+        "question": "How has inventory changed over time?",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Inventory",
+        "primary_measure": "inventory_value",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.93
+            },
+            {
+                "type": "area_chart",
+                "score": 0.88
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_inventory_value",
+            "stock_movement_rate",
+            "average_monthly_stock_value"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "inventory",
+            "stock",
+            "movement",
+            "trend",
+            "monthly",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Inventory",
+            "Stock",
+            "Movement",
+            "Trend",
+            "Timeline",
+            "Historical"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Visualize how inventory value has moved over time to spot stocking and depletion patterns.",
+        "embedding_text": "Inventory Movement Trend | How has inventory changed over time? | Inventory | Stock | Movement | Trend | Timeline | Historical"
+    },
+    {
+        "id": "t042",
+        "question": "Stock level trend",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Inventory",
+        "primary_measure": "inventory_value",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.93
+            },
+            {
+                "type": "area_chart",
+                "score": 0.88
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_inventory_value",
+            "stock_movement_rate",
+            "average_monthly_stock_value"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "inventory",
+            "stock",
+            "movement",
+            "trend",
+            "monthly",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Inventory",
+            "Stock",
+            "Movement",
+            "Trend",
+            "Timeline",
+            "Historical"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Visualize how inventory value has moved over time to spot stocking and depletion patterns.",
+        "embedding_text": "Inventory Movement Trend | Stock level trend | Inventory | Stock | Movement | Trend | Timeline | Historical"
+    },
+    {
+        "id": "t043",
+        "question": "Track inventory value over time",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Inventory",
+        "primary_measure": "inventory_value",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.93
+            },
+            {
+                "type": "area_chart",
+                "score": 0.88
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_inventory_value",
+            "stock_movement_rate",
+            "average_monthly_stock_value"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "inventory",
+            "stock",
+            "movement",
+            "trend",
+            "monthly",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Inventory",
+            "Stock",
+            "Movement",
+            "Trend",
+            "Timeline",
+            "Historical"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Visualize how inventory value has moved over time to spot stocking and depletion patterns.",
+        "embedding_text": "Inventory Movement Trend | Track inventory value over time | Inventory | Stock | Movement | Trend | Timeline | Historical"
+    },
+    {
+        "id": "t044",
+        "question": "Inventory trend analysis",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Inventory",
+        "primary_measure": "inventory_value",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.93
+            },
+            {
+                "type": "area_chart",
+                "score": 0.88
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_inventory_value",
+            "stock_movement_rate",
+            "average_monthly_stock_value"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "inventory",
+            "stock",
+            "movement",
+            "trend",
+            "monthly",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Inventory",
+            "Stock",
+            "Movement",
+            "Trend",
+            "Timeline",
+            "Historical"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Visualize how inventory value has moved over time to spot stocking and depletion patterns.",
+        "embedding_text": "Inventory Movement Trend | Inventory trend analysis | Inventory | Stock | Movement | Trend | Timeline | Historical"
+    },
+    {
+        "id": "t045",
+        "question": "Monthly stock movement history",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Inventory",
+        "primary_measure": "inventory_value",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.93
+            },
+            {
+                "type": "area_chart",
+                "score": 0.88
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_inventory_value",
+            "stock_movement_rate",
+            "average_monthly_stock_value"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "inventory",
+            "stock",
+            "movement",
+            "trend",
+            "monthly",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Inventory",
+            "Stock",
+            "Movement",
+            "Trend",
+            "Timeline",
+            "Historical"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Visualize how inventory value has moved over time to spot stocking and depletion patterns.",
+        "embedding_text": "Inventory Movement Trend | Monthly stock movement history | Inventory | Stock | Movement | Trend | Timeline | Historical"
+    },
+    {
+        "id": "t046",
+        "question": "Collections trend",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Collections",
+        "primary_measure": "collection_amount",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.94
+            },
+            {
+                "type": "area_chart",
+                "score": 0.87
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_collections",
+            "collection_growth_rate",
+            "average_monthly_collections"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "collections",
+            "receipts",
+            "trend",
+            "monthly",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Collections",
+            "Receipts",
+            "Trend",
+            "Timeline",
+            "Historical"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Track how collections from customers have trended over time to monitor cash inflow.",
+        "embedding_text": "Collections Trend | Collections trend | Collections | Receipts | Trend | Timeline | Historical"
+    },
+    {
+        "id": "t047",
+        "question": "How have collections changed over time?",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Collections",
+        "primary_measure": "collection_amount",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.94
+            },
+            {
+                "type": "area_chart",
+                "score": 0.87
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_collections",
+            "collection_growth_rate",
+            "average_monthly_collections"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "collections",
+            "receipts",
+            "trend",
+            "monthly",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Collections",
+            "Receipts",
+            "Trend",
+            "Timeline",
+            "Historical"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Track how collections from customers have trended over time to monitor cash inflow.",
+        "embedding_text": "Collections Trend | How have collections changed over time? | Collections | Receipts | Trend | Timeline | Historical"
+    },
+    {
+        "id": "t048",
+        "question": "Monthly collection trend",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Collections",
+        "primary_measure": "collection_amount",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.94
+            },
+            {
+                "type": "area_chart",
+                "score": 0.87
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_collections",
+            "collection_growth_rate",
+            "average_monthly_collections"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "collections",
+            "receipts",
+            "trend",
+            "monthly",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Collections",
+            "Receipts",
+            "Trend",
+            "Timeline",
+            "Historical"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Track how collections from customers have trended over time to monitor cash inflow.",
+        "embedding_text": "Collections Trend | Monthly collection trend | Collections | Receipts | Trend | Timeline | Historical"
+    },
+    {
+        "id": "t049",
+        "question": "Track collections over time",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Collections",
+        "primary_measure": "collection_amount",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.94
+            },
+            {
+                "type": "area_chart",
+                "score": 0.87
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_collections",
+            "collection_growth_rate",
+            "average_monthly_collections"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "collections",
+            "receipts",
+            "trend",
+            "monthly",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Collections",
+            "Receipts",
+            "Trend",
+            "Timeline",
+            "Historical"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Track how collections from customers have trended over time to monitor cash inflow.",
+        "embedding_text": "Collections Trend | Track collections over time | Collections | Receipts | Trend | Timeline | Historical"
+    },
+    {
+        "id": "t050",
+        "question": "Collection performance history",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Collections",
+        "primary_measure": "collection_amount",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.94
+            },
+            {
+                "type": "area_chart",
+                "score": 0.87
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_collections",
+            "collection_growth_rate",
+            "average_monthly_collections"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "collections",
+            "receipts",
+            "trend",
+            "monthly",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Collections",
+            "Receipts",
+            "Trend",
+            "Timeline",
+            "Historical"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Track how collections from customers have trended over time to monitor cash inflow.",
+        "embedding_text": "Collections Trend | Collection performance history | Collections | Receipts | Trend | Timeline | Historical"
+    },
+    {
+        "id": "t051",
+        "question": "Collections growth analysis",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Collections",
+        "primary_measure": "collection_amount",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.94
+            },
+            {
+                "type": "area_chart",
+                "score": 0.87
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_collections",
+            "collection_growth_rate",
+            "average_monthly_collections"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "collections",
+            "receipts",
+            "trend",
+            "monthly",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Collections",
+            "Receipts",
+            "Trend",
+            "Timeline",
+            "Historical"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Track how collections from customers have trended over time to monitor cash inflow.",
+        "embedding_text": "Collections Trend | Collections growth analysis | Collections | Receipts | Trend | Timeline | Historical"
+    },
+    {
+        "id": "t052",
+        "question": "Payment trend",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Payments",
+        "primary_measure": "payment_amount",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.94
+            },
+            {
+                "type": "area_chart",
+                "score": 0.87
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_payments",
+            "payment_growth_rate",
+            "average_monthly_payments"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "payment",
+            "transaction",
+            "trend",
+            "monthly",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Payment",
+            "Transaction",
+            "Trend",
+            "Timeline",
+            "Historical"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Track how payment volumes have changed over time across the business.",
+        "embedding_text": "Payment Trend | Payment trend | Payment | Transaction | Trend | Timeline | Historical"
+    },
+    {
+        "id": "t053",
+        "question": "How have payments changed over time?",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Payments",
+        "primary_measure": "payment_amount",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.94
+            },
+            {
+                "type": "area_chart",
+                "score": 0.87
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_payments",
+            "payment_growth_rate",
+            "average_monthly_payments"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "payment",
+            "transaction",
+            "trend",
+            "monthly",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Payment",
+            "Transaction",
+            "Trend",
+            "Timeline",
+            "Historical"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Track how payment volumes have changed over time across the business.",
+        "embedding_text": "Payment Trend | How have payments changed over time? | Payment | Transaction | Trend | Timeline | Historical"
+    },
+    {
+        "id": "t054",
+        "question": "Monthly payment trend",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Payments",
+        "primary_measure": "payment_amount",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.94
+            },
+            {
+                "type": "area_chart",
+                "score": 0.87
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_payments",
+            "payment_growth_rate",
+            "average_monthly_payments"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "payment",
+            "transaction",
+            "trend",
+            "monthly",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Payment",
+            "Transaction",
+            "Trend",
+            "Timeline",
+            "Historical"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Track how payment volumes have changed over time across the business.",
+        "embedding_text": "Payment Trend | Monthly payment trend | Payment | Transaction | Trend | Timeline | Historical"
+    },
+    {
+        "id": "t055",
+        "question": "Track payments over time",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Payments",
+        "primary_measure": "payment_amount",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.94
+            },
+            {
+                "type": "area_chart",
+                "score": 0.87
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_payments",
+            "payment_growth_rate",
+            "average_monthly_payments"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "payment",
+            "transaction",
+            "trend",
+            "monthly",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Payment",
+            "Transaction",
+            "Trend",
+            "Timeline",
+            "Historical"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Track how payment volumes have changed over time across the business.",
+        "embedding_text": "Payment Trend | Track payments over time | Payment | Transaction | Trend | Timeline | Historical"
+    },
+    {
+        "id": "t056",
+        "question": "Payment history analysis",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Payments",
+        "primary_measure": "payment_amount",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.94
+            },
+            {
+                "type": "area_chart",
+                "score": 0.87
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_payments",
+            "payment_growth_rate",
+            "average_monthly_payments"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "payment",
+            "transaction",
+            "trend",
+            "monthly",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Payment",
+            "Transaction",
+            "Trend",
+            "Timeline",
+            "Historical"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Track how payment volumes have changed over time across the business.",
+        "embedding_text": "Payment Trend | Payment history analysis | Payment | Transaction | Trend | Timeline | Historical"
+    },
+    {
+        "id": "t057",
+        "question": "Payment growth trend",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Payments",
+        "primary_measure": "payment_amount",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.94
+            },
+            {
+                "type": "area_chart",
+                "score": 0.87
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_payments",
+            "payment_growth_rate",
+            "average_monthly_payments"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "payment",
+            "transaction",
+            "trend",
+            "monthly",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Payment",
+            "Transaction",
+            "Trend",
+            "Timeline",
+            "Historical"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Track how payment volumes have changed over time across the business.",
+        "embedding_text": "Payment Trend | Payment growth trend | Payment | Transaction | Trend | Timeline | Historical"
+    },
+    {
+        "id": "t058",
+        "question": "Payment volume over time",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Payments",
+        "primary_measure": "payment_amount",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.94
+            },
+            {
+                "type": "area_chart",
+                "score": 0.87
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_payments",
+            "payment_growth_rate",
+            "average_monthly_payments"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "payment",
+            "transaction",
+            "trend",
+            "monthly",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Payment",
+            "Transaction",
+            "Trend",
+            "Timeline",
+            "Historical"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Track how payment volumes have changed over time across the business.",
+        "embedding_text": "Payment Trend | Payment volume over time | Payment | Transaction | Trend | Timeline | Historical"
+    },
+    {
+        "id": "t059",
+        "question": "Outstanding balance trend",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Accounts Receivable",
+        "primary_measure": "outstanding_amount",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.93
+            },
+            {
+                "type": "area_chart",
+                "score": 0.86
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_outstanding",
+            "overdue_growth_rate",
+            "average_monthly_outstanding"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "outstanding",
+            "receivables",
+            "trend",
+            "monthly",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Outstanding",
+            "Receivables",
+            "Pending Payment",
+            "Trend",
+            "Timeline"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Monitor how outstanding customer balances have trended over time to manage collection risk.",
+        "embedding_text": "Outstanding Trend | Outstanding balance trend | Outstanding | Receivables | Pending Payment | Trend | Timeline"
+    },
+    {
+        "id": "t060",
+        "question": "How has outstanding changed over time?",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Accounts Receivable",
+        "primary_measure": "outstanding_amount",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.93
+            },
+            {
+                "type": "area_chart",
+                "score": 0.86
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_outstanding",
+            "overdue_growth_rate",
+            "average_monthly_outstanding"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "outstanding",
+            "receivables",
+            "trend",
+            "monthly",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Outstanding",
+            "Receivables",
+            "Pending Payment",
+            "Trend",
+            "Timeline"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Monitor how outstanding customer balances have trended over time to manage collection risk.",
+        "embedding_text": "Outstanding Trend | How has outstanding changed over time? | Outstanding | Receivables | Pending Payment | Trend | Timeline"
+    },
+    {
+        "id": "t061",
+        "question": "Track outstanding receivables over time",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Accounts Receivable",
+        "primary_measure": "outstanding_amount",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.93
+            },
+            {
+                "type": "area_chart",
+                "score": 0.86
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_outstanding",
+            "overdue_growth_rate",
+            "average_monthly_outstanding"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "outstanding",
+            "receivables",
+            "trend",
+            "monthly",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Outstanding",
+            "Receivables",
+            "Pending Payment",
+            "Trend",
+            "Timeline"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Monitor how outstanding customer balances have trended over time to manage collection risk.",
+        "embedding_text": "Outstanding Trend | Track outstanding receivables over time | Outstanding | Receivables | Pending Payment | Trend | Timeline"
+    },
+    {
+        "id": "t062",
+        "question": "Outstanding amount history",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Accounts Receivable",
+        "primary_measure": "outstanding_amount",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.93
+            },
+            {
+                "type": "area_chart",
+                "score": 0.86
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_outstanding",
+            "overdue_growth_rate",
+            "average_monthly_outstanding"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "outstanding",
+            "receivables",
+            "trend",
+            "monthly",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Outstanding",
+            "Receivables",
+            "Pending Payment",
+            "Trend",
+            "Timeline"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Monitor how outstanding customer balances have trended over time to manage collection risk.",
+        "embedding_text": "Outstanding Trend | Outstanding amount history | Outstanding | Receivables | Pending Payment | Trend | Timeline"
+    },
+    {
+        "id": "t063",
+        "question": "Monthly outstanding trend",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Accounts Receivable",
+        "primary_measure": "outstanding_amount",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.93
+            },
+            {
+                "type": "area_chart",
+                "score": 0.86
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_outstanding",
+            "overdue_growth_rate",
+            "average_monthly_outstanding"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "outstanding",
+            "receivables",
+            "trend",
+            "monthly",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Outstanding",
+            "Receivables",
+            "Pending Payment",
+            "Trend",
+            "Timeline"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Monitor how outstanding customer balances have trended over time to manage collection risk.",
+        "embedding_text": "Outstanding Trend | Monthly outstanding trend | Outstanding | Receivables | Pending Payment | Trend | Timeline"
+    },
+    {
+        "id": "t064",
+        "question": "Receivables trend analysis",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Accounts Receivable",
+        "primary_measure": "outstanding_amount",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.93
+            },
+            {
+                "type": "area_chart",
+                "score": 0.86
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_outstanding",
+            "overdue_growth_rate",
+            "average_monthly_outstanding"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "outstanding",
+            "receivables",
+            "trend",
+            "monthly",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Outstanding",
+            "Receivables",
+            "Pending Payment",
+            "Trend",
+            "Timeline"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Monitor how outstanding customer balances have trended over time to manage collection risk.",
+        "embedding_text": "Outstanding Trend | Receivables trend analysis | Outstanding | Receivables | Pending Payment | Trend | Timeline"
+    },
+    {
+        "id": "t065",
+        "question": "Expense trend",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Finance",
+        "primary_measure": "expense_amount",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.94
+            },
+            {
+                "type": "area_chart",
+                "score": 0.87
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_expenses",
+            "expense_growth_rate",
+            "average_monthly_expense"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "expense",
+            "cost",
+            "trend",
+            "monthly",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Expense",
+            "Cost",
+            "Spending",
+            "Trend",
+            "Timeline",
+            "Historical"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Track how expenses have changed over time to monitor cost control and spending patterns.",
+        "embedding_text": "Expense Trend | Expense trend | Expense | Cost | Spending | Trend | Timeline | Historical"
+    },
+    {
+        "id": "t066",
+        "question": "How have expenses changed over time?",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Finance",
+        "primary_measure": "expense_amount",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.94
+            },
+            {
+                "type": "area_chart",
+                "score": 0.87
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_expenses",
+            "expense_growth_rate",
+            "average_monthly_expense"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "expense",
+            "cost",
+            "trend",
+            "monthly",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Expense",
+            "Cost",
+            "Spending",
+            "Trend",
+            "Timeline",
+            "Historical"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Track how expenses have changed over time to monitor cost control and spending patterns.",
+        "embedding_text": "Expense Trend | How have expenses changed over time? | Expense | Cost | Spending | Trend | Timeline | Historical"
+    },
+    {
+        "id": "t067",
+        "question": "Monthly expense trend",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Finance",
+        "primary_measure": "expense_amount",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.94
+            },
+            {
+                "type": "area_chart",
+                "score": 0.87
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_expenses",
+            "expense_growth_rate",
+            "average_monthly_expense"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "expense",
+            "cost",
+            "trend",
+            "monthly",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Expense",
+            "Cost",
+            "Spending",
+            "Trend",
+            "Timeline",
+            "Historical"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Track how expenses have changed over time to monitor cost control and spending patterns.",
+        "embedding_text": "Expense Trend | Monthly expense trend | Expense | Cost | Spending | Trend | Timeline | Historical"
+    },
+    {
+        "id": "t068",
+        "question": "Track expenses over time",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Finance",
+        "primary_measure": "expense_amount",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.94
+            },
+            {
+                "type": "area_chart",
+                "score": 0.87
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_expenses",
+            "expense_growth_rate",
+            "average_monthly_expense"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "expense",
+            "cost",
+            "trend",
+            "monthly",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Expense",
+            "Cost",
+            "Spending",
+            "Trend",
+            "Timeline",
+            "Historical"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Track how expenses have changed over time to monitor cost control and spending patterns.",
+        "embedding_text": "Expense Trend | Track expenses over time | Expense | Cost | Spending | Trend | Timeline | Historical"
+    },
+    {
+        "id": "t069",
+        "question": "Expense history analysis",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Finance",
+        "primary_measure": "expense_amount",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.94
+            },
+            {
+                "type": "area_chart",
+                "score": 0.87
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_expenses",
+            "expense_growth_rate",
+            "average_monthly_expense"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "expense",
+            "cost",
+            "trend",
+            "monthly",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Expense",
+            "Cost",
+            "Spending",
+            "Trend",
+            "Timeline",
+            "Historical"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Track how expenses have changed over time to monitor cost control and spending patterns.",
+        "embedding_text": "Expense Trend | Expense history analysis | Expense | Cost | Spending | Trend | Timeline | Historical"
+    },
+    {
+        "id": "t070",
+        "question": "Expense growth trend",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Finance",
+        "primary_measure": "expense_amount",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.94
+            },
+            {
+                "type": "area_chart",
+                "score": 0.87
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_expenses",
+            "expense_growth_rate",
+            "average_monthly_expense"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "expense",
+            "cost",
+            "trend",
+            "monthly",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Expense",
+            "Cost",
+            "Spending",
+            "Trend",
+            "Timeline",
+            "Historical"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Track how expenses have changed over time to monitor cost control and spending patterns.",
+        "embedding_text": "Expense Trend | Expense growth trend | Expense | Cost | Spending | Trend | Timeline | Historical"
+    },
+    {
+        "id": "t071",
+        "question": "Invoice trend",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Accounts Receivable",
+        "primary_measure": "invoice_count",
+        "primary_dimension": "invoice_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.93
+            },
+            {
+                "type": "area_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_invoices",
+            "invoice_growth_rate",
+            "average_monthly_invoices"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "invoice",
+            "billing",
+            "trend",
+            "monthly",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Invoice",
+            "Bill",
+            "Trend",
+            "Timeline",
+            "Historical"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Track how invoice volumes have changed over time to monitor billing activity.",
+        "embedding_text": "Invoice Trend | Invoice trend | Invoice | Bill | Trend | Timeline | Historical"
+    },
+    {
+        "id": "t072",
+        "question": "How has invoicing changed over time?",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Accounts Receivable",
+        "primary_measure": "invoice_count",
+        "primary_dimension": "invoice_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.93
+            },
+            {
+                "type": "area_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_invoices",
+            "invoice_growth_rate",
+            "average_monthly_invoices"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "invoice",
+            "billing",
+            "trend",
+            "monthly",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Invoice",
+            "Bill",
+            "Trend",
+            "Timeline",
+            "Historical"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Track how invoice volumes have changed over time to monitor billing activity.",
+        "embedding_text": "Invoice Trend | How has invoicing changed over time? | Invoice | Bill | Trend | Timeline | Historical"
+    },
+    {
+        "id": "t073",
+        "question": "Monthly invoice count trend",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Accounts Receivable",
+        "primary_measure": "invoice_count",
+        "primary_dimension": "invoice_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.93
+            },
+            {
+                "type": "area_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_invoices",
+            "invoice_growth_rate",
+            "average_monthly_invoices"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "invoice",
+            "billing",
+            "trend",
+            "monthly",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Invoice",
+            "Bill",
+            "Trend",
+            "Timeline",
+            "Historical"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Track how invoice volumes have changed over time to monitor billing activity.",
+        "embedding_text": "Invoice Trend | Monthly invoice count trend | Invoice | Bill | Trend | Timeline | Historical"
+    },
+    {
+        "id": "t074",
+        "question": "Track invoices over time",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Accounts Receivable",
+        "primary_measure": "invoice_count",
+        "primary_dimension": "invoice_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.93
+            },
+            {
+                "type": "area_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_invoices",
+            "invoice_growth_rate",
+            "average_monthly_invoices"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "invoice",
+            "billing",
+            "trend",
+            "monthly",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Invoice",
+            "Bill",
+            "Trend",
+            "Timeline",
+            "Historical"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Track how invoice volumes have changed over time to monitor billing activity.",
+        "embedding_text": "Invoice Trend | Track invoices over time | Invoice | Bill | Trend | Timeline | Historical"
+    },
+    {
+        "id": "t075",
+        "question": "Invoice volume history",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Accounts Receivable",
+        "primary_measure": "invoice_count",
+        "primary_dimension": "invoice_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.93
+            },
+            {
+                "type": "area_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_invoices",
+            "invoice_growth_rate",
+            "average_monthly_invoices"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "invoice",
+            "billing",
+            "trend",
+            "monthly",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Invoice",
+            "Bill",
+            "Trend",
+            "Timeline",
+            "Historical"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Track how invoice volumes have changed over time to monitor billing activity.",
+        "embedding_text": "Invoice Trend | Invoice volume history | Invoice | Bill | Trend | Timeline | Historical"
+    },
+    {
+        "id": "t076",
+        "question": "Invoice growth analysis",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Accounts Receivable",
+        "primary_measure": "invoice_count",
+        "primary_dimension": "invoice_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.93
+            },
+            {
+                "type": "area_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_invoices",
+            "invoice_growth_rate",
+            "average_monthly_invoices"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "invoice",
+            "billing",
+            "trend",
+            "monthly",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Invoice",
+            "Bill",
+            "Trend",
+            "Timeline",
+            "Historical"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Track how invoice volumes have changed over time to monitor billing activity.",
+        "embedding_text": "Invoice Trend | Invoice growth analysis | Invoice | Bill | Trend | Timeline | Historical"
+    },
+    {
+        "id": "t077",
+        "question": "Tax trend",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Taxation",
+        "primary_measure": "tax_amount",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.93
+            },
+            {
+                "type": "area_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_tax",
+            "tax_growth_rate",
+            "average_monthly_tax"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "tax",
+            "compliance",
+            "trend",
+            "monthly",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Tax",
+            "Levy",
+            "Duty",
+            "Trend",
+            "Timeline"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Track how tax liability has changed over time to support compliance planning.",
+        "embedding_text": "Tax Trend | Tax trend | Tax | Levy | Duty | Trend | Timeline"
+    },
+    {
+        "id": "t078",
+        "question": "How has tax liability changed over time?",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Taxation",
+        "primary_measure": "tax_amount",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.93
+            },
+            {
+                "type": "area_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_tax",
+            "tax_growth_rate",
+            "average_monthly_tax"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "tax",
+            "compliance",
+            "trend",
+            "monthly",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Tax",
+            "Levy",
+            "Duty",
+            "Trend",
+            "Timeline"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Track how tax liability has changed over time to support compliance planning.",
+        "embedding_text": "Tax Trend | How has tax liability changed over time? | Tax | Levy | Duty | Trend | Timeline"
+    },
+    {
+        "id": "t079",
+        "question": "Monthly tax trend",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Taxation",
+        "primary_measure": "tax_amount",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.93
+            },
+            {
+                "type": "area_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_tax",
+            "tax_growth_rate",
+            "average_monthly_tax"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "tax",
+            "compliance",
+            "trend",
+            "monthly",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Tax",
+            "Levy",
+            "Duty",
+            "Trend",
+            "Timeline"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Track how tax liability has changed over time to support compliance planning.",
+        "embedding_text": "Tax Trend | Monthly tax trend | Tax | Levy | Duty | Trend | Timeline"
+    },
+    {
+        "id": "t080",
+        "question": "Track tax amount over time",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Taxation",
+        "primary_measure": "tax_amount",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.93
+            },
+            {
+                "type": "area_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_tax",
+            "tax_growth_rate",
+            "average_monthly_tax"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "tax",
+            "compliance",
+            "trend",
+            "monthly",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Tax",
+            "Levy",
+            "Duty",
+            "Trend",
+            "Timeline"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Track how tax liability has changed over time to support compliance planning.",
+        "embedding_text": "Tax Trend | Track tax amount over time | Tax | Levy | Duty | Trend | Timeline"
+    },
+    {
+        "id": "t081",
+        "question": "Tax history analysis",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Taxation",
+        "primary_measure": "tax_amount",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.93
+            },
+            {
+                "type": "area_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_tax",
+            "tax_growth_rate",
+            "average_monthly_tax"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "tax",
+            "compliance",
+            "trend",
+            "monthly",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Tax",
+            "Levy",
+            "Duty",
+            "Trend",
+            "Timeline"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Track how tax liability has changed over time to support compliance planning.",
+        "embedding_text": "Tax Trend | Tax history analysis | Tax | Levy | Duty | Trend | Timeline"
+    },
+    {
+        "id": "t082",
+        "question": "Tax growth trend",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Taxation",
+        "primary_measure": "tax_amount",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.93
+            },
+            {
+                "type": "area_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_tax",
+            "tax_growth_rate",
+            "average_monthly_tax"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "tax",
+            "compliance",
+            "trend",
+            "monthly",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Tax",
+            "Levy",
+            "Duty",
+            "Trend",
+            "Timeline"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Track how tax liability has changed over time to support compliance planning.",
+        "embedding_text": "Tax Trend | Tax growth trend | Tax | Levy | Duty | Trend | Timeline"
+    },
+    {
+        "id": "t083",
+        "question": "Salesperson performance trend",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.92
+            },
+            {
+                "type": "area_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_sales",
+            "sales_growth_rate",
+            "average_monthly_sales_per_rep"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "salesperson",
+            "sales_rep",
+            "performance",
+            "trend",
+            "monthly",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Salesperson",
+            "Sales Rep",
+            "Performance",
+            "Trend",
+            "Timeline"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Track how salesperson performance has trended over time to identify improving or declining reps.",
+        "embedding_text": "Salesperson Performance Trend | Salesperson performance trend | Salesperson | Sales Rep | Performance | Trend | Timeline"
+    },
+    {
+        "id": "t084",
+        "question": "How has sales rep performance changed over time?",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.92
+            },
+            {
+                "type": "area_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_sales",
+            "sales_growth_rate",
+            "average_monthly_sales_per_rep"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "salesperson",
+            "sales_rep",
+            "performance",
+            "trend",
+            "monthly",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Salesperson",
+            "Sales Rep",
+            "Performance",
+            "Trend",
+            "Timeline"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Track how salesperson performance has trended over time to identify improving or declining reps.",
+        "embedding_text": "Salesperson Performance Trend | How has sales rep performance changed over time? | Salesperson | Sales Rep | Performance | Trend | Timeline"
+    },
+    {
+        "id": "t085",
+        "question": "Monthly sales performance trend",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.92
+            },
+            {
+                "type": "area_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_sales",
+            "sales_growth_rate",
+            "average_monthly_sales_per_rep"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "salesperson",
+            "sales_rep",
+            "performance",
+            "trend",
+            "monthly",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Salesperson",
+            "Sales Rep",
+            "Performance",
+            "Trend",
+            "Timeline"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Track how salesperson performance has trended over time to identify improving or declining reps.",
+        "embedding_text": "Salesperson Performance Trend | Monthly sales performance trend | Salesperson | Sales Rep | Performance | Trend | Timeline"
+    },
+    {
+        "id": "t086",
+        "question": "Track salesperson sales over time",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.92
+            },
+            {
+                "type": "area_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_sales",
+            "sales_growth_rate",
+            "average_monthly_sales_per_rep"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "salesperson",
+            "sales_rep",
+            "performance",
+            "trend",
+            "monthly",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Salesperson",
+            "Sales Rep",
+            "Performance",
+            "Trend",
+            "Timeline"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Track how salesperson performance has trended over time to identify improving or declining reps.",
+        "embedding_text": "Salesperson Performance Trend | Track salesperson sales over time | Salesperson | Sales Rep | Performance | Trend | Timeline"
+    },
+    {
+        "id": "t087",
+        "question": "Sales rep performance history",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.92
+            },
+            {
+                "type": "area_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_sales",
+            "sales_growth_rate",
+            "average_monthly_sales_per_rep"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "salesperson",
+            "sales_rep",
+            "performance",
+            "trend",
+            "monthly",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Salesperson",
+            "Sales Rep",
+            "Performance",
+            "Trend",
+            "Timeline"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Track how salesperson performance has trended over time to identify improving or declining reps.",
+        "embedding_text": "Salesperson Performance Trend | Sales rep performance history | Salesperson | Sales Rep | Performance | Trend | Timeline"
+    },
+    {
+        "id": "t088",
+        "question": "Sales performance growth trend",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.92
+            },
+            {
+                "type": "area_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_sales",
+            "sales_growth_rate",
+            "average_monthly_sales_per_rep"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "salesperson",
+            "sales_rep",
+            "performance",
+            "trend",
+            "monthly",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Salesperson",
+            "Sales Rep",
+            "Performance",
+            "Trend",
+            "Timeline"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Track how salesperson performance has trended over time to identify improving or declining reps.",
+        "embedding_text": "Salesperson Performance Trend | Sales performance growth trend | Salesperson | Sales Rep | Performance | Trend | Timeline"
+    },
+    {
+        "id": "t089",
+        "question": "Branch revenue trend",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Operations",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.92
+            },
+            {
+                "type": "area_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "branch_growth_rate",
+            "average_monthly_branch_revenue"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "branch",
+            "office",
+            "revenue",
+            "trend",
+            "monthly",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Branch",
+            "Office",
+            "Business Unit",
+            "Trend",
+            "Timeline"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Track how branch revenue has changed over time to spot growth or decline by location.",
+        "embedding_text": "Branch Revenue Trend | Branch revenue trend | Branch | Office | Business Unit | Trend | Timeline"
+    },
+    {
+        "id": "t090",
+        "question": "How has branch revenue changed over time?",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Operations",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.92
+            },
+            {
+                "type": "area_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "branch_growth_rate",
+            "average_monthly_branch_revenue"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "branch",
+            "office",
+            "revenue",
+            "trend",
+            "monthly",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Branch",
+            "Office",
+            "Business Unit",
+            "Trend",
+            "Timeline"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Track how branch revenue has changed over time to spot growth or decline by location.",
+        "embedding_text": "Branch Revenue Trend | How has branch revenue changed over time? | Branch | Office | Business Unit | Trend | Timeline"
+    },
+    {
+        "id": "t091",
+        "question": "Monthly branch revenue trend",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Operations",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.92
+            },
+            {
+                "type": "area_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "branch_growth_rate",
+            "average_monthly_branch_revenue"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "branch",
+            "office",
+            "revenue",
+            "trend",
+            "monthly",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Branch",
+            "Office",
+            "Business Unit",
+            "Trend",
+            "Timeline"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Track how branch revenue has changed over time to spot growth or decline by location.",
+        "embedding_text": "Branch Revenue Trend | Monthly branch revenue trend | Branch | Office | Business Unit | Trend | Timeline"
+    },
+    {
+        "id": "t092",
+        "question": "Track branch performance over time",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Operations",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.92
+            },
+            {
+                "type": "area_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "branch_growth_rate",
+            "average_monthly_branch_revenue"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "branch",
+            "office",
+            "revenue",
+            "trend",
+            "monthly",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Branch",
+            "Office",
+            "Business Unit",
+            "Trend",
+            "Timeline"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Track how branch revenue has changed over time to spot growth or decline by location.",
+        "embedding_text": "Branch Revenue Trend | Track branch performance over time | Branch | Office | Business Unit | Trend | Timeline"
+    },
+    {
+        "id": "t093",
+        "question": "Branch revenue history",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Operations",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.92
+            },
+            {
+                "type": "area_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "branch_growth_rate",
+            "average_monthly_branch_revenue"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "branch",
+            "office",
+            "revenue",
+            "trend",
+            "monthly",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Branch",
+            "Office",
+            "Business Unit",
+            "Trend",
+            "Timeline"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Track how branch revenue has changed over time to spot growth or decline by location.",
+        "embedding_text": "Branch Revenue Trend | Branch revenue history | Branch | Office | Business Unit | Trend | Timeline"
+    },
+    {
+        "id": "t094",
+        "question": "Branch growth trend",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Operations",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.92
+            },
+            {
+                "type": "area_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "branch_growth_rate",
+            "average_monthly_branch_revenue"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "branch",
+            "office",
+            "revenue",
+            "trend",
+            "monthly",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Branch",
+            "Office",
+            "Business Unit",
+            "Trend",
+            "Timeline"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Track how branch revenue has changed over time to spot growth or decline by location.",
+        "embedding_text": "Branch Revenue Trend | Branch growth trend | Branch | Office | Business Unit | Trend | Timeline"
+    },
+    {
+        "id": "t095",
+        "question": "Warehouse stock trend",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Warehouse",
+        "primary_measure": "inventory_value",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.92
+            },
+            {
+                "type": "area_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_stock_value",
+            "stock_growth_rate",
+            "average_monthly_stock_value"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "warehouse",
+            "stock",
+            "inventory",
+            "trend",
+            "monthly",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Warehouse",
+            "Store",
+            "Inventory Hub",
+            "Trend",
+            "Timeline"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Track how warehouse stock levels have changed over time to plan replenishment.",
+        "embedding_text": "Warehouse Stock Trend | Warehouse stock trend | Warehouse | Store | Inventory Hub | Trend | Timeline"
+    },
+    {
+        "id": "t096",
+        "question": "How has warehouse stock changed over time?",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Warehouse",
+        "primary_measure": "inventory_value",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.92
+            },
+            {
+                "type": "area_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_stock_value",
+            "stock_growth_rate",
+            "average_monthly_stock_value"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "warehouse",
+            "stock",
+            "inventory",
+            "trend",
+            "monthly",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Warehouse",
+            "Store",
+            "Inventory Hub",
+            "Trend",
+            "Timeline"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Track how warehouse stock levels have changed over time to plan replenishment.",
+        "embedding_text": "Warehouse Stock Trend | How has warehouse stock changed over time? | Warehouse | Store | Inventory Hub | Trend | Timeline"
+    },
+    {
+        "id": "t097",
+        "question": "Monthly stock trend",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Warehouse",
+        "primary_measure": "inventory_value",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.92
+            },
+            {
+                "type": "area_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_stock_value",
+            "stock_growth_rate",
+            "average_monthly_stock_value"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "warehouse",
+            "stock",
+            "inventory",
+            "trend",
+            "monthly",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Warehouse",
+            "Store",
+            "Inventory Hub",
+            "Trend",
+            "Timeline"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Track how warehouse stock levels have changed over time to plan replenishment.",
+        "embedding_text": "Warehouse Stock Trend | Monthly stock trend | Warehouse | Store | Inventory Hub | Trend | Timeline"
+    },
+    {
+        "id": "t098",
+        "question": "Track warehouse inventory over time",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Warehouse",
+        "primary_measure": "inventory_value",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.92
+            },
+            {
+                "type": "area_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_stock_value",
+            "stock_growth_rate",
+            "average_monthly_stock_value"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "warehouse",
+            "stock",
+            "inventory",
+            "trend",
+            "monthly",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Warehouse",
+            "Store",
+            "Inventory Hub",
+            "Trend",
+            "Timeline"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Track how warehouse stock levels have changed over time to plan replenishment.",
+        "embedding_text": "Warehouse Stock Trend | Track warehouse inventory over time | Warehouse | Store | Inventory Hub | Trend | Timeline"
+    },
+    {
+        "id": "t099",
+        "question": "Warehouse stock history",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Warehouse",
+        "primary_measure": "inventory_value",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.92
+            },
+            {
+                "type": "area_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_stock_value",
+            "stock_growth_rate",
+            "average_monthly_stock_value"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "warehouse",
+            "stock",
+            "inventory",
+            "trend",
+            "monthly",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Warehouse",
+            "Store",
+            "Inventory Hub",
+            "Trend",
+            "Timeline"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Track how warehouse stock levels have changed over time to plan replenishment.",
+        "embedding_text": "Warehouse Stock Trend | Warehouse stock history | Warehouse | Store | Inventory Hub | Trend | Timeline"
+    },
+    {
+        "id": "t100",
+        "question": "Stock growth trend",
+        "intent": "trend",
+        "dashboard_type": "trend",
+        "business_domain": "Warehouse",
+        "primary_measure": "inventory_value",
+        "primary_dimension": "posting_date",
+        "time_granularity": "monthly",
+        "visualization_candidates": [
+            {
+                "type": "line_chart",
+                "score": 0.92
+            },
+            {
+                "type": "area_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_stock_value",
+            "stock_growth_rate",
+            "average_monthly_stock_value"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "warehouse",
+            "stock",
+            "inventory",
+            "trend",
+            "monthly",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Warehouse",
+            "Store",
+            "Inventory Hub",
+            "Trend",
+            "Timeline"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Track how warehouse stock levels have changed over time to plan replenishment.",
+        "embedding_text": "Warehouse Stock Trend | Stock growth trend | Warehouse | Store | Inventory Hub | Trend | Timeline"
+    }
+]

@@ -1,0 +1,5132 @@
+[
+    {
+        "id": "k001",
+        "pattern_id": "total_revenue",
+        "pattern_name": "Total Revenue",
+        "question": "What is the total revenue?",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "aggregation": "sum",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "revenue",
+            "sales",
+            "kpi",
+            "summary",
+            "total",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Net",
+            "Gross",
+            "Amount",
+            "Value",
+            "Metric",
+            "KPI",
+            "Revenue",
+            "Sales",
+            "Turnover",
+            "Income"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total revenue generated as a single summary KPI metric.",
+        "embedding_text": "Total Revenue | What is the total revenue? | Total | Overall | Summary | Current | Net | Gross | Amount | Value | Metric | KPI | Revenue | Sales | Turnover | Income"
+    },
+    {
+        "id": "k002",
+        "pattern_id": "total_revenue",
+        "pattern_name": "Total Revenue",
+        "question": "Show total sales.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "aggregation": "sum",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "revenue",
+            "sales",
+            "kpi",
+            "summary",
+            "total",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Net",
+            "Gross",
+            "Amount",
+            "Value",
+            "Metric",
+            "KPI",
+            "Revenue",
+            "Sales",
+            "Turnover",
+            "Income"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total revenue generated as a single summary KPI metric.",
+        "embedding_text": "Total Revenue | Show total sales. | Total | Overall | Summary | Current | Net | Gross | Amount | Value | Metric | KPI | Revenue | Sales | Turnover | Income"
+    },
+    {
+        "id": "k003",
+        "pattern_id": "total_revenue",
+        "pattern_name": "Total Revenue",
+        "question": "Revenue KPI.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "aggregation": "sum",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "revenue",
+            "sales",
+            "kpi",
+            "summary",
+            "total",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Net",
+            "Gross",
+            "Amount",
+            "Value",
+            "Metric",
+            "KPI",
+            "Revenue",
+            "Sales",
+            "Turnover",
+            "Income"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total revenue generated as a single summary KPI metric.",
+        "embedding_text": "Total Revenue | Revenue KPI. | Total | Overall | Summary | Current | Net | Gross | Amount | Value | Metric | KPI | Revenue | Sales | Turnover | Income"
+    },
+    {
+        "id": "k004",
+        "pattern_id": "total_revenue",
+        "pattern_name": "Total Revenue",
+        "question": "Total turnover.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "aggregation": "sum",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "revenue",
+            "sales",
+            "kpi",
+            "summary",
+            "total",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Net",
+            "Gross",
+            "Amount",
+            "Value",
+            "Metric",
+            "KPI",
+            "Revenue",
+            "Sales",
+            "Turnover",
+            "Income"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total revenue generated as a single summary KPI metric.",
+        "embedding_text": "Total Revenue | Total turnover. | Total | Overall | Summary | Current | Net | Gross | Amount | Value | Metric | KPI | Revenue | Sales | Turnover | Income"
+    },
+    {
+        "id": "k005",
+        "pattern_id": "total_revenue",
+        "pattern_name": "Total Revenue",
+        "question": "Revenue summary.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "aggregation": "sum",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "revenue",
+            "sales",
+            "kpi",
+            "summary",
+            "total",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Net",
+            "Gross",
+            "Amount",
+            "Value",
+            "Metric",
+            "KPI",
+            "Revenue",
+            "Sales",
+            "Turnover",
+            "Income"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total revenue generated as a single summary KPI metric.",
+        "embedding_text": "Total Revenue | Revenue summary. | Total | Overall | Summary | Current | Net | Gross | Amount | Value | Metric | KPI | Revenue | Sales | Turnover | Income"
+    },
+    {
+        "id": "k006",
+        "pattern_id": "total_revenue",
+        "pattern_name": "Total Revenue",
+        "question": "Overall sales.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "aggregation": "sum",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "revenue",
+            "sales",
+            "kpi",
+            "summary",
+            "total",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Net",
+            "Gross",
+            "Amount",
+            "Value",
+            "Metric",
+            "KPI",
+            "Revenue",
+            "Sales",
+            "Turnover",
+            "Income"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total revenue generated as a single summary KPI metric.",
+        "embedding_text": "Total Revenue | Overall sales. | Total | Overall | Summary | Current | Net | Gross | Amount | Value | Metric | KPI | Revenue | Sales | Turnover | Income"
+    },
+    {
+        "id": "k007",
+        "pattern_id": "total_revenue",
+        "pattern_name": "Total Revenue",
+        "question": "Current revenue.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "aggregation": "sum",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "revenue",
+            "sales",
+            "kpi",
+            "summary",
+            "total",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Net",
+            "Gross",
+            "Amount",
+            "Value",
+            "Metric",
+            "KPI",
+            "Revenue",
+            "Sales",
+            "Turnover",
+            "Income"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total revenue generated as a single summary KPI metric.",
+        "embedding_text": "Total Revenue | Current revenue. | Total | Overall | Summary | Current | Net | Gross | Amount | Value | Metric | KPI | Revenue | Sales | Turnover | Income"
+    },
+    {
+        "id": "k008",
+        "pattern_id": "total_revenue",
+        "pattern_name": "Total Revenue",
+        "question": "Display total revenue.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "aggregation": "sum",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "revenue",
+            "sales",
+            "kpi",
+            "summary",
+            "total",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Net",
+            "Gross",
+            "Amount",
+            "Value",
+            "Metric",
+            "KPI",
+            "Revenue",
+            "Sales",
+            "Turnover",
+            "Income"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total revenue generated as a single summary KPI metric.",
+        "embedding_text": "Total Revenue | Display total revenue. | Total | Overall | Summary | Current | Net | Gross | Amount | Value | Metric | KPI | Revenue | Sales | Turnover | Income"
+    },
+    {
+        "id": "k009",
+        "pattern_id": "total_revenue",
+        "pattern_name": "Total Revenue",
+        "question": "Revenue overview.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "aggregation": "sum",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "revenue",
+            "sales",
+            "kpi",
+            "summary",
+            "total",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Net",
+            "Gross",
+            "Amount",
+            "Value",
+            "Metric",
+            "KPI",
+            "Revenue",
+            "Sales",
+            "Turnover",
+            "Income"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total revenue generated as a single summary KPI metric.",
+        "embedding_text": "Total Revenue | Revenue overview. | Total | Overall | Summary | Current | Net | Gross | Amount | Value | Metric | KPI | Revenue | Sales | Turnover | Income"
+    },
+    {
+        "id": "k010",
+        "pattern_id": "total_revenue",
+        "pattern_name": "Total Revenue",
+        "question": "Total income.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "aggregation": "sum",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "revenue",
+            "sales",
+            "kpi",
+            "summary",
+            "total",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Net",
+            "Gross",
+            "Amount",
+            "Value",
+            "Metric",
+            "KPI",
+            "Revenue",
+            "Sales",
+            "Turnover",
+            "Income"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total revenue generated as a single summary KPI metric.",
+        "embedding_text": "Total Revenue | Total income. | Total | Overall | Summary | Current | Net | Gross | Amount | Value | Metric | KPI | Revenue | Sales | Turnover | Income"
+    },
+    {
+        "id": "k011",
+        "pattern_id": "total_profit",
+        "pattern_name": "Total Profit",
+        "question": "What is the total profit?",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Profitability",
+        "primary_measure": "profit",
+        "aggregation": "sum",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_profit"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "profit",
+            "margin",
+            "earnings",
+            "kpi",
+            "summary",
+            "total",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Net",
+            "Gross",
+            "Amount",
+            "Value",
+            "Metric",
+            "KPI",
+            "Profit",
+            "Margin",
+            "Earnings"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total profit earned as a single summary KPI metric.",
+        "embedding_text": "Total Profit | What is the total profit? | Total | Overall | Summary | Current | Net | Gross | Amount | Value | Metric | KPI | Profit | Margin | Earnings"
+    },
+    {
+        "id": "k012",
+        "pattern_id": "total_profit",
+        "pattern_name": "Total Profit",
+        "question": "Show total profit.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Profitability",
+        "primary_measure": "profit",
+        "aggregation": "sum",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_profit"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "profit",
+            "margin",
+            "earnings",
+            "kpi",
+            "summary",
+            "total",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Net",
+            "Gross",
+            "Amount",
+            "Value",
+            "Metric",
+            "KPI",
+            "Profit",
+            "Margin",
+            "Earnings"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total profit earned as a single summary KPI metric.",
+        "embedding_text": "Total Profit | Show total profit. | Total | Overall | Summary | Current | Net | Gross | Amount | Value | Metric | KPI | Profit | Margin | Earnings"
+    },
+    {
+        "id": "k013",
+        "pattern_id": "total_profit",
+        "pattern_name": "Total Profit",
+        "question": "Profit KPI.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Profitability",
+        "primary_measure": "profit",
+        "aggregation": "sum",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_profit"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "profit",
+            "margin",
+            "earnings",
+            "kpi",
+            "summary",
+            "total",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Net",
+            "Gross",
+            "Amount",
+            "Value",
+            "Metric",
+            "KPI",
+            "Profit",
+            "Margin",
+            "Earnings"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total profit earned as a single summary KPI metric.",
+        "embedding_text": "Total Profit | Profit KPI. | Total | Overall | Summary | Current | Net | Gross | Amount | Value | Metric | KPI | Profit | Margin | Earnings"
+    },
+    {
+        "id": "k014",
+        "pattern_id": "total_profit",
+        "pattern_name": "Total Profit",
+        "question": "Net profit summary.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Profitability",
+        "primary_measure": "profit",
+        "aggregation": "sum",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_profit"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "profit",
+            "margin",
+            "earnings",
+            "kpi",
+            "summary",
+            "total",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Net",
+            "Gross",
+            "Amount",
+            "Value",
+            "Metric",
+            "KPI",
+            "Profit",
+            "Margin",
+            "Earnings"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total profit earned as a single summary KPI metric.",
+        "embedding_text": "Total Profit | Net profit summary. | Total | Overall | Summary | Current | Net | Gross | Amount | Value | Metric | KPI | Profit | Margin | Earnings"
+    },
+    {
+        "id": "k015",
+        "pattern_id": "total_profit",
+        "pattern_name": "Total Profit",
+        "question": "Overall profit.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Profitability",
+        "primary_measure": "profit",
+        "aggregation": "sum",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_profit"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "profit",
+            "margin",
+            "earnings",
+            "kpi",
+            "summary",
+            "total",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Net",
+            "Gross",
+            "Amount",
+            "Value",
+            "Metric",
+            "KPI",
+            "Profit",
+            "Margin",
+            "Earnings"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total profit earned as a single summary KPI metric.",
+        "embedding_text": "Total Profit | Overall profit. | Total | Overall | Summary | Current | Net | Gross | Amount | Value | Metric | KPI | Profit | Margin | Earnings"
+    },
+    {
+        "id": "k016",
+        "pattern_id": "total_profit",
+        "pattern_name": "Total Profit",
+        "question": "Current profit.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Profitability",
+        "primary_measure": "profit",
+        "aggregation": "sum",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_profit"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "profit",
+            "margin",
+            "earnings",
+            "kpi",
+            "summary",
+            "total",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Net",
+            "Gross",
+            "Amount",
+            "Value",
+            "Metric",
+            "KPI",
+            "Profit",
+            "Margin",
+            "Earnings"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total profit earned as a single summary KPI metric.",
+        "embedding_text": "Total Profit | Current profit. | Total | Overall | Summary | Current | Net | Gross | Amount | Value | Metric | KPI | Profit | Margin | Earnings"
+    },
+    {
+        "id": "k017",
+        "pattern_id": "total_profit",
+        "pattern_name": "Total Profit",
+        "question": "Display total profit.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Profitability",
+        "primary_measure": "profit",
+        "aggregation": "sum",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_profit"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "profit",
+            "margin",
+            "earnings",
+            "kpi",
+            "summary",
+            "total",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Net",
+            "Gross",
+            "Amount",
+            "Value",
+            "Metric",
+            "KPI",
+            "Profit",
+            "Margin",
+            "Earnings"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total profit earned as a single summary KPI metric.",
+        "embedding_text": "Total Profit | Display total profit. | Total | Overall | Summary | Current | Net | Gross | Amount | Value | Metric | KPI | Profit | Margin | Earnings"
+    },
+    {
+        "id": "k018",
+        "pattern_id": "total_profit",
+        "pattern_name": "Total Profit",
+        "question": "Profit overview.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Profitability",
+        "primary_measure": "profit",
+        "aggregation": "sum",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_profit"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "profit",
+            "margin",
+            "earnings",
+            "kpi",
+            "summary",
+            "total",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Net",
+            "Gross",
+            "Amount",
+            "Value",
+            "Metric",
+            "KPI",
+            "Profit",
+            "Margin",
+            "Earnings"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total profit earned as a single summary KPI metric.",
+        "embedding_text": "Total Profit | Profit overview. | Total | Overall | Summary | Current | Net | Gross | Amount | Value | Metric | KPI | Profit | Margin | Earnings"
+    },
+    {
+        "id": "k019",
+        "pattern_id": "total_profit",
+        "pattern_name": "Total Profit",
+        "question": "Total earnings.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Profitability",
+        "primary_measure": "profit",
+        "aggregation": "sum",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_profit"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "profit",
+            "margin",
+            "earnings",
+            "kpi",
+            "summary",
+            "total",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Net",
+            "Gross",
+            "Amount",
+            "Value",
+            "Metric",
+            "KPI",
+            "Profit",
+            "Margin",
+            "Earnings"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total profit earned as a single summary KPI metric.",
+        "embedding_text": "Total Profit | Total earnings. | Total | Overall | Summary | Current | Net | Gross | Amount | Value | Metric | KPI | Profit | Margin | Earnings"
+    },
+    {
+        "id": "k020",
+        "pattern_id": "total_profit",
+        "pattern_name": "Total Profit",
+        "question": "Profit metric.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Profitability",
+        "primary_measure": "profit",
+        "aggregation": "sum",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_profit"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "profit",
+            "margin",
+            "earnings",
+            "kpi",
+            "summary",
+            "total",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Net",
+            "Gross",
+            "Amount",
+            "Value",
+            "Metric",
+            "KPI",
+            "Profit",
+            "Margin",
+            "Earnings"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total profit earned as a single summary KPI metric.",
+        "embedding_text": "Total Profit | Profit metric. | Total | Overall | Summary | Current | Net | Gross | Amount | Value | Metric | KPI | Profit | Margin | Earnings"
+    },
+    {
+        "id": "k021",
+        "pattern_id": "outstanding_balance",
+        "pattern_name": "Outstanding Balance",
+        "question": "What is the total outstanding balance?",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Accounts Receivable",
+        "primary_measure": "outstanding_amount",
+        "aggregation": "sum",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_outstanding"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "outstanding",
+            "receivables",
+            "kpi",
+            "summary",
+            "balance",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Balance",
+            "Amount",
+            "Value",
+            "Metric",
+            "KPI",
+            "Outstanding",
+            "Pending Payment",
+            "Receivable"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total outstanding balance as a single summary KPI metric.",
+        "embedding_text": "Outstanding Balance | What is the total outstanding balance? | Total | Overall | Summary | Current | Balance | Amount | Value | Metric | KPI | Outstanding | Pending Payment | Receivable"
+    },
+    {
+        "id": "k022",
+        "pattern_id": "outstanding_balance",
+        "pattern_name": "Outstanding Balance",
+        "question": "Show outstanding amount.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Accounts Receivable",
+        "primary_measure": "outstanding_amount",
+        "aggregation": "sum",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_outstanding"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "outstanding",
+            "receivables",
+            "kpi",
+            "summary",
+            "balance",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Balance",
+            "Amount",
+            "Value",
+            "Metric",
+            "KPI",
+            "Outstanding",
+            "Pending Payment",
+            "Receivable"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total outstanding balance as a single summary KPI metric.",
+        "embedding_text": "Outstanding Balance | Show outstanding amount. | Total | Overall | Summary | Current | Balance | Amount | Value | Metric | KPI | Outstanding | Pending Payment | Receivable"
+    },
+    {
+        "id": "k023",
+        "pattern_id": "outstanding_balance",
+        "pattern_name": "Outstanding Balance",
+        "question": "Outstanding KPI.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Accounts Receivable",
+        "primary_measure": "outstanding_amount",
+        "aggregation": "sum",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_outstanding"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "outstanding",
+            "receivables",
+            "kpi",
+            "summary",
+            "balance",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Balance",
+            "Amount",
+            "Value",
+            "Metric",
+            "KPI",
+            "Outstanding",
+            "Pending Payment",
+            "Receivable"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total outstanding balance as a single summary KPI metric.",
+        "embedding_text": "Outstanding Balance | Outstanding KPI. | Total | Overall | Summary | Current | Balance | Amount | Value | Metric | KPI | Outstanding | Pending Payment | Receivable"
+    },
+    {
+        "id": "k024",
+        "pattern_id": "outstanding_balance",
+        "pattern_name": "Outstanding Balance",
+        "question": "Total pending payments.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Accounts Receivable",
+        "primary_measure": "outstanding_amount",
+        "aggregation": "sum",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_outstanding"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "outstanding",
+            "receivables",
+            "kpi",
+            "summary",
+            "balance",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Balance",
+            "Amount",
+            "Value",
+            "Metric",
+            "KPI",
+            "Outstanding",
+            "Pending Payment",
+            "Receivable"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total outstanding balance as a single summary KPI metric.",
+        "embedding_text": "Outstanding Balance | Total pending payments. | Total | Overall | Summary | Current | Balance | Amount | Value | Metric | KPI | Outstanding | Pending Payment | Receivable"
+    },
+    {
+        "id": "k025",
+        "pattern_id": "outstanding_balance",
+        "pattern_name": "Outstanding Balance",
+        "question": "Outstanding summary.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Accounts Receivable",
+        "primary_measure": "outstanding_amount",
+        "aggregation": "sum",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_outstanding"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "outstanding",
+            "receivables",
+            "kpi",
+            "summary",
+            "balance",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Balance",
+            "Amount",
+            "Value",
+            "Metric",
+            "KPI",
+            "Outstanding",
+            "Pending Payment",
+            "Receivable"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total outstanding balance as a single summary KPI metric.",
+        "embedding_text": "Outstanding Balance | Outstanding summary. | Total | Overall | Summary | Current | Balance | Amount | Value | Metric | KPI | Outstanding | Pending Payment | Receivable"
+    },
+    {
+        "id": "k026",
+        "pattern_id": "outstanding_balance",
+        "pattern_name": "Outstanding Balance",
+        "question": "Overall outstanding.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Accounts Receivable",
+        "primary_measure": "outstanding_amount",
+        "aggregation": "sum",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_outstanding"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "outstanding",
+            "receivables",
+            "kpi",
+            "summary",
+            "balance",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Balance",
+            "Amount",
+            "Value",
+            "Metric",
+            "KPI",
+            "Outstanding",
+            "Pending Payment",
+            "Receivable"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total outstanding balance as a single summary KPI metric.",
+        "embedding_text": "Outstanding Balance | Overall outstanding. | Total | Overall | Summary | Current | Balance | Amount | Value | Metric | KPI | Outstanding | Pending Payment | Receivable"
+    },
+    {
+        "id": "k027",
+        "pattern_id": "outstanding_balance",
+        "pattern_name": "Outstanding Balance",
+        "question": "Current outstanding balance.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Accounts Receivable",
+        "primary_measure": "outstanding_amount",
+        "aggregation": "sum",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_outstanding"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "outstanding",
+            "receivables",
+            "kpi",
+            "summary",
+            "balance",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Balance",
+            "Amount",
+            "Value",
+            "Metric",
+            "KPI",
+            "Outstanding",
+            "Pending Payment",
+            "Receivable"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total outstanding balance as a single summary KPI metric.",
+        "embedding_text": "Outstanding Balance | Current outstanding balance. | Total | Overall | Summary | Current | Balance | Amount | Value | Metric | KPI | Outstanding | Pending Payment | Receivable"
+    },
+    {
+        "id": "k028",
+        "pattern_id": "outstanding_balance",
+        "pattern_name": "Outstanding Balance",
+        "question": "Display total outstanding.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Accounts Receivable",
+        "primary_measure": "outstanding_amount",
+        "aggregation": "sum",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_outstanding"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "outstanding",
+            "receivables",
+            "kpi",
+            "summary",
+            "balance",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Balance",
+            "Amount",
+            "Value",
+            "Metric",
+            "KPI",
+            "Outstanding",
+            "Pending Payment",
+            "Receivable"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total outstanding balance as a single summary KPI metric.",
+        "embedding_text": "Outstanding Balance | Display total outstanding. | Total | Overall | Summary | Current | Balance | Amount | Value | Metric | KPI | Outstanding | Pending Payment | Receivable"
+    },
+    {
+        "id": "k029",
+        "pattern_id": "outstanding_balance",
+        "pattern_name": "Outstanding Balance",
+        "question": "Outstanding overview.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Accounts Receivable",
+        "primary_measure": "outstanding_amount",
+        "aggregation": "sum",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_outstanding"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "outstanding",
+            "receivables",
+            "kpi",
+            "summary",
+            "balance",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Balance",
+            "Amount",
+            "Value",
+            "Metric",
+            "KPI",
+            "Outstanding",
+            "Pending Payment",
+            "Receivable"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total outstanding balance as a single summary KPI metric.",
+        "embedding_text": "Outstanding Balance | Outstanding overview. | Total | Overall | Summary | Current | Balance | Amount | Value | Metric | KPI | Outstanding | Pending Payment | Receivable"
+    },
+    {
+        "id": "k030",
+        "pattern_id": "outstanding_balance",
+        "pattern_name": "Outstanding Balance",
+        "question": "Total receivable balance.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Accounts Receivable",
+        "primary_measure": "outstanding_amount",
+        "aggregation": "sum",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_outstanding"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "outstanding",
+            "receivables",
+            "kpi",
+            "summary",
+            "balance",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Balance",
+            "Amount",
+            "Value",
+            "Metric",
+            "KPI",
+            "Outstanding",
+            "Pending Payment",
+            "Receivable"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total outstanding balance as a single summary KPI metric.",
+        "embedding_text": "Outstanding Balance | Total receivable balance. | Total | Overall | Summary | Current | Balance | Amount | Value | Metric | KPI | Outstanding | Pending Payment | Receivable"
+    },
+    {
+        "id": "k031",
+        "pattern_id": "invoice_count",
+        "pattern_name": "Invoice Count",
+        "question": "How many invoices are there?",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Accounts Receivable",
+        "primary_measure": "invoice_count",
+        "aggregation": "count",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_invoice_count"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "invoice",
+            "billing",
+            "kpi",
+            "summary",
+            "count",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Count",
+            "Number",
+            "Metric",
+            "KPI",
+            "Invoice",
+            "Bill"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total number of invoices as a single summary KPI metric.",
+        "embedding_text": "Invoice Count | How many invoices are there? | Total | Overall | Summary | Current | Count | Number | Metric | KPI | Invoice | Bill"
+    },
+    {
+        "id": "k032",
+        "pattern_id": "invoice_count",
+        "pattern_name": "Invoice Count",
+        "question": "Show total invoice count.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Accounts Receivable",
+        "primary_measure": "invoice_count",
+        "aggregation": "count",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_invoice_count"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "invoice",
+            "billing",
+            "kpi",
+            "summary",
+            "count",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Count",
+            "Number",
+            "Metric",
+            "KPI",
+            "Invoice",
+            "Bill"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total number of invoices as a single summary KPI metric.",
+        "embedding_text": "Invoice Count | Show total invoice count. | Total | Overall | Summary | Current | Count | Number | Metric | KPI | Invoice | Bill"
+    },
+    {
+        "id": "k033",
+        "pattern_id": "invoice_count",
+        "pattern_name": "Invoice Count",
+        "question": "Invoice count KPI.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Accounts Receivable",
+        "primary_measure": "invoice_count",
+        "aggregation": "count",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_invoice_count"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "invoice",
+            "billing",
+            "kpi",
+            "summary",
+            "count",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Count",
+            "Number",
+            "Metric",
+            "KPI",
+            "Invoice",
+            "Bill"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total number of invoices as a single summary KPI metric.",
+        "embedding_text": "Invoice Count | Invoice count KPI. | Total | Overall | Summary | Current | Count | Number | Metric | KPI | Invoice | Bill"
+    },
+    {
+        "id": "k034",
+        "pattern_id": "invoice_count",
+        "pattern_name": "Invoice Count",
+        "question": "Total number of invoices.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Accounts Receivable",
+        "primary_measure": "invoice_count",
+        "aggregation": "count",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_invoice_count"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "invoice",
+            "billing",
+            "kpi",
+            "summary",
+            "count",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Count",
+            "Number",
+            "Metric",
+            "KPI",
+            "Invoice",
+            "Bill"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total number of invoices as a single summary KPI metric.",
+        "embedding_text": "Invoice Count | Total number of invoices. | Total | Overall | Summary | Current | Count | Number | Metric | KPI | Invoice | Bill"
+    },
+    {
+        "id": "k035",
+        "pattern_id": "invoice_count",
+        "pattern_name": "Invoice Count",
+        "question": "Invoice summary.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Accounts Receivable",
+        "primary_measure": "invoice_count",
+        "aggregation": "count",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_invoice_count"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "invoice",
+            "billing",
+            "kpi",
+            "summary",
+            "count",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Count",
+            "Number",
+            "Metric",
+            "KPI",
+            "Invoice",
+            "Bill"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total number of invoices as a single summary KPI metric.",
+        "embedding_text": "Invoice Count | Invoice summary. | Total | Overall | Summary | Current | Count | Number | Metric | KPI | Invoice | Bill"
+    },
+    {
+        "id": "k036",
+        "pattern_id": "invoice_count",
+        "pattern_name": "Invoice Count",
+        "question": "Overall invoice count.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Accounts Receivable",
+        "primary_measure": "invoice_count",
+        "aggregation": "count",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_invoice_count"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "invoice",
+            "billing",
+            "kpi",
+            "summary",
+            "count",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Count",
+            "Number",
+            "Metric",
+            "KPI",
+            "Invoice",
+            "Bill"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total number of invoices as a single summary KPI metric.",
+        "embedding_text": "Invoice Count | Overall invoice count. | Total | Overall | Summary | Current | Count | Number | Metric | KPI | Invoice | Bill"
+    },
+    {
+        "id": "k037",
+        "pattern_id": "invoice_count",
+        "pattern_name": "Invoice Count",
+        "question": "Current invoice count.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Accounts Receivable",
+        "primary_measure": "invoice_count",
+        "aggregation": "count",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_invoice_count"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "invoice",
+            "billing",
+            "kpi",
+            "summary",
+            "count",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Count",
+            "Number",
+            "Metric",
+            "KPI",
+            "Invoice",
+            "Bill"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total number of invoices as a single summary KPI metric.",
+        "embedding_text": "Invoice Count | Current invoice count. | Total | Overall | Summary | Current | Count | Number | Metric | KPI | Invoice | Bill"
+    },
+    {
+        "id": "k038",
+        "pattern_id": "invoice_count",
+        "pattern_name": "Invoice Count",
+        "question": "Display total invoices.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Accounts Receivable",
+        "primary_measure": "invoice_count",
+        "aggregation": "count",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_invoice_count"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "invoice",
+            "billing",
+            "kpi",
+            "summary",
+            "count",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Count",
+            "Number",
+            "Metric",
+            "KPI",
+            "Invoice",
+            "Bill"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total number of invoices as a single summary KPI metric.",
+        "embedding_text": "Invoice Count | Display total invoices. | Total | Overall | Summary | Current | Count | Number | Metric | KPI | Invoice | Bill"
+    },
+    {
+        "id": "k039",
+        "pattern_id": "invoice_count",
+        "pattern_name": "Invoice Count",
+        "question": "Invoice overview.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Accounts Receivable",
+        "primary_measure": "invoice_count",
+        "aggregation": "count",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_invoice_count"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "invoice",
+            "billing",
+            "kpi",
+            "summary",
+            "count",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Count",
+            "Number",
+            "Metric",
+            "KPI",
+            "Invoice",
+            "Bill"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total number of invoices as a single summary KPI metric.",
+        "embedding_text": "Invoice Count | Invoice overview. | Total | Overall | Summary | Current | Count | Number | Metric | KPI | Invoice | Bill"
+    },
+    {
+        "id": "k040",
+        "pattern_id": "invoice_count",
+        "pattern_name": "Invoice Count",
+        "question": "Number of invoices generated.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Accounts Receivable",
+        "primary_measure": "invoice_count",
+        "aggregation": "count",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_invoice_count"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "invoice",
+            "billing",
+            "kpi",
+            "summary",
+            "count",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Count",
+            "Number",
+            "Metric",
+            "KPI",
+            "Invoice",
+            "Bill"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total number of invoices as a single summary KPI metric.",
+        "embedding_text": "Invoice Count | Number of invoices generated. | Total | Overall | Summary | Current | Count | Number | Metric | KPI | Invoice | Bill"
+    },
+    {
+        "id": "k041",
+        "pattern_id": "customer_count",
+        "pattern_name": "Customer Count",
+        "question": "How many customers do I have?",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Sales",
+        "primary_measure": "customer_count",
+        "aggregation": "count",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_customer_count"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "customer",
+            "client",
+            "kpi",
+            "summary",
+            "count",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Count",
+            "Number",
+            "Metric",
+            "KPI",
+            "Customer",
+            "Client",
+            "Account"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total number of customers as a single summary KPI metric.",
+        "embedding_text": "Customer Count | How many customers do I have? | Total | Overall | Summary | Current | Count | Number | Metric | KPI | Customer | Client | Account"
+    },
+    {
+        "id": "k042",
+        "pattern_id": "customer_count",
+        "pattern_name": "Customer Count",
+        "question": "Show total customer count.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Sales",
+        "primary_measure": "customer_count",
+        "aggregation": "count",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_customer_count"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "customer",
+            "client",
+            "kpi",
+            "summary",
+            "count",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Count",
+            "Number",
+            "Metric",
+            "KPI",
+            "Customer",
+            "Client",
+            "Account"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total number of customers as a single summary KPI metric.",
+        "embedding_text": "Customer Count | Show total customer count. | Total | Overall | Summary | Current | Count | Number | Metric | KPI | Customer | Client | Account"
+    },
+    {
+        "id": "k043",
+        "pattern_id": "customer_count",
+        "pattern_name": "Customer Count",
+        "question": "Customer count KPI.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Sales",
+        "primary_measure": "customer_count",
+        "aggregation": "count",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_customer_count"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "customer",
+            "client",
+            "kpi",
+            "summary",
+            "count",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Count",
+            "Number",
+            "Metric",
+            "KPI",
+            "Customer",
+            "Client",
+            "Account"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total number of customers as a single summary KPI metric.",
+        "embedding_text": "Customer Count | Customer count KPI. | Total | Overall | Summary | Current | Count | Number | Metric | KPI | Customer | Client | Account"
+    },
+    {
+        "id": "k044",
+        "pattern_id": "customer_count",
+        "pattern_name": "Customer Count",
+        "question": "Total number of customers.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Sales",
+        "primary_measure": "customer_count",
+        "aggregation": "count",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_customer_count"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "customer",
+            "client",
+            "kpi",
+            "summary",
+            "count",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Count",
+            "Number",
+            "Metric",
+            "KPI",
+            "Customer",
+            "Client",
+            "Account"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total number of customers as a single summary KPI metric.",
+        "embedding_text": "Customer Count | Total number of customers. | Total | Overall | Summary | Current | Count | Number | Metric | KPI | Customer | Client | Account"
+    },
+    {
+        "id": "k045",
+        "pattern_id": "customer_count",
+        "pattern_name": "Customer Count",
+        "question": "Customer summary.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Sales",
+        "primary_measure": "customer_count",
+        "aggregation": "count",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_customer_count"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "customer",
+            "client",
+            "kpi",
+            "summary",
+            "count",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Count",
+            "Number",
+            "Metric",
+            "KPI",
+            "Customer",
+            "Client",
+            "Account"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total number of customers as a single summary KPI metric.",
+        "embedding_text": "Customer Count | Customer summary. | Total | Overall | Summary | Current | Count | Number | Metric | KPI | Customer | Client | Account"
+    },
+    {
+        "id": "k046",
+        "pattern_id": "customer_count",
+        "pattern_name": "Customer Count",
+        "question": "Overall customer count.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Sales",
+        "primary_measure": "customer_count",
+        "aggregation": "count",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_customer_count"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "customer",
+            "client",
+            "kpi",
+            "summary",
+            "count",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Count",
+            "Number",
+            "Metric",
+            "KPI",
+            "Customer",
+            "Client",
+            "Account"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total number of customers as a single summary KPI metric.",
+        "embedding_text": "Customer Count | Overall customer count. | Total | Overall | Summary | Current | Count | Number | Metric | KPI | Customer | Client | Account"
+    },
+    {
+        "id": "k047",
+        "pattern_id": "customer_count",
+        "pattern_name": "Customer Count",
+        "question": "Current customer count.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Sales",
+        "primary_measure": "customer_count",
+        "aggregation": "count",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_customer_count"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "customer",
+            "client",
+            "kpi",
+            "summary",
+            "count",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Count",
+            "Number",
+            "Metric",
+            "KPI",
+            "Customer",
+            "Client",
+            "Account"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total number of customers as a single summary KPI metric.",
+        "embedding_text": "Customer Count | Current customer count. | Total | Overall | Summary | Current | Count | Number | Metric | KPI | Customer | Client | Account"
+    },
+    {
+        "id": "k048",
+        "pattern_id": "customer_count",
+        "pattern_name": "Customer Count",
+        "question": "Display total customers.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Sales",
+        "primary_measure": "customer_count",
+        "aggregation": "count",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_customer_count"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "customer",
+            "client",
+            "kpi",
+            "summary",
+            "count",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Count",
+            "Number",
+            "Metric",
+            "KPI",
+            "Customer",
+            "Client",
+            "Account"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total number of customers as a single summary KPI metric.",
+        "embedding_text": "Customer Count | Display total customers. | Total | Overall | Summary | Current | Count | Number | Metric | KPI | Customer | Client | Account"
+    },
+    {
+        "id": "k049",
+        "pattern_id": "customer_count",
+        "pattern_name": "Customer Count",
+        "question": "Customer overview.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Sales",
+        "primary_measure": "customer_count",
+        "aggregation": "count",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_customer_count"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "customer",
+            "client",
+            "kpi",
+            "summary",
+            "count",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Count",
+            "Number",
+            "Metric",
+            "KPI",
+            "Customer",
+            "Client",
+            "Account"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total number of customers as a single summary KPI metric.",
+        "embedding_text": "Customer Count | Customer overview. | Total | Overall | Summary | Current | Count | Number | Metric | KPI | Customer | Client | Account"
+    },
+    {
+        "id": "k050",
+        "pattern_id": "customer_count",
+        "pattern_name": "Customer Count",
+        "question": "Number of active customers.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Sales",
+        "primary_measure": "customer_count",
+        "aggregation": "count",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_customer_count"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "customer",
+            "client",
+            "kpi",
+            "summary",
+            "count",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Count",
+            "Number",
+            "Metric",
+            "KPI",
+            "Customer",
+            "Client",
+            "Account"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total number of customers as a single summary KPI metric.",
+        "embedding_text": "Customer Count | Number of active customers. | Total | Overall | Summary | Current | Count | Number | Metric | KPI | Customer | Client | Account"
+    },
+    {
+        "id": "k051",
+        "pattern_id": "supplier_count",
+        "pattern_name": "Supplier Count",
+        "question": "How many suppliers do I have?",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Purchasing",
+        "primary_measure": "supplier_count",
+        "aggregation": "count",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_supplier_count"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "supplier",
+            "vendor",
+            "kpi",
+            "summary",
+            "count",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Count",
+            "Number",
+            "Metric",
+            "KPI",
+            "Supplier",
+            "Vendor",
+            "Procurement Partner"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total number of suppliers as a single summary KPI metric.",
+        "embedding_text": "Supplier Count | How many suppliers do I have? | Total | Overall | Summary | Current | Count | Number | Metric | KPI | Supplier | Vendor | Procurement Partner"
+    },
+    {
+        "id": "k052",
+        "pattern_id": "supplier_count",
+        "pattern_name": "Supplier Count",
+        "question": "Show total supplier count.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Purchasing",
+        "primary_measure": "supplier_count",
+        "aggregation": "count",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_supplier_count"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "supplier",
+            "vendor",
+            "kpi",
+            "summary",
+            "count",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Count",
+            "Number",
+            "Metric",
+            "KPI",
+            "Supplier",
+            "Vendor",
+            "Procurement Partner"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total number of suppliers as a single summary KPI metric.",
+        "embedding_text": "Supplier Count | Show total supplier count. | Total | Overall | Summary | Current | Count | Number | Metric | KPI | Supplier | Vendor | Procurement Partner"
+    },
+    {
+        "id": "k053",
+        "pattern_id": "supplier_count",
+        "pattern_name": "Supplier Count",
+        "question": "Supplier count KPI.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Purchasing",
+        "primary_measure": "supplier_count",
+        "aggregation": "count",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_supplier_count"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "supplier",
+            "vendor",
+            "kpi",
+            "summary",
+            "count",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Count",
+            "Number",
+            "Metric",
+            "KPI",
+            "Supplier",
+            "Vendor",
+            "Procurement Partner"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total number of suppliers as a single summary KPI metric.",
+        "embedding_text": "Supplier Count | Supplier count KPI. | Total | Overall | Summary | Current | Count | Number | Metric | KPI | Supplier | Vendor | Procurement Partner"
+    },
+    {
+        "id": "k054",
+        "pattern_id": "supplier_count",
+        "pattern_name": "Supplier Count",
+        "question": "Total number of suppliers.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Purchasing",
+        "primary_measure": "supplier_count",
+        "aggregation": "count",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_supplier_count"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "supplier",
+            "vendor",
+            "kpi",
+            "summary",
+            "count",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Count",
+            "Number",
+            "Metric",
+            "KPI",
+            "Supplier",
+            "Vendor",
+            "Procurement Partner"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total number of suppliers as a single summary KPI metric.",
+        "embedding_text": "Supplier Count | Total number of suppliers. | Total | Overall | Summary | Current | Count | Number | Metric | KPI | Supplier | Vendor | Procurement Partner"
+    },
+    {
+        "id": "k055",
+        "pattern_id": "supplier_count",
+        "pattern_name": "Supplier Count",
+        "question": "Supplier summary.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Purchasing",
+        "primary_measure": "supplier_count",
+        "aggregation": "count",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_supplier_count"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "supplier",
+            "vendor",
+            "kpi",
+            "summary",
+            "count",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Count",
+            "Number",
+            "Metric",
+            "KPI",
+            "Supplier",
+            "Vendor",
+            "Procurement Partner"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total number of suppliers as a single summary KPI metric.",
+        "embedding_text": "Supplier Count | Supplier summary. | Total | Overall | Summary | Current | Count | Number | Metric | KPI | Supplier | Vendor | Procurement Partner"
+    },
+    {
+        "id": "k056",
+        "pattern_id": "supplier_count",
+        "pattern_name": "Supplier Count",
+        "question": "Overall supplier count.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Purchasing",
+        "primary_measure": "supplier_count",
+        "aggregation": "count",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_supplier_count"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "supplier",
+            "vendor",
+            "kpi",
+            "summary",
+            "count",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Count",
+            "Number",
+            "Metric",
+            "KPI",
+            "Supplier",
+            "Vendor",
+            "Procurement Partner"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total number of suppliers as a single summary KPI metric.",
+        "embedding_text": "Supplier Count | Overall supplier count. | Total | Overall | Summary | Current | Count | Number | Metric | KPI | Supplier | Vendor | Procurement Partner"
+    },
+    {
+        "id": "k057",
+        "pattern_id": "supplier_count",
+        "pattern_name": "Supplier Count",
+        "question": "Current supplier count.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Purchasing",
+        "primary_measure": "supplier_count",
+        "aggregation": "count",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_supplier_count"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "supplier",
+            "vendor",
+            "kpi",
+            "summary",
+            "count",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Count",
+            "Number",
+            "Metric",
+            "KPI",
+            "Supplier",
+            "Vendor",
+            "Procurement Partner"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total number of suppliers as a single summary KPI metric.",
+        "embedding_text": "Supplier Count | Current supplier count. | Total | Overall | Summary | Current | Count | Number | Metric | KPI | Supplier | Vendor | Procurement Partner"
+    },
+    {
+        "id": "k058",
+        "pattern_id": "supplier_count",
+        "pattern_name": "Supplier Count",
+        "question": "Display total suppliers.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Purchasing",
+        "primary_measure": "supplier_count",
+        "aggregation": "count",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_supplier_count"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "supplier",
+            "vendor",
+            "kpi",
+            "summary",
+            "count",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Count",
+            "Number",
+            "Metric",
+            "KPI",
+            "Supplier",
+            "Vendor",
+            "Procurement Partner"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total number of suppliers as a single summary KPI metric.",
+        "embedding_text": "Supplier Count | Display total suppliers. | Total | Overall | Summary | Current | Count | Number | Metric | KPI | Supplier | Vendor | Procurement Partner"
+    },
+    {
+        "id": "k059",
+        "pattern_id": "supplier_count",
+        "pattern_name": "Supplier Count",
+        "question": "Supplier overview.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Purchasing",
+        "primary_measure": "supplier_count",
+        "aggregation": "count",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_supplier_count"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "supplier",
+            "vendor",
+            "kpi",
+            "summary",
+            "count",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Count",
+            "Number",
+            "Metric",
+            "KPI",
+            "Supplier",
+            "Vendor",
+            "Procurement Partner"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total number of suppliers as a single summary KPI metric.",
+        "embedding_text": "Supplier Count | Supplier overview. | Total | Overall | Summary | Current | Count | Number | Metric | KPI | Supplier | Vendor | Procurement Partner"
+    },
+    {
+        "id": "k060",
+        "pattern_id": "supplier_count",
+        "pattern_name": "Supplier Count",
+        "question": "Number of active suppliers.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Purchasing",
+        "primary_measure": "supplier_count",
+        "aggregation": "count",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_supplier_count"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "supplier",
+            "vendor",
+            "kpi",
+            "summary",
+            "count",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Count",
+            "Number",
+            "Metric",
+            "KPI",
+            "Supplier",
+            "Vendor",
+            "Procurement Partner"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total number of suppliers as a single summary KPI metric.",
+        "embedding_text": "Supplier Count | Number of active suppliers. | Total | Overall | Summary | Current | Count | Number | Metric | KPI | Supplier | Vendor | Procurement Partner"
+    },
+    {
+        "id": "k061",
+        "pattern_id": "purchase_value",
+        "pattern_name": "Purchase Value",
+        "question": "What is the total purchase value?",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Purchasing",
+        "primary_measure": "purchase_amount",
+        "aggregation": "sum",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_purchase_value"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "purchase",
+            "procurement",
+            "kpi",
+            "summary",
+            "total",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Amount",
+            "Value",
+            "Metric",
+            "KPI",
+            "Purchase",
+            "Procurement",
+            "Spend"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total purchase value as a single summary KPI metric.",
+        "embedding_text": "Purchase Value | What is the total purchase value? | Total | Overall | Summary | Current | Amount | Value | Metric | KPI | Purchase | Procurement | Spend"
+    },
+    {
+        "id": "k062",
+        "pattern_id": "purchase_value",
+        "pattern_name": "Purchase Value",
+        "question": "Show total purchase amount.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Purchasing",
+        "primary_measure": "purchase_amount",
+        "aggregation": "sum",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_purchase_value"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "purchase",
+            "procurement",
+            "kpi",
+            "summary",
+            "total",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Amount",
+            "Value",
+            "Metric",
+            "KPI",
+            "Purchase",
+            "Procurement",
+            "Spend"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total purchase value as a single summary KPI metric.",
+        "embedding_text": "Purchase Value | Show total purchase amount. | Total | Overall | Summary | Current | Amount | Value | Metric | KPI | Purchase | Procurement | Spend"
+    },
+    {
+        "id": "k063",
+        "pattern_id": "purchase_value",
+        "pattern_name": "Purchase Value",
+        "question": "Purchase value KPI.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Purchasing",
+        "primary_measure": "purchase_amount",
+        "aggregation": "sum",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_purchase_value"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "purchase",
+            "procurement",
+            "kpi",
+            "summary",
+            "total",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Amount",
+            "Value",
+            "Metric",
+            "KPI",
+            "Purchase",
+            "Procurement",
+            "Spend"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total purchase value as a single summary KPI metric.",
+        "embedding_text": "Purchase Value | Purchase value KPI. | Total | Overall | Summary | Current | Amount | Value | Metric | KPI | Purchase | Procurement | Spend"
+    },
+    {
+        "id": "k064",
+        "pattern_id": "purchase_value",
+        "pattern_name": "Purchase Value",
+        "question": "Total procurement spend.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Purchasing",
+        "primary_measure": "purchase_amount",
+        "aggregation": "sum",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_purchase_value"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "purchase",
+            "procurement",
+            "kpi",
+            "summary",
+            "total",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Amount",
+            "Value",
+            "Metric",
+            "KPI",
+            "Purchase",
+            "Procurement",
+            "Spend"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total purchase value as a single summary KPI metric.",
+        "embedding_text": "Purchase Value | Total procurement spend. | Total | Overall | Summary | Current | Amount | Value | Metric | KPI | Purchase | Procurement | Spend"
+    },
+    {
+        "id": "k065",
+        "pattern_id": "purchase_value",
+        "pattern_name": "Purchase Value",
+        "question": "Purchase summary.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Purchasing",
+        "primary_measure": "purchase_amount",
+        "aggregation": "sum",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_purchase_value"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "purchase",
+            "procurement",
+            "kpi",
+            "summary",
+            "total",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Amount",
+            "Value",
+            "Metric",
+            "KPI",
+            "Purchase",
+            "Procurement",
+            "Spend"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total purchase value as a single summary KPI metric.",
+        "embedding_text": "Purchase Value | Purchase summary. | Total | Overall | Summary | Current | Amount | Value | Metric | KPI | Purchase | Procurement | Spend"
+    },
+    {
+        "id": "k066",
+        "pattern_id": "purchase_value",
+        "pattern_name": "Purchase Value",
+        "question": "Overall purchase value.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Purchasing",
+        "primary_measure": "purchase_amount",
+        "aggregation": "sum",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_purchase_value"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "purchase",
+            "procurement",
+            "kpi",
+            "summary",
+            "total",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Amount",
+            "Value",
+            "Metric",
+            "KPI",
+            "Purchase",
+            "Procurement",
+            "Spend"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total purchase value as a single summary KPI metric.",
+        "embedding_text": "Purchase Value | Overall purchase value. | Total | Overall | Summary | Current | Amount | Value | Metric | KPI | Purchase | Procurement | Spend"
+    },
+    {
+        "id": "k067",
+        "pattern_id": "purchase_value",
+        "pattern_name": "Purchase Value",
+        "question": "Current purchase amount.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Purchasing",
+        "primary_measure": "purchase_amount",
+        "aggregation": "sum",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_purchase_value"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "purchase",
+            "procurement",
+            "kpi",
+            "summary",
+            "total",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Amount",
+            "Value",
+            "Metric",
+            "KPI",
+            "Purchase",
+            "Procurement",
+            "Spend"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total purchase value as a single summary KPI metric.",
+        "embedding_text": "Purchase Value | Current purchase amount. | Total | Overall | Summary | Current | Amount | Value | Metric | KPI | Purchase | Procurement | Spend"
+    },
+    {
+        "id": "k068",
+        "pattern_id": "purchase_value",
+        "pattern_name": "Purchase Value",
+        "question": "Display total purchases.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Purchasing",
+        "primary_measure": "purchase_amount",
+        "aggregation": "sum",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_purchase_value"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "purchase",
+            "procurement",
+            "kpi",
+            "summary",
+            "total",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Amount",
+            "Value",
+            "Metric",
+            "KPI",
+            "Purchase",
+            "Procurement",
+            "Spend"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total purchase value as a single summary KPI metric.",
+        "embedding_text": "Purchase Value | Display total purchases. | Total | Overall | Summary | Current | Amount | Value | Metric | KPI | Purchase | Procurement | Spend"
+    },
+    {
+        "id": "k069",
+        "pattern_id": "purchase_value",
+        "pattern_name": "Purchase Value",
+        "question": "Purchase overview.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Purchasing",
+        "primary_measure": "purchase_amount",
+        "aggregation": "sum",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_purchase_value"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "purchase",
+            "procurement",
+            "kpi",
+            "summary",
+            "total",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Amount",
+            "Value",
+            "Metric",
+            "KPI",
+            "Purchase",
+            "Procurement",
+            "Spend"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total purchase value as a single summary KPI metric.",
+        "embedding_text": "Purchase Value | Purchase overview. | Total | Overall | Summary | Current | Amount | Value | Metric | KPI | Purchase | Procurement | Spend"
+    },
+    {
+        "id": "k070",
+        "pattern_id": "purchase_value",
+        "pattern_name": "Purchase Value",
+        "question": "Total buying value.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Purchasing",
+        "primary_measure": "purchase_amount",
+        "aggregation": "sum",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_purchase_value"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "purchase",
+            "procurement",
+            "kpi",
+            "summary",
+            "total",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Amount",
+            "Value",
+            "Metric",
+            "KPI",
+            "Purchase",
+            "Procurement",
+            "Spend"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total purchase value as a single summary KPI metric.",
+        "embedding_text": "Purchase Value | Total buying value. | Total | Overall | Summary | Current | Amount | Value | Metric | KPI | Purchase | Procurement | Spend"
+    },
+    {
+        "id": "k071",
+        "pattern_id": "payment_amount",
+        "pattern_name": "Payment Amount",
+        "question": "What is the total payment amount?",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Payments",
+        "primary_measure": "payment_amount",
+        "aggregation": "sum",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_payment_amount"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "payment",
+            "transaction",
+            "kpi",
+            "summary",
+            "total",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Amount",
+            "Value",
+            "Metric",
+            "KPI",
+            "Payment",
+            "Receipt"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total payment amount as a single summary KPI metric.",
+        "embedding_text": "Payment Amount | What is the total payment amount? | Total | Overall | Summary | Current | Amount | Value | Metric | KPI | Payment | Receipt"
+    },
+    {
+        "id": "k072",
+        "pattern_id": "payment_amount",
+        "pattern_name": "Payment Amount",
+        "question": "Show total payments.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Payments",
+        "primary_measure": "payment_amount",
+        "aggregation": "sum",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_payment_amount"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "payment",
+            "transaction",
+            "kpi",
+            "summary",
+            "total",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Amount",
+            "Value",
+            "Metric",
+            "KPI",
+            "Payment",
+            "Receipt"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total payment amount as a single summary KPI metric.",
+        "embedding_text": "Payment Amount | Show total payments. | Total | Overall | Summary | Current | Amount | Value | Metric | KPI | Payment | Receipt"
+    },
+    {
+        "id": "k073",
+        "pattern_id": "payment_amount",
+        "pattern_name": "Payment Amount",
+        "question": "Payment KPI.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Payments",
+        "primary_measure": "payment_amount",
+        "aggregation": "sum",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_payment_amount"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "payment",
+            "transaction",
+            "kpi",
+            "summary",
+            "total",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Amount",
+            "Value",
+            "Metric",
+            "KPI",
+            "Payment",
+            "Receipt"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total payment amount as a single summary KPI metric.",
+        "embedding_text": "Payment Amount | Payment KPI. | Total | Overall | Summary | Current | Amount | Value | Metric | KPI | Payment | Receipt"
+    },
+    {
+        "id": "k074",
+        "pattern_id": "payment_amount",
+        "pattern_name": "Payment Amount",
+        "question": "Total payment value.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Payments",
+        "primary_measure": "payment_amount",
+        "aggregation": "sum",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_payment_amount"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "payment",
+            "transaction",
+            "kpi",
+            "summary",
+            "total",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Amount",
+            "Value",
+            "Metric",
+            "KPI",
+            "Payment",
+            "Receipt"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total payment amount as a single summary KPI metric.",
+        "embedding_text": "Payment Amount | Total payment value. | Total | Overall | Summary | Current | Amount | Value | Metric | KPI | Payment | Receipt"
+    },
+    {
+        "id": "k075",
+        "pattern_id": "payment_amount",
+        "pattern_name": "Payment Amount",
+        "question": "Payment summary.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Payments",
+        "primary_measure": "payment_amount",
+        "aggregation": "sum",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_payment_amount"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "payment",
+            "transaction",
+            "kpi",
+            "summary",
+            "total",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Amount",
+            "Value",
+            "Metric",
+            "KPI",
+            "Payment",
+            "Receipt"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total payment amount as a single summary KPI metric.",
+        "embedding_text": "Payment Amount | Payment summary. | Total | Overall | Summary | Current | Amount | Value | Metric | KPI | Payment | Receipt"
+    },
+    {
+        "id": "k076",
+        "pattern_id": "payment_amount",
+        "pattern_name": "Payment Amount",
+        "question": "Overall payments.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Payments",
+        "primary_measure": "payment_amount",
+        "aggregation": "sum",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_payment_amount"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "payment",
+            "transaction",
+            "kpi",
+            "summary",
+            "total",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Amount",
+            "Value",
+            "Metric",
+            "KPI",
+            "Payment",
+            "Receipt"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total payment amount as a single summary KPI metric.",
+        "embedding_text": "Payment Amount | Overall payments. | Total | Overall | Summary | Current | Amount | Value | Metric | KPI | Payment | Receipt"
+    },
+    {
+        "id": "k077",
+        "pattern_id": "payment_amount",
+        "pattern_name": "Payment Amount",
+        "question": "Current payment amount.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Payments",
+        "primary_measure": "payment_amount",
+        "aggregation": "sum",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_payment_amount"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "payment",
+            "transaction",
+            "kpi",
+            "summary",
+            "total",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Amount",
+            "Value",
+            "Metric",
+            "KPI",
+            "Payment",
+            "Receipt"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total payment amount as a single summary KPI metric.",
+        "embedding_text": "Payment Amount | Current payment amount. | Total | Overall | Summary | Current | Amount | Value | Metric | KPI | Payment | Receipt"
+    },
+    {
+        "id": "k078",
+        "pattern_id": "payment_amount",
+        "pattern_name": "Payment Amount",
+        "question": "Display total payments.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Payments",
+        "primary_measure": "payment_amount",
+        "aggregation": "sum",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_payment_amount"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "payment",
+            "transaction",
+            "kpi",
+            "summary",
+            "total",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Amount",
+            "Value",
+            "Metric",
+            "KPI",
+            "Payment",
+            "Receipt"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total payment amount as a single summary KPI metric.",
+        "embedding_text": "Payment Amount | Display total payments. | Total | Overall | Summary | Current | Amount | Value | Metric | KPI | Payment | Receipt"
+    },
+    {
+        "id": "k079",
+        "pattern_id": "payment_amount",
+        "pattern_name": "Payment Amount",
+        "question": "Payment overview.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Payments",
+        "primary_measure": "payment_amount",
+        "aggregation": "sum",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_payment_amount"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "payment",
+            "transaction",
+            "kpi",
+            "summary",
+            "total",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Amount",
+            "Value",
+            "Metric",
+            "KPI",
+            "Payment",
+            "Receipt"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total payment amount as a single summary KPI metric.",
+        "embedding_text": "Payment Amount | Payment overview. | Total | Overall | Summary | Current | Amount | Value | Metric | KPI | Payment | Receipt"
+    },
+    {
+        "id": "k080",
+        "pattern_id": "payment_amount",
+        "pattern_name": "Payment Amount",
+        "question": "Total transaction value.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Payments",
+        "primary_measure": "payment_amount",
+        "aggregation": "sum",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_payment_amount"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "payment",
+            "transaction",
+            "kpi",
+            "summary",
+            "total",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Amount",
+            "Value",
+            "Metric",
+            "KPI",
+            "Payment",
+            "Receipt"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total payment amount as a single summary KPI metric.",
+        "embedding_text": "Payment Amount | Total transaction value. | Total | Overall | Summary | Current | Amount | Value | Metric | KPI | Payment | Receipt"
+    },
+    {
+        "id": "k081",
+        "pattern_id": "collection_amount",
+        "pattern_name": "Collection Amount",
+        "question": "What is the total collection amount?",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Collections",
+        "primary_measure": "collection_amount",
+        "aggregation": "sum",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_collection_amount"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "collections",
+            "receipts",
+            "kpi",
+            "summary",
+            "total",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Amount",
+            "Value",
+            "Metric",
+            "KPI",
+            "Collections",
+            "Receipts"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total amount collected as a single summary KPI metric.",
+        "embedding_text": "Collection Amount | What is the total collection amount? | Total | Overall | Summary | Current | Amount | Value | Metric | KPI | Collections | Receipts"
+    },
+    {
+        "id": "k082",
+        "pattern_id": "collection_amount",
+        "pattern_name": "Collection Amount",
+        "question": "Show total collections.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Collections",
+        "primary_measure": "collection_amount",
+        "aggregation": "sum",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_collection_amount"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "collections",
+            "receipts",
+            "kpi",
+            "summary",
+            "total",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Amount",
+            "Value",
+            "Metric",
+            "KPI",
+            "Collections",
+            "Receipts"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total amount collected as a single summary KPI metric.",
+        "embedding_text": "Collection Amount | Show total collections. | Total | Overall | Summary | Current | Amount | Value | Metric | KPI | Collections | Receipts"
+    },
+    {
+        "id": "k083",
+        "pattern_id": "collection_amount",
+        "pattern_name": "Collection Amount",
+        "question": "Collection KPI.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Collections",
+        "primary_measure": "collection_amount",
+        "aggregation": "sum",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_collection_amount"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "collections",
+            "receipts",
+            "kpi",
+            "summary",
+            "total",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Amount",
+            "Value",
+            "Metric",
+            "KPI",
+            "Collections",
+            "Receipts"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total amount collected as a single summary KPI metric.",
+        "embedding_text": "Collection Amount | Collection KPI. | Total | Overall | Summary | Current | Amount | Value | Metric | KPI | Collections | Receipts"
+    },
+    {
+        "id": "k084",
+        "pattern_id": "collection_amount",
+        "pattern_name": "Collection Amount",
+        "question": "Total receipts collected.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Collections",
+        "primary_measure": "collection_amount",
+        "aggregation": "sum",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_collection_amount"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "collections",
+            "receipts",
+            "kpi",
+            "summary",
+            "total",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Amount",
+            "Value",
+            "Metric",
+            "KPI",
+            "Collections",
+            "Receipts"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total amount collected as a single summary KPI metric.",
+        "embedding_text": "Collection Amount | Total receipts collected. | Total | Overall | Summary | Current | Amount | Value | Metric | KPI | Collections | Receipts"
+    },
+    {
+        "id": "k085",
+        "pattern_id": "collection_amount",
+        "pattern_name": "Collection Amount",
+        "question": "Collection summary.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Collections",
+        "primary_measure": "collection_amount",
+        "aggregation": "sum",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_collection_amount"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "collections",
+            "receipts",
+            "kpi",
+            "summary",
+            "total",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Amount",
+            "Value",
+            "Metric",
+            "KPI",
+            "Collections",
+            "Receipts"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total amount collected as a single summary KPI metric.",
+        "embedding_text": "Collection Amount | Collection summary. | Total | Overall | Summary | Current | Amount | Value | Metric | KPI | Collections | Receipts"
+    },
+    {
+        "id": "k086",
+        "pattern_id": "collection_amount",
+        "pattern_name": "Collection Amount",
+        "question": "Overall collections.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Collections",
+        "primary_measure": "collection_amount",
+        "aggregation": "sum",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_collection_amount"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "collections",
+            "receipts",
+            "kpi",
+            "summary",
+            "total",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Amount",
+            "Value",
+            "Metric",
+            "KPI",
+            "Collections",
+            "Receipts"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total amount collected as a single summary KPI metric.",
+        "embedding_text": "Collection Amount | Overall collections. | Total | Overall | Summary | Current | Amount | Value | Metric | KPI | Collections | Receipts"
+    },
+    {
+        "id": "k087",
+        "pattern_id": "collection_amount",
+        "pattern_name": "Collection Amount",
+        "question": "Current collection amount.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Collections",
+        "primary_measure": "collection_amount",
+        "aggregation": "sum",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_collection_amount"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "collections",
+            "receipts",
+            "kpi",
+            "summary",
+            "total",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Amount",
+            "Value",
+            "Metric",
+            "KPI",
+            "Collections",
+            "Receipts"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total amount collected as a single summary KPI metric.",
+        "embedding_text": "Collection Amount | Current collection amount. | Total | Overall | Summary | Current | Amount | Value | Metric | KPI | Collections | Receipts"
+    },
+    {
+        "id": "k088",
+        "pattern_id": "collection_amount",
+        "pattern_name": "Collection Amount",
+        "question": "Display total collections.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Collections",
+        "primary_measure": "collection_amount",
+        "aggregation": "sum",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_collection_amount"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "collections",
+            "receipts",
+            "kpi",
+            "summary",
+            "total",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Amount",
+            "Value",
+            "Metric",
+            "KPI",
+            "Collections",
+            "Receipts"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total amount collected as a single summary KPI metric.",
+        "embedding_text": "Collection Amount | Display total collections. | Total | Overall | Summary | Current | Amount | Value | Metric | KPI | Collections | Receipts"
+    },
+    {
+        "id": "k089",
+        "pattern_id": "collection_amount",
+        "pattern_name": "Collection Amount",
+        "question": "Collection overview.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Collections",
+        "primary_measure": "collection_amount",
+        "aggregation": "sum",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_collection_amount"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "collections",
+            "receipts",
+            "kpi",
+            "summary",
+            "total",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Amount",
+            "Value",
+            "Metric",
+            "KPI",
+            "Collections",
+            "Receipts"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total amount collected as a single summary KPI metric.",
+        "embedding_text": "Collection Amount | Collection overview. | Total | Overall | Summary | Current | Amount | Value | Metric | KPI | Collections | Receipts"
+    },
+    {
+        "id": "k090",
+        "pattern_id": "collection_amount",
+        "pattern_name": "Collection Amount",
+        "question": "Total amount collected.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Collections",
+        "primary_measure": "collection_amount",
+        "aggregation": "sum",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_collection_amount"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "collections",
+            "receipts",
+            "kpi",
+            "summary",
+            "total",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Amount",
+            "Value",
+            "Metric",
+            "KPI",
+            "Collections",
+            "Receipts"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total amount collected as a single summary KPI metric.",
+        "embedding_text": "Collection Amount | Total amount collected. | Total | Overall | Summary | Current | Amount | Value | Metric | KPI | Collections | Receipts"
+    },
+    {
+        "id": "k091",
+        "pattern_id": "inventory_value",
+        "pattern_name": "Inventory Value",
+        "question": "What is the total inventory value?",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Inventory",
+        "primary_measure": "inventory_value",
+        "aggregation": "sum",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_inventory_value"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "inventory",
+            "stock",
+            "kpi",
+            "summary",
+            "total",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Amount",
+            "Value",
+            "Metric",
+            "KPI",
+            "Inventory",
+            "Stock"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total inventory value as a single summary KPI metric.",
+        "embedding_text": "Inventory Value | What is the total inventory value? | Total | Overall | Summary | Current | Amount | Value | Metric | KPI | Inventory | Stock"
+    },
+    {
+        "id": "k092",
+        "pattern_id": "inventory_value",
+        "pattern_name": "Inventory Value",
+        "question": "Show total stock value.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Inventory",
+        "primary_measure": "inventory_value",
+        "aggregation": "sum",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_inventory_value"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "inventory",
+            "stock",
+            "kpi",
+            "summary",
+            "total",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Amount",
+            "Value",
+            "Metric",
+            "KPI",
+            "Inventory",
+            "Stock"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total inventory value as a single summary KPI metric.",
+        "embedding_text": "Inventory Value | Show total stock value. | Total | Overall | Summary | Current | Amount | Value | Metric | KPI | Inventory | Stock"
+    },
+    {
+        "id": "k093",
+        "pattern_id": "inventory_value",
+        "pattern_name": "Inventory Value",
+        "question": "Inventory value KPI.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Inventory",
+        "primary_measure": "inventory_value",
+        "aggregation": "sum",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_inventory_value"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "inventory",
+            "stock",
+            "kpi",
+            "summary",
+            "total",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Amount",
+            "Value",
+            "Metric",
+            "KPI",
+            "Inventory",
+            "Stock"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total inventory value as a single summary KPI metric.",
+        "embedding_text": "Inventory Value | Inventory value KPI. | Total | Overall | Summary | Current | Amount | Value | Metric | KPI | Inventory | Stock"
+    },
+    {
+        "id": "k094",
+        "pattern_id": "inventory_value",
+        "pattern_name": "Inventory Value",
+        "question": "Total inventory worth.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Inventory",
+        "primary_measure": "inventory_value",
+        "aggregation": "sum",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_inventory_value"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "inventory",
+            "stock",
+            "kpi",
+            "summary",
+            "total",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Amount",
+            "Value",
+            "Metric",
+            "KPI",
+            "Inventory",
+            "Stock"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total inventory value as a single summary KPI metric.",
+        "embedding_text": "Inventory Value | Total inventory worth. | Total | Overall | Summary | Current | Amount | Value | Metric | KPI | Inventory | Stock"
+    },
+    {
+        "id": "k095",
+        "pattern_id": "inventory_value",
+        "pattern_name": "Inventory Value",
+        "question": "Inventory summary.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Inventory",
+        "primary_measure": "inventory_value",
+        "aggregation": "sum",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_inventory_value"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "inventory",
+            "stock",
+            "kpi",
+            "summary",
+            "total",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Amount",
+            "Value",
+            "Metric",
+            "KPI",
+            "Inventory",
+            "Stock"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total inventory value as a single summary KPI metric.",
+        "embedding_text": "Inventory Value | Inventory summary. | Total | Overall | Summary | Current | Amount | Value | Metric | KPI | Inventory | Stock"
+    },
+    {
+        "id": "k096",
+        "pattern_id": "inventory_value",
+        "pattern_name": "Inventory Value",
+        "question": "Overall inventory value.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Inventory",
+        "primary_measure": "inventory_value",
+        "aggregation": "sum",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_inventory_value"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "inventory",
+            "stock",
+            "kpi",
+            "summary",
+            "total",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Amount",
+            "Value",
+            "Metric",
+            "KPI",
+            "Inventory",
+            "Stock"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total inventory value as a single summary KPI metric.",
+        "embedding_text": "Inventory Value | Overall inventory value. | Total | Overall | Summary | Current | Amount | Value | Metric | KPI | Inventory | Stock"
+    },
+    {
+        "id": "k097",
+        "pattern_id": "inventory_value",
+        "pattern_name": "Inventory Value",
+        "question": "Current stock value.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Inventory",
+        "primary_measure": "inventory_value",
+        "aggregation": "sum",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_inventory_value"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "inventory",
+            "stock",
+            "kpi",
+            "summary",
+            "total",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Amount",
+            "Value",
+            "Metric",
+            "KPI",
+            "Inventory",
+            "Stock"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total inventory value as a single summary KPI metric.",
+        "embedding_text": "Inventory Value | Current stock value. | Total | Overall | Summary | Current | Amount | Value | Metric | KPI | Inventory | Stock"
+    },
+    {
+        "id": "k098",
+        "pattern_id": "inventory_value",
+        "pattern_name": "Inventory Value",
+        "question": "Display total inventory value.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Inventory",
+        "primary_measure": "inventory_value",
+        "aggregation": "sum",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_inventory_value"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "inventory",
+            "stock",
+            "kpi",
+            "summary",
+            "total",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Amount",
+            "Value",
+            "Metric",
+            "KPI",
+            "Inventory",
+            "Stock"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total inventory value as a single summary KPI metric.",
+        "embedding_text": "Inventory Value | Display total inventory value. | Total | Overall | Summary | Current | Amount | Value | Metric | KPI | Inventory | Stock"
+    },
+    {
+        "id": "k099",
+        "pattern_id": "inventory_value",
+        "pattern_name": "Inventory Value",
+        "question": "Inventory overview.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Inventory",
+        "primary_measure": "inventory_value",
+        "aggregation": "sum",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_inventory_value"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "inventory",
+            "stock",
+            "kpi",
+            "summary",
+            "total",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Amount",
+            "Value",
+            "Metric",
+            "KPI",
+            "Inventory",
+            "Stock"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total inventory value as a single summary KPI metric.",
+        "embedding_text": "Inventory Value | Inventory overview. | Total | Overall | Summary | Current | Amount | Value | Metric | KPI | Inventory | Stock"
+    },
+    {
+        "id": "k100",
+        "pattern_id": "inventory_value",
+        "pattern_name": "Inventory Value",
+        "question": "Total stock worth.",
+        "intent": "kpi",
+        "dashboard_type": "kpi",
+        "business_domain": "Inventory",
+        "primary_measure": "inventory_value",
+        "aggregation": "sum",
+        "visualization_candidates": [
+            {
+                "type": "kpi_card",
+                "score": 0.99
+            },
+            {
+                "type": "table",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_inventory_value"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "inventory",
+            "stock",
+            "kpi",
+            "summary",
+            "total",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Total",
+            "Overall",
+            "Summary",
+            "Current",
+            "Amount",
+            "Value",
+            "Metric",
+            "KPI",
+            "Inventory",
+            "Stock"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Display the total inventory value as a single summary KPI metric.",
+        "embedding_text": "Inventory Value | Total stock worth. | Total | Overall | Summary | Current | Amount | Value | Metric | KPI | Inventory | Stock"
+    }
+]

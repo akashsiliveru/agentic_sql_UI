@@ -1,0 +1,5162 @@
+[
+    {
+        "id": "co001",
+        "pattern_id": "revenue_share_by_category",
+        "pattern_name": "Revenue Share by Category",
+        "question": "Show revenue contribution by category.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "item_group",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "category_count",
+            "top_category_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "category",
+            "product",
+            "revenue",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Category",
+            "Revenue"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down revenue contribution by product category to understand which categories drive the business.",
+        "embedding_text": "Revenue Share by Category | Show revenue contribution by category. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Category | Revenue"
+    },
+    {
+        "id": "co002",
+        "pattern_id": "revenue_share_by_category",
+        "pattern_name": "Revenue Share by Category",
+        "question": "Revenue share by category.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "item_group",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "category_count",
+            "top_category_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "category",
+            "product",
+            "revenue",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Category",
+            "Revenue"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down revenue contribution by product category to understand which categories drive the business.",
+        "embedding_text": "Revenue Share by Category | Revenue share by category. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Category | Revenue"
+    },
+    {
+        "id": "co003",
+        "pattern_id": "revenue_share_by_category",
+        "pattern_name": "Revenue Share by Category",
+        "question": "How much does each category contribute?",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "item_group",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "category_count",
+            "top_category_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "category",
+            "product",
+            "revenue",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Category",
+            "Revenue"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down revenue contribution by product category to understand which categories drive the business.",
+        "embedding_text": "Revenue Share by Category | How much does each category contribute? | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Category | Revenue"
+    },
+    {
+        "id": "co004",
+        "pattern_id": "revenue_share_by_category",
+        "pattern_name": "Revenue Share by Category",
+        "question": "Category revenue split.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "item_group",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "category_count",
+            "top_category_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "category",
+            "product",
+            "revenue",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Category",
+            "Revenue"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down revenue contribution by product category to understand which categories drive the business.",
+        "embedding_text": "Revenue Share by Category | Category revenue split. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Category | Revenue"
+    },
+    {
+        "id": "co005",
+        "pattern_id": "revenue_share_by_category",
+        "pattern_name": "Revenue Share by Category",
+        "question": "Revenue breakdown by category.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "item_group",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "category_count",
+            "top_category_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "category",
+            "product",
+            "revenue",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Category",
+            "Revenue"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down revenue contribution by product category to understand which categories drive the business.",
+        "embedding_text": "Revenue Share by Category | Revenue breakdown by category. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Category | Revenue"
+    },
+    {
+        "id": "co006",
+        "pattern_id": "revenue_share_by_category",
+        "pattern_name": "Revenue Share by Category",
+        "question": "Percentage contribution by category.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "item_group",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "category_count",
+            "top_category_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "category",
+            "product",
+            "revenue",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Category",
+            "Revenue"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down revenue contribution by product category to understand which categories drive the business.",
+        "embedding_text": "Revenue Share by Category | Percentage contribution by category. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Category | Revenue"
+    },
+    {
+        "id": "co007",
+        "pattern_id": "revenue_share_by_category",
+        "pattern_name": "Revenue Share by Category",
+        "question": "Share of revenue by category.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "item_group",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "category_count",
+            "top_category_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "category",
+            "product",
+            "revenue",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Category",
+            "Revenue"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down revenue contribution by product category to understand which categories drive the business.",
+        "embedding_text": "Revenue Share by Category | Share of revenue by category. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Category | Revenue"
+    },
+    {
+        "id": "co008",
+        "pattern_id": "revenue_share_by_category",
+        "pattern_name": "Revenue Share by Category",
+        "question": "Revenue composition.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "item_group",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "category_count",
+            "top_category_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "category",
+            "product",
+            "revenue",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Category",
+            "Revenue"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down revenue contribution by product category to understand which categories drive the business.",
+        "embedding_text": "Revenue Share by Category | Revenue composition. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Category | Revenue"
+    },
+    {
+        "id": "co009",
+        "pattern_id": "revenue_share_by_category",
+        "pattern_name": "Revenue Share by Category",
+        "question": "Category contribution analysis.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "item_group",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "category_count",
+            "top_category_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "category",
+            "product",
+            "revenue",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Category",
+            "Revenue"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down revenue contribution by product category to understand which categories drive the business.",
+        "embedding_text": "Revenue Share by Category | Category contribution analysis. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Category | Revenue"
+    },
+    {
+        "id": "co010",
+        "pattern_id": "revenue_share_by_category",
+        "pattern_name": "Revenue Share by Category",
+        "question": "Revenue mix by category.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "item_group",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "category_count",
+            "top_category_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "category",
+            "product",
+            "revenue",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Category",
+            "Revenue"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down revenue contribution by product category to understand which categories drive the business.",
+        "embedding_text": "Revenue Share by Category | Revenue mix by category. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Category | Revenue"
+    },
+    {
+        "id": "co011",
+        "pattern_id": "customer_contribution",
+        "pattern_name": "Customer Contribution",
+        "question": "Show revenue contribution by customer.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "customer",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "customer_count",
+            "top_customer_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "customer",
+            "client",
+            "revenue",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Customer",
+            "Revenue"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down revenue contribution by customer to understand which accounts drive the business.",
+        "embedding_text": "Customer Contribution | Show revenue contribution by customer. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Customer | Revenue"
+    },
+    {
+        "id": "co012",
+        "pattern_id": "customer_contribution",
+        "pattern_name": "Customer Contribution",
+        "question": "Customer contribution to revenue.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "customer",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "customer_count",
+            "top_customer_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "customer",
+            "client",
+            "revenue",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Customer",
+            "Revenue"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down revenue contribution by customer to understand which accounts drive the business.",
+        "embedding_text": "Customer Contribution | Customer contribution to revenue. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Customer | Revenue"
+    },
+    {
+        "id": "co013",
+        "pattern_id": "customer_contribution",
+        "pattern_name": "Customer Contribution",
+        "question": "How much does each customer contribute?",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "customer",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "customer_count",
+            "top_customer_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "customer",
+            "client",
+            "revenue",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Customer",
+            "Revenue"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down revenue contribution by customer to understand which accounts drive the business.",
+        "embedding_text": "Customer Contribution | How much does each customer contribute? | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Customer | Revenue"
+    },
+    {
+        "id": "co014",
+        "pattern_id": "customer_contribution",
+        "pattern_name": "Customer Contribution",
+        "question": "Customer revenue share.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "customer",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "customer_count",
+            "top_customer_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "customer",
+            "client",
+            "revenue",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Customer",
+            "Revenue"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down revenue contribution by customer to understand which accounts drive the business.",
+        "embedding_text": "Customer Contribution | Customer revenue share. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Customer | Revenue"
+    },
+    {
+        "id": "co015",
+        "pattern_id": "customer_contribution",
+        "pattern_name": "Customer Contribution",
+        "question": "Revenue breakdown by customer.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "customer",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "customer_count",
+            "top_customer_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "customer",
+            "client",
+            "revenue",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Customer",
+            "Revenue"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down revenue contribution by customer to understand which accounts drive the business.",
+        "embedding_text": "Customer Contribution | Revenue breakdown by customer. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Customer | Revenue"
+    },
+    {
+        "id": "co016",
+        "pattern_id": "customer_contribution",
+        "pattern_name": "Customer Contribution",
+        "question": "Percentage contribution by customer.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "customer",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "customer_count",
+            "top_customer_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "customer",
+            "client",
+            "revenue",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Customer",
+            "Revenue"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down revenue contribution by customer to understand which accounts drive the business.",
+        "embedding_text": "Customer Contribution | Percentage contribution by customer. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Customer | Revenue"
+    },
+    {
+        "id": "co017",
+        "pattern_id": "customer_contribution",
+        "pattern_name": "Customer Contribution",
+        "question": "Share of revenue by customer.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "customer",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "customer_count",
+            "top_customer_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "customer",
+            "client",
+            "revenue",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Customer",
+            "Revenue"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down revenue contribution by customer to understand which accounts drive the business.",
+        "embedding_text": "Customer Contribution | Share of revenue by customer. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Customer | Revenue"
+    },
+    {
+        "id": "co018",
+        "pattern_id": "customer_contribution",
+        "pattern_name": "Customer Contribution",
+        "question": "Customer revenue composition.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "customer",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "customer_count",
+            "top_customer_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "customer",
+            "client",
+            "revenue",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Customer",
+            "Revenue"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down revenue contribution by customer to understand which accounts drive the business.",
+        "embedding_text": "Customer Contribution | Customer revenue composition. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Customer | Revenue"
+    },
+    {
+        "id": "co019",
+        "pattern_id": "customer_contribution",
+        "pattern_name": "Customer Contribution",
+        "question": "Customer contribution analysis.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "customer",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "customer_count",
+            "top_customer_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "customer",
+            "client",
+            "revenue",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Customer",
+            "Revenue"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down revenue contribution by customer to understand which accounts drive the business.",
+        "embedding_text": "Customer Contribution | Customer contribution analysis. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Customer | Revenue"
+    },
+    {
+        "id": "co020",
+        "pattern_id": "customer_contribution",
+        "pattern_name": "Customer Contribution",
+        "question": "Revenue mix by customer.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "customer",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "customer_count",
+            "top_customer_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "customer",
+            "client",
+            "revenue",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Customer",
+            "Revenue"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down revenue contribution by customer to understand which accounts drive the business.",
+        "embedding_text": "Customer Contribution | Revenue mix by customer. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Customer | Revenue"
+    },
+    {
+        "id": "co021",
+        "pattern_id": "supplier_purchase_share",
+        "pattern_name": "Supplier Purchase Share",
+        "question": "Show purchase contribution by supplier.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Purchasing",
+        "primary_measure": "purchase_amount",
+        "primary_dimension": "supplier",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_purchase_value",
+            "supplier_count",
+            "top_supplier_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "supplier",
+            "vendor",
+            "purchase",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Supplier",
+            "Purchase"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down purchase spend contribution by supplier to understand procurement concentration.",
+        "embedding_text": "Supplier Purchase Share | Show purchase contribution by supplier. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Supplier | Purchase"
+    },
+    {
+        "id": "co022",
+        "pattern_id": "supplier_purchase_share",
+        "pattern_name": "Supplier Purchase Share",
+        "question": "Supplier share of purchases.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Purchasing",
+        "primary_measure": "purchase_amount",
+        "primary_dimension": "supplier",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_purchase_value",
+            "supplier_count",
+            "top_supplier_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "supplier",
+            "vendor",
+            "purchase",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Supplier",
+            "Purchase"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down purchase spend contribution by supplier to understand procurement concentration.",
+        "embedding_text": "Supplier Purchase Share | Supplier share of purchases. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Supplier | Purchase"
+    },
+    {
+        "id": "co023",
+        "pattern_id": "supplier_purchase_share",
+        "pattern_name": "Supplier Purchase Share",
+        "question": "How much does each supplier contribute to purchases?",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Purchasing",
+        "primary_measure": "purchase_amount",
+        "primary_dimension": "supplier",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_purchase_value",
+            "supplier_count",
+            "top_supplier_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "supplier",
+            "vendor",
+            "purchase",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Supplier",
+            "Purchase"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down purchase spend contribution by supplier to understand procurement concentration.",
+        "embedding_text": "Supplier Purchase Share | How much does each supplier contribute to purchases? | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Supplier | Purchase"
+    },
+    {
+        "id": "co024",
+        "pattern_id": "supplier_purchase_share",
+        "pattern_name": "Supplier Purchase Share",
+        "question": "Supplier purchase split.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Purchasing",
+        "primary_measure": "purchase_amount",
+        "primary_dimension": "supplier",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_purchase_value",
+            "supplier_count",
+            "top_supplier_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "supplier",
+            "vendor",
+            "purchase",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Supplier",
+            "Purchase"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down purchase spend contribution by supplier to understand procurement concentration.",
+        "embedding_text": "Supplier Purchase Share | Supplier purchase split. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Supplier | Purchase"
+    },
+    {
+        "id": "co025",
+        "pattern_id": "supplier_purchase_share",
+        "pattern_name": "Supplier Purchase Share",
+        "question": "Purchase breakdown by supplier.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Purchasing",
+        "primary_measure": "purchase_amount",
+        "primary_dimension": "supplier",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_purchase_value",
+            "supplier_count",
+            "top_supplier_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "supplier",
+            "vendor",
+            "purchase",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Supplier",
+            "Purchase"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down purchase spend contribution by supplier to understand procurement concentration.",
+        "embedding_text": "Supplier Purchase Share | Purchase breakdown by supplier. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Supplier | Purchase"
+    },
+    {
+        "id": "co026",
+        "pattern_id": "supplier_purchase_share",
+        "pattern_name": "Supplier Purchase Share",
+        "question": "Percentage contribution by supplier.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Purchasing",
+        "primary_measure": "purchase_amount",
+        "primary_dimension": "supplier",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_purchase_value",
+            "supplier_count",
+            "top_supplier_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "supplier",
+            "vendor",
+            "purchase",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Supplier",
+            "Purchase"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down purchase spend contribution by supplier to understand procurement concentration.",
+        "embedding_text": "Supplier Purchase Share | Percentage contribution by supplier. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Supplier | Purchase"
+    },
+    {
+        "id": "co027",
+        "pattern_id": "supplier_purchase_share",
+        "pattern_name": "Supplier Purchase Share",
+        "question": "Share of purchases by supplier.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Purchasing",
+        "primary_measure": "purchase_amount",
+        "primary_dimension": "supplier",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_purchase_value",
+            "supplier_count",
+            "top_supplier_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "supplier",
+            "vendor",
+            "purchase",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Supplier",
+            "Purchase"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down purchase spend contribution by supplier to understand procurement concentration.",
+        "embedding_text": "Supplier Purchase Share | Share of purchases by supplier. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Supplier | Purchase"
+    },
+    {
+        "id": "co028",
+        "pattern_id": "supplier_purchase_share",
+        "pattern_name": "Supplier Purchase Share",
+        "question": "Supplier purchase composition.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Purchasing",
+        "primary_measure": "purchase_amount",
+        "primary_dimension": "supplier",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_purchase_value",
+            "supplier_count",
+            "top_supplier_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "supplier",
+            "vendor",
+            "purchase",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Supplier",
+            "Purchase"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down purchase spend contribution by supplier to understand procurement concentration.",
+        "embedding_text": "Supplier Purchase Share | Supplier purchase composition. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Supplier | Purchase"
+    },
+    {
+        "id": "co029",
+        "pattern_id": "supplier_purchase_share",
+        "pattern_name": "Supplier Purchase Share",
+        "question": "Supplier contribution analysis.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Purchasing",
+        "primary_measure": "purchase_amount",
+        "primary_dimension": "supplier",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_purchase_value",
+            "supplier_count",
+            "top_supplier_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "supplier",
+            "vendor",
+            "purchase",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Supplier",
+            "Purchase"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down purchase spend contribution by supplier to understand procurement concentration.",
+        "embedding_text": "Supplier Purchase Share | Supplier contribution analysis. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Supplier | Purchase"
+    },
+    {
+        "id": "co030",
+        "pattern_id": "supplier_purchase_share",
+        "pattern_name": "Supplier Purchase Share",
+        "question": "Purchase mix by supplier.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Purchasing",
+        "primary_measure": "purchase_amount",
+        "primary_dimension": "supplier",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_purchase_value",
+            "supplier_count",
+            "top_supplier_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "supplier",
+            "vendor",
+            "purchase",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Supplier",
+            "Purchase"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down purchase spend contribution by supplier to understand procurement concentration.",
+        "embedding_text": "Supplier Purchase Share | Purchase mix by supplier. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Supplier | Purchase"
+    },
+    {
+        "id": "co031",
+        "pattern_id": "branch_revenue_share",
+        "pattern_name": "Branch Revenue Share",
+        "question": "Show revenue contribution by branch.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Operations",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "branch",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "branch_count",
+            "top_branch_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "branch",
+            "office",
+            "revenue",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Branch",
+            "Revenue"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down revenue contribution by branch to understand which locations drive overall performance.",
+        "embedding_text": "Branch Revenue Share | Show revenue contribution by branch. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Branch | Revenue"
+    },
+    {
+        "id": "co032",
+        "pattern_id": "branch_revenue_share",
+        "pattern_name": "Branch Revenue Share",
+        "question": "Branch share of revenue.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Operations",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "branch",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "branch_count",
+            "top_branch_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "branch",
+            "office",
+            "revenue",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Branch",
+            "Revenue"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down revenue contribution by branch to understand which locations drive overall performance.",
+        "embedding_text": "Branch Revenue Share | Branch share of revenue. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Branch | Revenue"
+    },
+    {
+        "id": "co033",
+        "pattern_id": "branch_revenue_share",
+        "pattern_name": "Branch Revenue Share",
+        "question": "How much does each branch contribute?",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Operations",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "branch",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "branch_count",
+            "top_branch_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "branch",
+            "office",
+            "revenue",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Branch",
+            "Revenue"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down revenue contribution by branch to understand which locations drive overall performance.",
+        "embedding_text": "Branch Revenue Share | How much does each branch contribute? | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Branch | Revenue"
+    },
+    {
+        "id": "co034",
+        "pattern_id": "branch_revenue_share",
+        "pattern_name": "Branch Revenue Share",
+        "question": "Branch revenue split.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Operations",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "branch",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "branch_count",
+            "top_branch_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "branch",
+            "office",
+            "revenue",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Branch",
+            "Revenue"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down revenue contribution by branch to understand which locations drive overall performance.",
+        "embedding_text": "Branch Revenue Share | Branch revenue split. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Branch | Revenue"
+    },
+    {
+        "id": "co035",
+        "pattern_id": "branch_revenue_share",
+        "pattern_name": "Branch Revenue Share",
+        "question": "Revenue breakdown by branch.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Operations",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "branch",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "branch_count",
+            "top_branch_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "branch",
+            "office",
+            "revenue",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Branch",
+            "Revenue"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down revenue contribution by branch to understand which locations drive overall performance.",
+        "embedding_text": "Branch Revenue Share | Revenue breakdown by branch. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Branch | Revenue"
+    },
+    {
+        "id": "co036",
+        "pattern_id": "branch_revenue_share",
+        "pattern_name": "Branch Revenue Share",
+        "question": "Percentage contribution by branch.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Operations",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "branch",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "branch_count",
+            "top_branch_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "branch",
+            "office",
+            "revenue",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Branch",
+            "Revenue"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down revenue contribution by branch to understand which locations drive overall performance.",
+        "embedding_text": "Branch Revenue Share | Percentage contribution by branch. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Branch | Revenue"
+    },
+    {
+        "id": "co037",
+        "pattern_id": "branch_revenue_share",
+        "pattern_name": "Branch Revenue Share",
+        "question": "Share of revenue by branch.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Operations",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "branch",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "branch_count",
+            "top_branch_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "branch",
+            "office",
+            "revenue",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Branch",
+            "Revenue"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down revenue contribution by branch to understand which locations drive overall performance.",
+        "embedding_text": "Branch Revenue Share | Share of revenue by branch. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Branch | Revenue"
+    },
+    {
+        "id": "co038",
+        "pattern_id": "branch_revenue_share",
+        "pattern_name": "Branch Revenue Share",
+        "question": "Branch revenue composition.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Operations",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "branch",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "branch_count",
+            "top_branch_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "branch",
+            "office",
+            "revenue",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Branch",
+            "Revenue"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down revenue contribution by branch to understand which locations drive overall performance.",
+        "embedding_text": "Branch Revenue Share | Branch revenue composition. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Branch | Revenue"
+    },
+    {
+        "id": "co039",
+        "pattern_id": "branch_revenue_share",
+        "pattern_name": "Branch Revenue Share",
+        "question": "Branch contribution analysis.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Operations",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "branch",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "branch_count",
+            "top_branch_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "branch",
+            "office",
+            "revenue",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Branch",
+            "Revenue"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down revenue contribution by branch to understand which locations drive overall performance.",
+        "embedding_text": "Branch Revenue Share | Branch contribution analysis. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Branch | Revenue"
+    },
+    {
+        "id": "co040",
+        "pattern_id": "branch_revenue_share",
+        "pattern_name": "Branch Revenue Share",
+        "question": "Revenue mix by branch.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Operations",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "branch",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "branch_count",
+            "top_branch_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "branch",
+            "office",
+            "revenue",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Branch",
+            "Revenue"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down revenue contribution by branch to understand which locations drive overall performance.",
+        "embedding_text": "Branch Revenue Share | Revenue mix by branch. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Branch | Revenue"
+    },
+    {
+        "id": "co041",
+        "pattern_id": "warehouse_inventory_share",
+        "pattern_name": "Warehouse Inventory Share",
+        "question": "Show inventory contribution by warehouse.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Warehouse",
+        "primary_measure": "inventory_value",
+        "primary_dimension": "warehouse",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_stock_value",
+            "warehouse_count",
+            "top_warehouse_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "warehouse",
+            "store",
+            "inventory",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Warehouse",
+            "Inventory"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down inventory value contribution by warehouse to understand stock concentration across locations.",
+        "embedding_text": "Warehouse Inventory Share | Show inventory contribution by warehouse. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Warehouse | Inventory"
+    },
+    {
+        "id": "co042",
+        "pattern_id": "warehouse_inventory_share",
+        "pattern_name": "Warehouse Inventory Share",
+        "question": "Warehouse share of inventory.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Warehouse",
+        "primary_measure": "inventory_value",
+        "primary_dimension": "warehouse",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_stock_value",
+            "warehouse_count",
+            "top_warehouse_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "warehouse",
+            "store",
+            "inventory",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Warehouse",
+            "Inventory"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down inventory value contribution by warehouse to understand stock concentration across locations.",
+        "embedding_text": "Warehouse Inventory Share | Warehouse share of inventory. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Warehouse | Inventory"
+    },
+    {
+        "id": "co043",
+        "pattern_id": "warehouse_inventory_share",
+        "pattern_name": "Warehouse Inventory Share",
+        "question": "How much stock does each warehouse hold as a percentage?",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Warehouse",
+        "primary_measure": "inventory_value",
+        "primary_dimension": "warehouse",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_stock_value",
+            "warehouse_count",
+            "top_warehouse_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "warehouse",
+            "store",
+            "inventory",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Warehouse",
+            "Inventory"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down inventory value contribution by warehouse to understand stock concentration across locations.",
+        "embedding_text": "Warehouse Inventory Share | How much stock does each warehouse hold as a percentage? | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Warehouse | Inventory"
+    },
+    {
+        "id": "co044",
+        "pattern_id": "warehouse_inventory_share",
+        "pattern_name": "Warehouse Inventory Share",
+        "question": "Warehouse inventory split.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Warehouse",
+        "primary_measure": "inventory_value",
+        "primary_dimension": "warehouse",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_stock_value",
+            "warehouse_count",
+            "top_warehouse_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "warehouse",
+            "store",
+            "inventory",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Warehouse",
+            "Inventory"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down inventory value contribution by warehouse to understand stock concentration across locations.",
+        "embedding_text": "Warehouse Inventory Share | Warehouse inventory split. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Warehouse | Inventory"
+    },
+    {
+        "id": "co045",
+        "pattern_id": "warehouse_inventory_share",
+        "pattern_name": "Warehouse Inventory Share",
+        "question": "Inventory breakdown by warehouse.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Warehouse",
+        "primary_measure": "inventory_value",
+        "primary_dimension": "warehouse",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_stock_value",
+            "warehouse_count",
+            "top_warehouse_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "warehouse",
+            "store",
+            "inventory",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Warehouse",
+            "Inventory"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down inventory value contribution by warehouse to understand stock concentration across locations.",
+        "embedding_text": "Warehouse Inventory Share | Inventory breakdown by warehouse. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Warehouse | Inventory"
+    },
+    {
+        "id": "co046",
+        "pattern_id": "warehouse_inventory_share",
+        "pattern_name": "Warehouse Inventory Share",
+        "question": "Percentage contribution by warehouse.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Warehouse",
+        "primary_measure": "inventory_value",
+        "primary_dimension": "warehouse",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_stock_value",
+            "warehouse_count",
+            "top_warehouse_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "warehouse",
+            "store",
+            "inventory",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Warehouse",
+            "Inventory"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down inventory value contribution by warehouse to understand stock concentration across locations.",
+        "embedding_text": "Warehouse Inventory Share | Percentage contribution by warehouse. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Warehouse | Inventory"
+    },
+    {
+        "id": "co047",
+        "pattern_id": "warehouse_inventory_share",
+        "pattern_name": "Warehouse Inventory Share",
+        "question": "Share of inventory by warehouse.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Warehouse",
+        "primary_measure": "inventory_value",
+        "primary_dimension": "warehouse",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_stock_value",
+            "warehouse_count",
+            "top_warehouse_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "warehouse",
+            "store",
+            "inventory",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Warehouse",
+            "Inventory"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down inventory value contribution by warehouse to understand stock concentration across locations.",
+        "embedding_text": "Warehouse Inventory Share | Share of inventory by warehouse. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Warehouse | Inventory"
+    },
+    {
+        "id": "co048",
+        "pattern_id": "warehouse_inventory_share",
+        "pattern_name": "Warehouse Inventory Share",
+        "question": "Warehouse inventory composition.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Warehouse",
+        "primary_measure": "inventory_value",
+        "primary_dimension": "warehouse",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_stock_value",
+            "warehouse_count",
+            "top_warehouse_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "warehouse",
+            "store",
+            "inventory",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Warehouse",
+            "Inventory"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down inventory value contribution by warehouse to understand stock concentration across locations.",
+        "embedding_text": "Warehouse Inventory Share | Warehouse inventory composition. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Warehouse | Inventory"
+    },
+    {
+        "id": "co049",
+        "pattern_id": "warehouse_inventory_share",
+        "pattern_name": "Warehouse Inventory Share",
+        "question": "Warehouse contribution analysis.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Warehouse",
+        "primary_measure": "inventory_value",
+        "primary_dimension": "warehouse",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_stock_value",
+            "warehouse_count",
+            "top_warehouse_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "warehouse",
+            "store",
+            "inventory",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Warehouse",
+            "Inventory"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down inventory value contribution by warehouse to understand stock concentration across locations.",
+        "embedding_text": "Warehouse Inventory Share | Warehouse contribution analysis. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Warehouse | Inventory"
+    },
+    {
+        "id": "co050",
+        "pattern_id": "warehouse_inventory_share",
+        "pattern_name": "Warehouse Inventory Share",
+        "question": "Inventory mix by warehouse.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Warehouse",
+        "primary_measure": "inventory_value",
+        "primary_dimension": "warehouse",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_stock_value",
+            "warehouse_count",
+            "top_warehouse_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "warehouse",
+            "store",
+            "inventory",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Warehouse",
+            "Inventory"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down inventory value contribution by warehouse to understand stock concentration across locations.",
+        "embedding_text": "Warehouse Inventory Share | Inventory mix by warehouse. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Warehouse | Inventory"
+    },
+    {
+        "id": "co051",
+        "pattern_id": "salesperson_contribution",
+        "pattern_name": "Salesperson Contribution",
+        "question": "Show sales contribution by salesperson.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "sales_person",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_sales",
+            "salesperson_count",
+            "top_performer_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "salesperson",
+            "sales_rep",
+            "revenue",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Salesperson",
+            "Sales"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down sales contribution by salesperson to understand individual impact on total revenue.",
+        "embedding_text": "Salesperson Contribution | Show sales contribution by salesperson. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Salesperson | Sales"
+    },
+    {
+        "id": "co052",
+        "pattern_id": "salesperson_contribution",
+        "pattern_name": "Salesperson Contribution",
+        "question": "Salesperson share of revenue.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "sales_person",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_sales",
+            "salesperson_count",
+            "top_performer_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "salesperson",
+            "sales_rep",
+            "revenue",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Salesperson",
+            "Sales"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down sales contribution by salesperson to understand individual impact on total revenue.",
+        "embedding_text": "Salesperson Contribution | Salesperson share of revenue. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Salesperson | Sales"
+    },
+    {
+        "id": "co053",
+        "pattern_id": "salesperson_contribution",
+        "pattern_name": "Salesperson Contribution",
+        "question": "How much does each salesperson contribute?",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "sales_person",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_sales",
+            "salesperson_count",
+            "top_performer_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "salesperson",
+            "sales_rep",
+            "revenue",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Salesperson",
+            "Sales"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down sales contribution by salesperson to understand individual impact on total revenue.",
+        "embedding_text": "Salesperson Contribution | How much does each salesperson contribute? | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Salesperson | Sales"
+    },
+    {
+        "id": "co054",
+        "pattern_id": "salesperson_contribution",
+        "pattern_name": "Salesperson Contribution",
+        "question": "Salesperson revenue split.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "sales_person",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_sales",
+            "salesperson_count",
+            "top_performer_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "salesperson",
+            "sales_rep",
+            "revenue",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Salesperson",
+            "Sales"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down sales contribution by salesperson to understand individual impact on total revenue.",
+        "embedding_text": "Salesperson Contribution | Salesperson revenue split. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Salesperson | Sales"
+    },
+    {
+        "id": "co055",
+        "pattern_id": "salesperson_contribution",
+        "pattern_name": "Salesperson Contribution",
+        "question": "Sales breakdown by salesperson.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "sales_person",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_sales",
+            "salesperson_count",
+            "top_performer_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "salesperson",
+            "sales_rep",
+            "revenue",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Salesperson",
+            "Sales"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down sales contribution by salesperson to understand individual impact on total revenue.",
+        "embedding_text": "Salesperson Contribution | Sales breakdown by salesperson. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Salesperson | Sales"
+    },
+    {
+        "id": "co056",
+        "pattern_id": "salesperson_contribution",
+        "pattern_name": "Salesperson Contribution",
+        "question": "Percentage contribution by salesperson.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "sales_person",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_sales",
+            "salesperson_count",
+            "top_performer_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "salesperson",
+            "sales_rep",
+            "revenue",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Salesperson",
+            "Sales"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down sales contribution by salesperson to understand individual impact on total revenue.",
+        "embedding_text": "Salesperson Contribution | Percentage contribution by salesperson. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Salesperson | Sales"
+    },
+    {
+        "id": "co057",
+        "pattern_id": "salesperson_contribution",
+        "pattern_name": "Salesperson Contribution",
+        "question": "Share of sales by salesperson.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "sales_person",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_sales",
+            "salesperson_count",
+            "top_performer_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "salesperson",
+            "sales_rep",
+            "revenue",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Salesperson",
+            "Sales"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down sales contribution by salesperson to understand individual impact on total revenue.",
+        "embedding_text": "Salesperson Contribution | Share of sales by salesperson. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Salesperson | Sales"
+    },
+    {
+        "id": "co058",
+        "pattern_id": "salesperson_contribution",
+        "pattern_name": "Salesperson Contribution",
+        "question": "Salesperson revenue composition.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "sales_person",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_sales",
+            "salesperson_count",
+            "top_performer_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "salesperson",
+            "sales_rep",
+            "revenue",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Salesperson",
+            "Sales"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down sales contribution by salesperson to understand individual impact on total revenue.",
+        "embedding_text": "Salesperson Contribution | Salesperson revenue composition. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Salesperson | Sales"
+    },
+    {
+        "id": "co059",
+        "pattern_id": "salesperson_contribution",
+        "pattern_name": "Salesperson Contribution",
+        "question": "Salesperson contribution analysis.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "sales_person",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_sales",
+            "salesperson_count",
+            "top_performer_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "salesperson",
+            "sales_rep",
+            "revenue",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Salesperson",
+            "Sales"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down sales contribution by salesperson to understand individual impact on total revenue.",
+        "embedding_text": "Salesperson Contribution | Salesperson contribution analysis. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Salesperson | Sales"
+    },
+    {
+        "id": "co060",
+        "pattern_id": "salesperson_contribution",
+        "pattern_name": "Salesperson Contribution",
+        "question": "Sales mix by salesperson.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "sales_person",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_sales",
+            "salesperson_count",
+            "top_performer_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "salesperson",
+            "sales_rep",
+            "revenue",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Salesperson",
+            "Sales"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down sales contribution by salesperson to understand individual impact on total revenue.",
+        "embedding_text": "Salesperson Contribution | Sales mix by salesperson. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Salesperson | Sales"
+    },
+    {
+        "id": "co061",
+        "pattern_id": "payment_method_share",
+        "pattern_name": "Payment Method Share",
+        "question": "Show payment contribution by method.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Payments",
+        "primary_measure": "payment_amount",
+        "primary_dimension": "payment_method",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_payments",
+            "payment_method_count",
+            "top_method_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "payment",
+            "transaction",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Distribution",
+            "Payment"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down payment volume by method to understand which payment channels are most used.",
+        "embedding_text": "Payment Method Share | Show payment contribution by method. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Distribution | Payment"
+    },
+    {
+        "id": "co062",
+        "pattern_id": "payment_method_share",
+        "pattern_name": "Payment Method Share",
+        "question": "Payment method share.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Payments",
+        "primary_measure": "payment_amount",
+        "primary_dimension": "payment_method",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_payments",
+            "payment_method_count",
+            "top_method_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "payment",
+            "transaction",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Distribution",
+            "Payment"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down payment volume by method to understand which payment channels are most used.",
+        "embedding_text": "Payment Method Share | Payment method share. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Distribution | Payment"
+    },
+    {
+        "id": "co063",
+        "pattern_id": "payment_method_share",
+        "pattern_name": "Payment Method Share",
+        "question": "How much does each payment method contribute?",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Payments",
+        "primary_measure": "payment_amount",
+        "primary_dimension": "payment_method",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_payments",
+            "payment_method_count",
+            "top_method_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "payment",
+            "transaction",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Distribution",
+            "Payment"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down payment volume by method to understand which payment channels are most used.",
+        "embedding_text": "Payment Method Share | How much does each payment method contribute? | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Distribution | Payment"
+    },
+    {
+        "id": "co064",
+        "pattern_id": "payment_method_share",
+        "pattern_name": "Payment Method Share",
+        "question": "Payment method split.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Payments",
+        "primary_measure": "payment_amount",
+        "primary_dimension": "payment_method",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_payments",
+            "payment_method_count",
+            "top_method_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "payment",
+            "transaction",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Distribution",
+            "Payment"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down payment volume by method to understand which payment channels are most used.",
+        "embedding_text": "Payment Method Share | Payment method split. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Distribution | Payment"
+    },
+    {
+        "id": "co065",
+        "pattern_id": "payment_method_share",
+        "pattern_name": "Payment Method Share",
+        "question": "Payment breakdown by method.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Payments",
+        "primary_measure": "payment_amount",
+        "primary_dimension": "payment_method",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_payments",
+            "payment_method_count",
+            "top_method_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "payment",
+            "transaction",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Distribution",
+            "Payment"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down payment volume by method to understand which payment channels are most used.",
+        "embedding_text": "Payment Method Share | Payment breakdown by method. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Distribution | Payment"
+    },
+    {
+        "id": "co066",
+        "pattern_id": "payment_method_share",
+        "pattern_name": "Payment Method Share",
+        "question": "Percentage contribution by payment method.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Payments",
+        "primary_measure": "payment_amount",
+        "primary_dimension": "payment_method",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_payments",
+            "payment_method_count",
+            "top_method_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "payment",
+            "transaction",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Distribution",
+            "Payment"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down payment volume by method to understand which payment channels are most used.",
+        "embedding_text": "Payment Method Share | Percentage contribution by payment method. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Distribution | Payment"
+    },
+    {
+        "id": "co067",
+        "pattern_id": "payment_method_share",
+        "pattern_name": "Payment Method Share",
+        "question": "Share of payments by method.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Payments",
+        "primary_measure": "payment_amount",
+        "primary_dimension": "payment_method",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_payments",
+            "payment_method_count",
+            "top_method_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "payment",
+            "transaction",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Distribution",
+            "Payment"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down payment volume by method to understand which payment channels are most used.",
+        "embedding_text": "Payment Method Share | Share of payments by method. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Distribution | Payment"
+    },
+    {
+        "id": "co068",
+        "pattern_id": "payment_method_share",
+        "pattern_name": "Payment Method Share",
+        "question": "Payment method composition.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Payments",
+        "primary_measure": "payment_amount",
+        "primary_dimension": "payment_method",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_payments",
+            "payment_method_count",
+            "top_method_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "payment",
+            "transaction",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Distribution",
+            "Payment"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down payment volume by method to understand which payment channels are most used.",
+        "embedding_text": "Payment Method Share | Payment method composition. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Distribution | Payment"
+    },
+    {
+        "id": "co069",
+        "pattern_id": "payment_method_share",
+        "pattern_name": "Payment Method Share",
+        "question": "Payment method distribution.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Payments",
+        "primary_measure": "payment_amount",
+        "primary_dimension": "payment_method",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_payments",
+            "payment_method_count",
+            "top_method_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "payment",
+            "transaction",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Distribution",
+            "Payment"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down payment volume by method to understand which payment channels are most used.",
+        "embedding_text": "Payment Method Share | Payment method distribution. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Distribution | Payment"
+    },
+    {
+        "id": "co070",
+        "pattern_id": "payment_method_share",
+        "pattern_name": "Payment Method Share",
+        "question": "Payment mix by method.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Payments",
+        "primary_measure": "payment_amount",
+        "primary_dimension": "payment_method",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_payments",
+            "payment_method_count",
+            "top_method_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "payment",
+            "transaction",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Distribution",
+            "Payment"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down payment volume by method to understand which payment channels are most used.",
+        "embedding_text": "Payment Method Share | Payment mix by method. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Distribution | Payment"
+    },
+    {
+        "id": "co071",
+        "pattern_id": "expense_breakdown",
+        "pattern_name": "Expense Breakdown",
+        "question": "Show expense breakdown by cost center.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Finance",
+        "primary_measure": "expense_amount",
+        "primary_dimension": "cost_center",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_expenses",
+            "cost_center_count",
+            "top_cost_center_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "expense",
+            "cost",
+            "cost_center",
+            "composition",
+            "breakdown",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Expense",
+            "Cost"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down expenses by cost center to understand where spending is concentrated.",
+        "embedding_text": "Expense Breakdown | Show expense breakdown by cost center. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Expense | Cost"
+    },
+    {
+        "id": "co072",
+        "pattern_id": "expense_breakdown",
+        "pattern_name": "Expense Breakdown",
+        "question": "Expense share by cost center.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Finance",
+        "primary_measure": "expense_amount",
+        "primary_dimension": "cost_center",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_expenses",
+            "cost_center_count",
+            "top_cost_center_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "expense",
+            "cost",
+            "cost_center",
+            "composition",
+            "breakdown",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Expense",
+            "Cost"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down expenses by cost center to understand where spending is concentrated.",
+        "embedding_text": "Expense Breakdown | Expense share by cost center. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Expense | Cost"
+    },
+    {
+        "id": "co073",
+        "pattern_id": "expense_breakdown",
+        "pattern_name": "Expense Breakdown",
+        "question": "How much does each cost center contribute to expenses?",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Finance",
+        "primary_measure": "expense_amount",
+        "primary_dimension": "cost_center",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_expenses",
+            "cost_center_count",
+            "top_cost_center_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "expense",
+            "cost",
+            "cost_center",
+            "composition",
+            "breakdown",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Expense",
+            "Cost"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down expenses by cost center to understand where spending is concentrated.",
+        "embedding_text": "Expense Breakdown | How much does each cost center contribute to expenses? | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Expense | Cost"
+    },
+    {
+        "id": "co074",
+        "pattern_id": "expense_breakdown",
+        "pattern_name": "Expense Breakdown",
+        "question": "Expense split by cost center.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Finance",
+        "primary_measure": "expense_amount",
+        "primary_dimension": "cost_center",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_expenses",
+            "cost_center_count",
+            "top_cost_center_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "expense",
+            "cost",
+            "cost_center",
+            "composition",
+            "breakdown",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Expense",
+            "Cost"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down expenses by cost center to understand where spending is concentrated.",
+        "embedding_text": "Expense Breakdown | Expense split by cost center. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Expense | Cost"
+    },
+    {
+        "id": "co075",
+        "pattern_id": "expense_breakdown",
+        "pattern_name": "Expense Breakdown",
+        "question": "Expense composition by cost center.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Finance",
+        "primary_measure": "expense_amount",
+        "primary_dimension": "cost_center",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_expenses",
+            "cost_center_count",
+            "top_cost_center_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "expense",
+            "cost",
+            "cost_center",
+            "composition",
+            "breakdown",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Expense",
+            "Cost"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down expenses by cost center to understand where spending is concentrated.",
+        "embedding_text": "Expense Breakdown | Expense composition by cost center. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Expense | Cost"
+    },
+    {
+        "id": "co076",
+        "pattern_id": "expense_breakdown",
+        "pattern_name": "Expense Breakdown",
+        "question": "Percentage contribution to expenses.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Finance",
+        "primary_measure": "expense_amount",
+        "primary_dimension": "cost_center",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_expenses",
+            "cost_center_count",
+            "top_cost_center_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "expense",
+            "cost",
+            "cost_center",
+            "composition",
+            "breakdown",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Expense",
+            "Cost"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down expenses by cost center to understand where spending is concentrated.",
+        "embedding_text": "Expense Breakdown | Percentage contribution to expenses. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Expense | Cost"
+    },
+    {
+        "id": "co077",
+        "pattern_id": "expense_breakdown",
+        "pattern_name": "Expense Breakdown",
+        "question": "Share of expenses by cost center.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Finance",
+        "primary_measure": "expense_amount",
+        "primary_dimension": "cost_center",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_expenses",
+            "cost_center_count",
+            "top_cost_center_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "expense",
+            "cost",
+            "cost_center",
+            "composition",
+            "breakdown",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Expense",
+            "Cost"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down expenses by cost center to understand where spending is concentrated.",
+        "embedding_text": "Expense Breakdown | Share of expenses by cost center. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Expense | Cost"
+    },
+    {
+        "id": "co078",
+        "pattern_id": "expense_breakdown",
+        "pattern_name": "Expense Breakdown",
+        "question": "Expense mix by cost center.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Finance",
+        "primary_measure": "expense_amount",
+        "primary_dimension": "cost_center",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_expenses",
+            "cost_center_count",
+            "top_cost_center_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "expense",
+            "cost",
+            "cost_center",
+            "composition",
+            "breakdown",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Expense",
+            "Cost"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down expenses by cost center to understand where spending is concentrated.",
+        "embedding_text": "Expense Breakdown | Expense mix by cost center. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Expense | Cost"
+    },
+    {
+        "id": "co079",
+        "pattern_id": "expense_breakdown",
+        "pattern_name": "Expense Breakdown",
+        "question": "Expense contribution analysis.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Finance",
+        "primary_measure": "expense_amount",
+        "primary_dimension": "cost_center",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_expenses",
+            "cost_center_count",
+            "top_cost_center_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "expense",
+            "cost",
+            "cost_center",
+            "composition",
+            "breakdown",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Expense",
+            "Cost"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down expenses by cost center to understand where spending is concentrated.",
+        "embedding_text": "Expense Breakdown | Expense contribution analysis. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Expense | Cost"
+    },
+    {
+        "id": "co080",
+        "pattern_id": "expense_breakdown",
+        "pattern_name": "Expense Breakdown",
+        "question": "Cost center expense breakdown.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Finance",
+        "primary_measure": "expense_amount",
+        "primary_dimension": "cost_center",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_expenses",
+            "cost_center_count",
+            "top_cost_center_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "expense",
+            "cost",
+            "cost_center",
+            "composition",
+            "breakdown",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Expense",
+            "Cost"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down expenses by cost center to understand where spending is concentrated.",
+        "embedding_text": "Expense Breakdown | Cost center expense breakdown. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Expense | Cost"
+    },
+    {
+        "id": "co081",
+        "pattern_id": "tax_composition",
+        "pattern_name": "Tax Composition",
+        "question": "Show tax breakdown by type.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Taxation",
+        "primary_measure": "tax_amount",
+        "primary_dimension": "status",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_tax",
+            "tax_type_count",
+            "top_tax_type_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "tax",
+            "compliance",
+            "composition",
+            "breakdown",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Tax"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down tax amounts by type or category to understand overall tax composition.",
+        "embedding_text": "Tax Composition | Show tax breakdown by type. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Tax"
+    },
+    {
+        "id": "co082",
+        "pattern_id": "tax_composition",
+        "pattern_name": "Tax Composition",
+        "question": "Tax share by category.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Taxation",
+        "primary_measure": "tax_amount",
+        "primary_dimension": "status",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_tax",
+            "tax_type_count",
+            "top_tax_type_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "tax",
+            "compliance",
+            "composition",
+            "breakdown",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Tax"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down tax amounts by type or category to understand overall tax composition.",
+        "embedding_text": "Tax Composition | Tax share by category. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Tax"
+    },
+    {
+        "id": "co083",
+        "pattern_id": "tax_composition",
+        "pattern_name": "Tax Composition",
+        "question": "How much does each tax type contribute?",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Taxation",
+        "primary_measure": "tax_amount",
+        "primary_dimension": "status",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_tax",
+            "tax_type_count",
+            "top_tax_type_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "tax",
+            "compliance",
+            "composition",
+            "breakdown",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Tax"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down tax amounts by type or category to understand overall tax composition.",
+        "embedding_text": "Tax Composition | How much does each tax type contribute? | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Tax"
+    },
+    {
+        "id": "co084",
+        "pattern_id": "tax_composition",
+        "pattern_name": "Tax Composition",
+        "question": "Tax composition by type.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Taxation",
+        "primary_measure": "tax_amount",
+        "primary_dimension": "status",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_tax",
+            "tax_type_count",
+            "top_tax_type_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "tax",
+            "compliance",
+            "composition",
+            "breakdown",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Tax"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down tax amounts by type or category to understand overall tax composition.",
+        "embedding_text": "Tax Composition | Tax composition by type. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Tax"
+    },
+    {
+        "id": "co085",
+        "pattern_id": "tax_composition",
+        "pattern_name": "Tax Composition",
+        "question": "Tax split analysis.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Taxation",
+        "primary_measure": "tax_amount",
+        "primary_dimension": "status",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_tax",
+            "tax_type_count",
+            "top_tax_type_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "tax",
+            "compliance",
+            "composition",
+            "breakdown",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Tax"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down tax amounts by type or category to understand overall tax composition.",
+        "embedding_text": "Tax Composition | Tax split analysis. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Tax"
+    },
+    {
+        "id": "co086",
+        "pattern_id": "tax_composition",
+        "pattern_name": "Tax Composition",
+        "question": "Percentage contribution by tax type.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Taxation",
+        "primary_measure": "tax_amount",
+        "primary_dimension": "status",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_tax",
+            "tax_type_count",
+            "top_tax_type_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "tax",
+            "compliance",
+            "composition",
+            "breakdown",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Tax"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down tax amounts by type or category to understand overall tax composition.",
+        "embedding_text": "Tax Composition | Percentage contribution by tax type. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Tax"
+    },
+    {
+        "id": "co087",
+        "pattern_id": "tax_composition",
+        "pattern_name": "Tax Composition",
+        "question": "Share of tax by category.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Taxation",
+        "primary_measure": "tax_amount",
+        "primary_dimension": "status",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_tax",
+            "tax_type_count",
+            "top_tax_type_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "tax",
+            "compliance",
+            "composition",
+            "breakdown",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Tax"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down tax amounts by type or category to understand overall tax composition.",
+        "embedding_text": "Tax Composition | Share of tax by category. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Tax"
+    },
+    {
+        "id": "co088",
+        "pattern_id": "tax_composition",
+        "pattern_name": "Tax Composition",
+        "question": "Tax mix by type.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Taxation",
+        "primary_measure": "tax_amount",
+        "primary_dimension": "status",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_tax",
+            "tax_type_count",
+            "top_tax_type_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "tax",
+            "compliance",
+            "composition",
+            "breakdown",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Tax"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down tax amounts by type or category to understand overall tax composition.",
+        "embedding_text": "Tax Composition | Tax mix by type. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Tax"
+    },
+    {
+        "id": "co089",
+        "pattern_id": "tax_composition",
+        "pattern_name": "Tax Composition",
+        "question": "Tax contribution analysis.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Taxation",
+        "primary_measure": "tax_amount",
+        "primary_dimension": "status",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_tax",
+            "tax_type_count",
+            "top_tax_type_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "tax",
+            "compliance",
+            "composition",
+            "breakdown",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Tax"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down tax amounts by type or category to understand overall tax composition.",
+        "embedding_text": "Tax Composition | Tax contribution analysis. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Tax"
+    },
+    {
+        "id": "co090",
+        "pattern_id": "tax_composition",
+        "pattern_name": "Tax Composition",
+        "question": "Tax type breakdown.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Taxation",
+        "primary_measure": "tax_amount",
+        "primary_dimension": "status",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_tax",
+            "tax_type_count",
+            "top_tax_type_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "tax",
+            "compliance",
+            "composition",
+            "breakdown",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Tax"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down tax amounts by type or category to understand overall tax composition.",
+        "embedding_text": "Tax Composition | Tax type breakdown. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Tax"
+    },
+    {
+        "id": "co091",
+        "pattern_id": "regional_revenue_share",
+        "pattern_name": "Regional Revenue Share",
+        "question": "Show revenue contribution by region.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "territory",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "region_count",
+            "top_region_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "region",
+            "territory",
+            "revenue",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Region",
+            "Revenue"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down revenue contribution by region to understand geographic concentration of sales.",
+        "embedding_text": "Regional Revenue Share | Show revenue contribution by region. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Region | Revenue"
+    },
+    {
+        "id": "co092",
+        "pattern_id": "regional_revenue_share",
+        "pattern_name": "Regional Revenue Share",
+        "question": "Regional revenue share.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "territory",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "region_count",
+            "top_region_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "region",
+            "territory",
+            "revenue",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Region",
+            "Revenue"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down revenue contribution by region to understand geographic concentration of sales.",
+        "embedding_text": "Regional Revenue Share | Regional revenue share. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Region | Revenue"
+    },
+    {
+        "id": "co093",
+        "pattern_id": "regional_revenue_share",
+        "pattern_name": "Regional Revenue Share",
+        "question": "How much does each region contribute?",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "territory",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "region_count",
+            "top_region_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "region",
+            "territory",
+            "revenue",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Region",
+            "Revenue"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down revenue contribution by region to understand geographic concentration of sales.",
+        "embedding_text": "Regional Revenue Share | How much does each region contribute? | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Region | Revenue"
+    },
+    {
+        "id": "co094",
+        "pattern_id": "regional_revenue_share",
+        "pattern_name": "Regional Revenue Share",
+        "question": "Region revenue split.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "territory",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "region_count",
+            "top_region_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "region",
+            "territory",
+            "revenue",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Region",
+            "Revenue"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down revenue contribution by region to understand geographic concentration of sales.",
+        "embedding_text": "Regional Revenue Share | Region revenue split. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Region | Revenue"
+    },
+    {
+        "id": "co095",
+        "pattern_id": "regional_revenue_share",
+        "pattern_name": "Regional Revenue Share",
+        "question": "Revenue breakdown by region.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "territory",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "region_count",
+            "top_region_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "region",
+            "territory",
+            "revenue",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Region",
+            "Revenue"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down revenue contribution by region to understand geographic concentration of sales.",
+        "embedding_text": "Regional Revenue Share | Revenue breakdown by region. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Region | Revenue"
+    },
+    {
+        "id": "co096",
+        "pattern_id": "regional_revenue_share",
+        "pattern_name": "Regional Revenue Share",
+        "question": "Percentage contribution by region.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "territory",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "region_count",
+            "top_region_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "region",
+            "territory",
+            "revenue",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Region",
+            "Revenue"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down revenue contribution by region to understand geographic concentration of sales.",
+        "embedding_text": "Regional Revenue Share | Percentage contribution by region. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Region | Revenue"
+    },
+    {
+        "id": "co097",
+        "pattern_id": "regional_revenue_share",
+        "pattern_name": "Regional Revenue Share",
+        "question": "Share of revenue by region.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "territory",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "region_count",
+            "top_region_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "region",
+            "territory",
+            "revenue",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Region",
+            "Revenue"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down revenue contribution by region to understand geographic concentration of sales.",
+        "embedding_text": "Regional Revenue Share | Share of revenue by region. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Region | Revenue"
+    },
+    {
+        "id": "co098",
+        "pattern_id": "regional_revenue_share",
+        "pattern_name": "Regional Revenue Share",
+        "question": "Regional revenue composition.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "territory",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "region_count",
+            "top_region_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "region",
+            "territory",
+            "revenue",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Region",
+            "Revenue"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down revenue contribution by region to understand geographic concentration of sales.",
+        "embedding_text": "Regional Revenue Share | Regional revenue composition. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Region | Revenue"
+    },
+    {
+        "id": "co099",
+        "pattern_id": "regional_revenue_share",
+        "pattern_name": "Regional Revenue Share",
+        "question": "Regional contribution analysis.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "territory",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "region_count",
+            "top_region_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "region",
+            "territory",
+            "revenue",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Region",
+            "Revenue"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down revenue contribution by region to understand geographic concentration of sales.",
+        "embedding_text": "Regional Revenue Share | Regional contribution analysis. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Region | Revenue"
+    },
+    {
+        "id": "co100",
+        "pattern_id": "regional_revenue_share",
+        "pattern_name": "Regional Revenue Share",
+        "question": "Revenue mix by region.",
+        "intent": "composition",
+        "dashboard_type": "composition",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "territory",
+        "visualization_candidates": [
+            {
+                "type": "pie_chart",
+                "score": 0.98
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.85
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "region_count",
+            "top_region_share"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "region",
+            "territory",
+            "revenue",
+            "composition",
+            "share",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Contribution",
+            "Share",
+            "Percentage",
+            "Composition",
+            "Breakdown",
+            "Split",
+            "Mix",
+            "Allocation",
+            "Region",
+            "Revenue"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Break down revenue contribution by region to understand geographic concentration of sales.",
+        "embedding_text": "Regional Revenue Share | Revenue mix by region. | Contribution | Share | Percentage | Composition | Breakdown | Split | Mix | Allocation | Region | Revenue"
+    }
+]

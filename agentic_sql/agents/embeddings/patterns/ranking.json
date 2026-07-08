@@ -1,0 +1,5642 @@
+[
+    {
+        "id": "r001",
+        "pattern_id": "top_customers",
+        "pattern_name": "Top Customers",
+        "question": "Who are my top customers?",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "customer",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.98
+            },
+            {
+                "type": "table",
+                "score": 0.93
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "top_customer_count",
+            "revenue_concentration"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "customer",
+            "client",
+            "revenue",
+            "sales",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Largest",
+            "Leading",
+            "Best",
+            "Champion",
+            "Leaderboard",
+            "Ranking",
+            "Most Valuable",
+            "Customer",
+            "Client",
+            "Account"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank customers by revenue contribution to identify the most valuable accounts.",
+        "embedding_text": "Top Customers | Who are my top customers? | Top | Highest | Largest | Leading | Best | Champion | Leaderboard | Ranking | Most Valuable | Customer | Client | Account"
+    },
+    {
+        "id": "r002",
+        "pattern_id": "top_customers",
+        "pattern_name": "Top Customers",
+        "question": "Show top customers.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "customer",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.98
+            },
+            {
+                "type": "table",
+                "score": 0.93
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "top_customer_count",
+            "revenue_concentration"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "customer",
+            "client",
+            "revenue",
+            "sales",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Largest",
+            "Leading",
+            "Best",
+            "Champion",
+            "Leaderboard",
+            "Ranking",
+            "Most Valuable",
+            "Customer",
+            "Client",
+            "Account"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank customers by revenue contribution to identify the most valuable accounts.",
+        "embedding_text": "Top Customers | Show top customers. | Top | Highest | Largest | Leading | Best | Champion | Leaderboard | Ranking | Most Valuable | Customer | Client | Account"
+    },
+    {
+        "id": "r003",
+        "pattern_id": "top_customers",
+        "pattern_name": "Top Customers",
+        "question": "Best customers by revenue.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "customer",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.98
+            },
+            {
+                "type": "table",
+                "score": 0.93
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "top_customer_count",
+            "revenue_concentration"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "customer",
+            "client",
+            "revenue",
+            "sales",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Largest",
+            "Leading",
+            "Best",
+            "Champion",
+            "Leaderboard",
+            "Ranking",
+            "Most Valuable",
+            "Customer",
+            "Client",
+            "Account"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank customers by revenue contribution to identify the most valuable accounts.",
+        "embedding_text": "Top Customers | Best customers by revenue. | Top | Highest | Largest | Leading | Best | Champion | Leaderboard | Ranking | Most Valuable | Customer | Client | Account"
+    },
+    {
+        "id": "r004",
+        "pattern_id": "top_customers",
+        "pattern_name": "Top Customers",
+        "question": "Highest revenue customers.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "customer",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.98
+            },
+            {
+                "type": "table",
+                "score": 0.93
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "top_customer_count",
+            "revenue_concentration"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "customer",
+            "client",
+            "revenue",
+            "sales",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Largest",
+            "Leading",
+            "Best",
+            "Champion",
+            "Leaderboard",
+            "Ranking",
+            "Most Valuable",
+            "Customer",
+            "Client",
+            "Account"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank customers by revenue contribution to identify the most valuable accounts.",
+        "embedding_text": "Top Customers | Highest revenue customers. | Top | Highest | Largest | Leading | Best | Champion | Leaderboard | Ranking | Most Valuable | Customer | Client | Account"
+    },
+    {
+        "id": "r005",
+        "pattern_id": "top_customers",
+        "pattern_name": "Top Customers",
+        "question": "Customer leaderboard.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "customer",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.98
+            },
+            {
+                "type": "table",
+                "score": 0.93
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "top_customer_count",
+            "revenue_concentration"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "customer",
+            "client",
+            "revenue",
+            "sales",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Largest",
+            "Leading",
+            "Best",
+            "Champion",
+            "Leaderboard",
+            "Ranking",
+            "Most Valuable",
+            "Customer",
+            "Client",
+            "Account"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank customers by revenue contribution to identify the most valuable accounts.",
+        "embedding_text": "Top Customers | Customer leaderboard. | Top | Highest | Largest | Leading | Best | Champion | Leaderboard | Ranking | Most Valuable | Customer | Client | Account"
+    },
+    {
+        "id": "r006",
+        "pattern_id": "top_customers",
+        "pattern_name": "Top Customers",
+        "question": "Rank customers by sales.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "customer",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.98
+            },
+            {
+                "type": "table",
+                "score": 0.93
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "top_customer_count",
+            "revenue_concentration"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "customer",
+            "client",
+            "revenue",
+            "sales",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Largest",
+            "Leading",
+            "Best",
+            "Champion",
+            "Leaderboard",
+            "Ranking",
+            "Most Valuable",
+            "Customer",
+            "Client",
+            "Account"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank customers by revenue contribution to identify the most valuable accounts.",
+        "embedding_text": "Top Customers | Rank customers by sales. | Top | Highest | Largest | Leading | Best | Champion | Leaderboard | Ranking | Most Valuable | Customer | Client | Account"
+    },
+    {
+        "id": "r007",
+        "pattern_id": "top_customers",
+        "pattern_name": "Top Customers",
+        "question": "Customer performance ranking.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "customer",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.98
+            },
+            {
+                "type": "table",
+                "score": 0.93
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "top_customer_count",
+            "revenue_concentration"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "customer",
+            "client",
+            "revenue",
+            "sales",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Largest",
+            "Leading",
+            "Best",
+            "Champion",
+            "Leaderboard",
+            "Ranking",
+            "Most Valuable",
+            "Customer",
+            "Client",
+            "Account"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank customers by revenue contribution to identify the most valuable accounts.",
+        "embedding_text": "Top Customers | Customer performance ranking. | Top | Highest | Largest | Leading | Best | Champion | Leaderboard | Ranking | Most Valuable | Customer | Client | Account"
+    },
+    {
+        "id": "r008",
+        "pattern_id": "top_customers",
+        "pattern_name": "Top Customers",
+        "question": "Top revenue accounts.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "customer",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.98
+            },
+            {
+                "type": "table",
+                "score": 0.93
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "top_customer_count",
+            "revenue_concentration"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "customer",
+            "client",
+            "revenue",
+            "sales",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Largest",
+            "Leading",
+            "Best",
+            "Champion",
+            "Leaderboard",
+            "Ranking",
+            "Most Valuable",
+            "Customer",
+            "Client",
+            "Account"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank customers by revenue contribution to identify the most valuable accounts.",
+        "embedding_text": "Top Customers | Top revenue accounts. | Top | Highest | Largest | Leading | Best | Champion | Leaderboard | Ranking | Most Valuable | Customer | Client | Account"
+    },
+    {
+        "id": "r009",
+        "pattern_id": "top_customers",
+        "pattern_name": "Top Customers",
+        "question": "Highest contributing customers.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "customer",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.98
+            },
+            {
+                "type": "table",
+                "score": 0.93
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "top_customer_count",
+            "revenue_concentration"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "customer",
+            "client",
+            "revenue",
+            "sales",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Largest",
+            "Leading",
+            "Best",
+            "Champion",
+            "Leaderboard",
+            "Ranking",
+            "Most Valuable",
+            "Customer",
+            "Client",
+            "Account"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank customers by revenue contribution to identify the most valuable accounts.",
+        "embedding_text": "Top Customers | Highest contributing customers. | Top | Highest | Largest | Leading | Best | Champion | Leaderboard | Ranking | Most Valuable | Customer | Client | Account"
+    },
+    {
+        "id": "r010",
+        "pattern_id": "top_customers",
+        "pattern_name": "Top Customers",
+        "question": "Most valuable customers.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "customer",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.98
+            },
+            {
+                "type": "table",
+                "score": 0.93
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "top_customer_count",
+            "revenue_concentration"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "customer",
+            "client",
+            "revenue",
+            "sales",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Largest",
+            "Leading",
+            "Best",
+            "Champion",
+            "Leaderboard",
+            "Ranking",
+            "Most Valuable",
+            "Customer",
+            "Client",
+            "Account"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank customers by revenue contribution to identify the most valuable accounts.",
+        "embedding_text": "Top Customers | Most valuable customers. | Top | Highest | Largest | Leading | Best | Champion | Leaderboard | Ranking | Most Valuable | Customer | Client | Account"
+    },
+    {
+        "id": "r011",
+        "pattern_id": "top_suppliers",
+        "pattern_name": "Top Suppliers",
+        "question": "Who are my top suppliers?",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Purchasing",
+        "primary_measure": "purchase_amount",
+        "primary_dimension": "supplier",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.98
+            },
+            {
+                "type": "table",
+                "score": 0.93
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_purchase_value",
+            "top_supplier_count",
+            "spend_concentration"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "supplier",
+            "vendor",
+            "procurement",
+            "purchase",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Largest",
+            "Leading",
+            "Best",
+            "Leaderboard",
+            "Ranking",
+            "Most Valuable",
+            "Supplier",
+            "Vendor",
+            "Procurement Partner"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank suppliers by purchase value to identify the most significant procurement partners.",
+        "embedding_text": "Top Suppliers | Who are my top suppliers? | Top | Highest | Largest | Leading | Best | Leaderboard | Ranking | Most Valuable | Supplier | Vendor | Procurement Partner"
+    },
+    {
+        "id": "r012",
+        "pattern_id": "top_suppliers",
+        "pattern_name": "Top Suppliers",
+        "question": "Show top suppliers.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Purchasing",
+        "primary_measure": "purchase_amount",
+        "primary_dimension": "supplier",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.98
+            },
+            {
+                "type": "table",
+                "score": 0.93
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_purchase_value",
+            "top_supplier_count",
+            "spend_concentration"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "supplier",
+            "vendor",
+            "procurement",
+            "purchase",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Largest",
+            "Leading",
+            "Best",
+            "Leaderboard",
+            "Ranking",
+            "Most Valuable",
+            "Supplier",
+            "Vendor",
+            "Procurement Partner"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank suppliers by purchase value to identify the most significant procurement partners.",
+        "embedding_text": "Top Suppliers | Show top suppliers. | Top | Highest | Largest | Leading | Best | Leaderboard | Ranking | Most Valuable | Supplier | Vendor | Procurement Partner"
+    },
+    {
+        "id": "r013",
+        "pattern_id": "top_suppliers",
+        "pattern_name": "Top Suppliers",
+        "question": "Best suppliers by purchase value.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Purchasing",
+        "primary_measure": "purchase_amount",
+        "primary_dimension": "supplier",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.98
+            },
+            {
+                "type": "table",
+                "score": 0.93
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_purchase_value",
+            "top_supplier_count",
+            "spend_concentration"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "supplier",
+            "vendor",
+            "procurement",
+            "purchase",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Largest",
+            "Leading",
+            "Best",
+            "Leaderboard",
+            "Ranking",
+            "Most Valuable",
+            "Supplier",
+            "Vendor",
+            "Procurement Partner"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank suppliers by purchase value to identify the most significant procurement partners.",
+        "embedding_text": "Top Suppliers | Best suppliers by purchase value. | Top | Highest | Largest | Leading | Best | Leaderboard | Ranking | Most Valuable | Supplier | Vendor | Procurement Partner"
+    },
+    {
+        "id": "r014",
+        "pattern_id": "top_suppliers",
+        "pattern_name": "Top Suppliers",
+        "question": "Highest spend suppliers.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Purchasing",
+        "primary_measure": "purchase_amount",
+        "primary_dimension": "supplier",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.98
+            },
+            {
+                "type": "table",
+                "score": 0.93
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_purchase_value",
+            "top_supplier_count",
+            "spend_concentration"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "supplier",
+            "vendor",
+            "procurement",
+            "purchase",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Largest",
+            "Leading",
+            "Best",
+            "Leaderboard",
+            "Ranking",
+            "Most Valuable",
+            "Supplier",
+            "Vendor",
+            "Procurement Partner"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank suppliers by purchase value to identify the most significant procurement partners.",
+        "embedding_text": "Top Suppliers | Highest spend suppliers. | Top | Highest | Largest | Leading | Best | Leaderboard | Ranking | Most Valuable | Supplier | Vendor | Procurement Partner"
+    },
+    {
+        "id": "r015",
+        "pattern_id": "top_suppliers",
+        "pattern_name": "Top Suppliers",
+        "question": "Supplier leaderboard.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Purchasing",
+        "primary_measure": "purchase_amount",
+        "primary_dimension": "supplier",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.98
+            },
+            {
+                "type": "table",
+                "score": 0.93
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_purchase_value",
+            "top_supplier_count",
+            "spend_concentration"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "supplier",
+            "vendor",
+            "procurement",
+            "purchase",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Largest",
+            "Leading",
+            "Best",
+            "Leaderboard",
+            "Ranking",
+            "Most Valuable",
+            "Supplier",
+            "Vendor",
+            "Procurement Partner"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank suppliers by purchase value to identify the most significant procurement partners.",
+        "embedding_text": "Top Suppliers | Supplier leaderboard. | Top | Highest | Largest | Leading | Best | Leaderboard | Ranking | Most Valuable | Supplier | Vendor | Procurement Partner"
+    },
+    {
+        "id": "r016",
+        "pattern_id": "top_suppliers",
+        "pattern_name": "Top Suppliers",
+        "question": "Rank suppliers by purchase amount.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Purchasing",
+        "primary_measure": "purchase_amount",
+        "primary_dimension": "supplier",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.98
+            },
+            {
+                "type": "table",
+                "score": 0.93
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_purchase_value",
+            "top_supplier_count",
+            "spend_concentration"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "supplier",
+            "vendor",
+            "procurement",
+            "purchase",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Largest",
+            "Leading",
+            "Best",
+            "Leaderboard",
+            "Ranking",
+            "Most Valuable",
+            "Supplier",
+            "Vendor",
+            "Procurement Partner"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank suppliers by purchase value to identify the most significant procurement partners.",
+        "embedding_text": "Top Suppliers | Rank suppliers by purchase amount. | Top | Highest | Largest | Leading | Best | Leaderboard | Ranking | Most Valuable | Supplier | Vendor | Procurement Partner"
+    },
+    {
+        "id": "r017",
+        "pattern_id": "top_suppliers",
+        "pattern_name": "Top Suppliers",
+        "question": "Supplier performance ranking.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Purchasing",
+        "primary_measure": "purchase_amount",
+        "primary_dimension": "supplier",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.98
+            },
+            {
+                "type": "table",
+                "score": 0.93
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_purchase_value",
+            "top_supplier_count",
+            "spend_concentration"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "supplier",
+            "vendor",
+            "procurement",
+            "purchase",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Largest",
+            "Leading",
+            "Best",
+            "Leaderboard",
+            "Ranking",
+            "Most Valuable",
+            "Supplier",
+            "Vendor",
+            "Procurement Partner"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank suppliers by purchase value to identify the most significant procurement partners.",
+        "embedding_text": "Top Suppliers | Supplier performance ranking. | Top | Highest | Largest | Leading | Best | Leaderboard | Ranking | Most Valuable | Supplier | Vendor | Procurement Partner"
+    },
+    {
+        "id": "r018",
+        "pattern_id": "top_suppliers",
+        "pattern_name": "Top Suppliers",
+        "question": "Top procurement partners.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Purchasing",
+        "primary_measure": "purchase_amount",
+        "primary_dimension": "supplier",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.98
+            },
+            {
+                "type": "table",
+                "score": 0.93
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_purchase_value",
+            "top_supplier_count",
+            "spend_concentration"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "supplier",
+            "vendor",
+            "procurement",
+            "purchase",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Largest",
+            "Leading",
+            "Best",
+            "Leaderboard",
+            "Ranking",
+            "Most Valuable",
+            "Supplier",
+            "Vendor",
+            "Procurement Partner"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank suppliers by purchase value to identify the most significant procurement partners.",
+        "embedding_text": "Top Suppliers | Top procurement partners. | Top | Highest | Largest | Leading | Best | Leaderboard | Ranking | Most Valuable | Supplier | Vendor | Procurement Partner"
+    },
+    {
+        "id": "r019",
+        "pattern_id": "top_suppliers",
+        "pattern_name": "Top Suppliers",
+        "question": "Leading vendors by spend.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Purchasing",
+        "primary_measure": "purchase_amount",
+        "primary_dimension": "supplier",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.98
+            },
+            {
+                "type": "table",
+                "score": 0.93
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_purchase_value",
+            "top_supplier_count",
+            "spend_concentration"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "supplier",
+            "vendor",
+            "procurement",
+            "purchase",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Largest",
+            "Leading",
+            "Best",
+            "Leaderboard",
+            "Ranking",
+            "Most Valuable",
+            "Supplier",
+            "Vendor",
+            "Procurement Partner"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank suppliers by purchase value to identify the most significant procurement partners.",
+        "embedding_text": "Top Suppliers | Leading vendors by spend. | Top | Highest | Largest | Leading | Best | Leaderboard | Ranking | Most Valuable | Supplier | Vendor | Procurement Partner"
+    },
+    {
+        "id": "r020",
+        "pattern_id": "top_suppliers",
+        "pattern_name": "Top Suppliers",
+        "question": "Most valuable suppliers.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Purchasing",
+        "primary_measure": "purchase_amount",
+        "primary_dimension": "supplier",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.98
+            },
+            {
+                "type": "table",
+                "score": 0.93
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_purchase_value",
+            "top_supplier_count",
+            "spend_concentration"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "supplier",
+            "vendor",
+            "procurement",
+            "purchase",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Largest",
+            "Leading",
+            "Best",
+            "Leaderboard",
+            "Ranking",
+            "Most Valuable",
+            "Supplier",
+            "Vendor",
+            "Procurement Partner"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank suppliers by purchase value to identify the most significant procurement partners.",
+        "embedding_text": "Top Suppliers | Most valuable suppliers. | Top | Highest | Largest | Leading | Best | Leaderboard | Ranking | Most Valuable | Supplier | Vendor | Procurement Partner"
+    },
+    {
+        "id": "r021",
+        "pattern_id": "top_products",
+        "pattern_name": "Top Products",
+        "question": "What are my top selling products?",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "item_group",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.97
+            },
+            {
+                "type": "table",
+                "score": 0.92
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "top_product_count",
+            "units_sold"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "product",
+            "item",
+            "category",
+            "sales",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Largest",
+            "Leading",
+            "Best",
+            "Leaderboard",
+            "Ranking",
+            "Most Valuable",
+            "Product",
+            "Item",
+            "Category"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank products by sales performance to identify best-selling items and categories.",
+        "embedding_text": "Top Products | What are my top selling products? | Top | Highest | Largest | Leading | Best | Leaderboard | Ranking | Most Valuable | Product | Item | Category"
+    },
+    {
+        "id": "r022",
+        "pattern_id": "top_products",
+        "pattern_name": "Top Products",
+        "question": "Show top products.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "item_group",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.97
+            },
+            {
+                "type": "table",
+                "score": 0.92
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "top_product_count",
+            "units_sold"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "product",
+            "item",
+            "category",
+            "sales",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Largest",
+            "Leading",
+            "Best",
+            "Leaderboard",
+            "Ranking",
+            "Most Valuable",
+            "Product",
+            "Item",
+            "Category"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank products by sales performance to identify best-selling items and categories.",
+        "embedding_text": "Top Products | Show top products. | Top | Highest | Largest | Leading | Best | Leaderboard | Ranking | Most Valuable | Product | Item | Category"
+    },
+    {
+        "id": "r023",
+        "pattern_id": "top_products",
+        "pattern_name": "Top Products",
+        "question": "Best selling items.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "item_group",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.97
+            },
+            {
+                "type": "table",
+                "score": 0.92
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "top_product_count",
+            "units_sold"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "product",
+            "item",
+            "category",
+            "sales",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Largest",
+            "Leading",
+            "Best",
+            "Leaderboard",
+            "Ranking",
+            "Most Valuable",
+            "Product",
+            "Item",
+            "Category"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank products by sales performance to identify best-selling items and categories.",
+        "embedding_text": "Top Products | Best selling items. | Top | Highest | Largest | Leading | Best | Leaderboard | Ranking | Most Valuable | Product | Item | Category"
+    },
+    {
+        "id": "r024",
+        "pattern_id": "top_products",
+        "pattern_name": "Top Products",
+        "question": "Highest revenue products.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "item_group",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.97
+            },
+            {
+                "type": "table",
+                "score": 0.92
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "top_product_count",
+            "units_sold"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "product",
+            "item",
+            "category",
+            "sales",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Largest",
+            "Leading",
+            "Best",
+            "Leaderboard",
+            "Ranking",
+            "Most Valuable",
+            "Product",
+            "Item",
+            "Category"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank products by sales performance to identify best-selling items and categories.",
+        "embedding_text": "Top Products | Highest revenue products. | Top | Highest | Largest | Leading | Best | Leaderboard | Ranking | Most Valuable | Product | Item | Category"
+    },
+    {
+        "id": "r025",
+        "pattern_id": "top_products",
+        "pattern_name": "Top Products",
+        "question": "Product leaderboard.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "item_group",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.97
+            },
+            {
+                "type": "table",
+                "score": 0.92
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "top_product_count",
+            "units_sold"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "product",
+            "item",
+            "category",
+            "sales",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Largest",
+            "Leading",
+            "Best",
+            "Leaderboard",
+            "Ranking",
+            "Most Valuable",
+            "Product",
+            "Item",
+            "Category"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank products by sales performance to identify best-selling items and categories.",
+        "embedding_text": "Top Products | Product leaderboard. | Top | Highest | Largest | Leading | Best | Leaderboard | Ranking | Most Valuable | Product | Item | Category"
+    },
+    {
+        "id": "r026",
+        "pattern_id": "top_products",
+        "pattern_name": "Top Products",
+        "question": "Rank products by sales.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "item_group",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.97
+            },
+            {
+                "type": "table",
+                "score": 0.92
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "top_product_count",
+            "units_sold"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "product",
+            "item",
+            "category",
+            "sales",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Largest",
+            "Leading",
+            "Best",
+            "Leaderboard",
+            "Ranking",
+            "Most Valuable",
+            "Product",
+            "Item",
+            "Category"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank products by sales performance to identify best-selling items and categories.",
+        "embedding_text": "Top Products | Rank products by sales. | Top | Highest | Largest | Leading | Best | Leaderboard | Ranking | Most Valuable | Product | Item | Category"
+    },
+    {
+        "id": "r027",
+        "pattern_id": "top_products",
+        "pattern_name": "Top Products",
+        "question": "Product performance ranking.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "item_group",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.97
+            },
+            {
+                "type": "table",
+                "score": 0.92
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "top_product_count",
+            "units_sold"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "product",
+            "item",
+            "category",
+            "sales",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Largest",
+            "Leading",
+            "Best",
+            "Leaderboard",
+            "Ranking",
+            "Most Valuable",
+            "Product",
+            "Item",
+            "Category"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank products by sales performance to identify best-selling items and categories.",
+        "embedding_text": "Top Products | Product performance ranking. | Top | Highest | Largest | Leading | Best | Leaderboard | Ranking | Most Valuable | Product | Item | Category"
+    },
+    {
+        "id": "r028",
+        "pattern_id": "top_products",
+        "pattern_name": "Top Products",
+        "question": "Top revenue items.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "item_group",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.97
+            },
+            {
+                "type": "table",
+                "score": 0.92
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "top_product_count",
+            "units_sold"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "product",
+            "item",
+            "category",
+            "sales",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Largest",
+            "Leading",
+            "Best",
+            "Leaderboard",
+            "Ranking",
+            "Most Valuable",
+            "Product",
+            "Item",
+            "Category"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank products by sales performance to identify best-selling items and categories.",
+        "embedding_text": "Top Products | Top revenue items. | Top | Highest | Largest | Leading | Best | Leaderboard | Ranking | Most Valuable | Product | Item | Category"
+    },
+    {
+        "id": "r029",
+        "pattern_id": "top_products",
+        "pattern_name": "Top Products",
+        "question": "Leading products by sales volume.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "item_group",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.97
+            },
+            {
+                "type": "table",
+                "score": 0.92
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "top_product_count",
+            "units_sold"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "product",
+            "item",
+            "category",
+            "sales",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Largest",
+            "Leading",
+            "Best",
+            "Leaderboard",
+            "Ranking",
+            "Most Valuable",
+            "Product",
+            "Item",
+            "Category"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank products by sales performance to identify best-selling items and categories.",
+        "embedding_text": "Top Products | Leading products by sales volume. | Top | Highest | Largest | Leading | Best | Leaderboard | Ranking | Most Valuable | Product | Item | Category"
+    },
+    {
+        "id": "r030",
+        "pattern_id": "top_products",
+        "pattern_name": "Top Products",
+        "question": "Most valuable product lines.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "item_group",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.97
+            },
+            {
+                "type": "table",
+                "score": 0.92
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "top_product_count",
+            "units_sold"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "product",
+            "item",
+            "category",
+            "sales",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Largest",
+            "Leading",
+            "Best",
+            "Leaderboard",
+            "Ranking",
+            "Most Valuable",
+            "Product",
+            "Item",
+            "Category"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank products by sales performance to identify best-selling items and categories.",
+        "embedding_text": "Top Products | Most valuable product lines. | Top | Highest | Largest | Leading | Best | Leaderboard | Ranking | Most Valuable | Product | Item | Category"
+    },
+    {
+        "id": "r031",
+        "pattern_id": "top_salespersons",
+        "pattern_name": "Top Salespersons",
+        "question": "Who are my top salespersons?",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "sales_person",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.98
+            },
+            {
+                "type": "table",
+                "score": 0.93
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_sales",
+            "top_performer_count",
+            "average_deal_size"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "salesperson",
+            "sales_rep",
+            "performance",
+            "sales",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Leading",
+            "Best",
+            "Champion",
+            "Leaderboard",
+            "Ranking",
+            "Top Performer",
+            "Salesperson",
+            "Sales Rep"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank salespersons by revenue generated to identify top performing sales reps.",
+        "embedding_text": "Top Salespersons | Who are my top salespersons? | Top | Highest | Leading | Best | Champion | Leaderboard | Ranking | Top Performer | Salesperson | Sales Rep"
+    },
+    {
+        "id": "r032",
+        "pattern_id": "top_salespersons",
+        "pattern_name": "Top Salespersons",
+        "question": "Show top sales reps.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "sales_person",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.98
+            },
+            {
+                "type": "table",
+                "score": 0.93
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_sales",
+            "top_performer_count",
+            "average_deal_size"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "salesperson",
+            "sales_rep",
+            "performance",
+            "sales",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Leading",
+            "Best",
+            "Champion",
+            "Leaderboard",
+            "Ranking",
+            "Top Performer",
+            "Salesperson",
+            "Sales Rep"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank salespersons by revenue generated to identify top performing sales reps.",
+        "embedding_text": "Top Salespersons | Show top sales reps. | Top | Highest | Leading | Best | Champion | Leaderboard | Ranking | Top Performer | Salesperson | Sales Rep"
+    },
+    {
+        "id": "r033",
+        "pattern_id": "top_salespersons",
+        "pattern_name": "Top Salespersons",
+        "question": "Best performing sales executives.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "sales_person",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.98
+            },
+            {
+                "type": "table",
+                "score": 0.93
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_sales",
+            "top_performer_count",
+            "average_deal_size"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "salesperson",
+            "sales_rep",
+            "performance",
+            "sales",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Leading",
+            "Best",
+            "Champion",
+            "Leaderboard",
+            "Ranking",
+            "Top Performer",
+            "Salesperson",
+            "Sales Rep"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank salespersons by revenue generated to identify top performing sales reps.",
+        "embedding_text": "Top Salespersons | Best performing sales executives. | Top | Highest | Leading | Best | Champion | Leaderboard | Ranking | Top Performer | Salesperson | Sales Rep"
+    },
+    {
+        "id": "r034",
+        "pattern_id": "top_salespersons",
+        "pattern_name": "Top Salespersons",
+        "question": "Highest revenue salespersons.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "sales_person",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.98
+            },
+            {
+                "type": "table",
+                "score": 0.93
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_sales",
+            "top_performer_count",
+            "average_deal_size"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "salesperson",
+            "sales_rep",
+            "performance",
+            "sales",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Leading",
+            "Best",
+            "Champion",
+            "Leaderboard",
+            "Ranking",
+            "Top Performer",
+            "Salesperson",
+            "Sales Rep"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank salespersons by revenue generated to identify top performing sales reps.",
+        "embedding_text": "Top Salespersons | Highest revenue salespersons. | Top | Highest | Leading | Best | Champion | Leaderboard | Ranking | Top Performer | Salesperson | Sales Rep"
+    },
+    {
+        "id": "r035",
+        "pattern_id": "top_salespersons",
+        "pattern_name": "Top Salespersons",
+        "question": "Sales rep leaderboard.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "sales_person",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.98
+            },
+            {
+                "type": "table",
+                "score": 0.93
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_sales",
+            "top_performer_count",
+            "average_deal_size"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "salesperson",
+            "sales_rep",
+            "performance",
+            "sales",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Leading",
+            "Best",
+            "Champion",
+            "Leaderboard",
+            "Ranking",
+            "Top Performer",
+            "Salesperson",
+            "Sales Rep"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank salespersons by revenue generated to identify top performing sales reps.",
+        "embedding_text": "Top Salespersons | Sales rep leaderboard. | Top | Highest | Leading | Best | Champion | Leaderboard | Ranking | Top Performer | Salesperson | Sales Rep"
+    },
+    {
+        "id": "r036",
+        "pattern_id": "top_salespersons",
+        "pattern_name": "Top Salespersons",
+        "question": "Rank salespersons by sales.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "sales_person",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.98
+            },
+            {
+                "type": "table",
+                "score": 0.93
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_sales",
+            "top_performer_count",
+            "average_deal_size"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "salesperson",
+            "sales_rep",
+            "performance",
+            "sales",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Leading",
+            "Best",
+            "Champion",
+            "Leaderboard",
+            "Ranking",
+            "Top Performer",
+            "Salesperson",
+            "Sales Rep"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank salespersons by revenue generated to identify top performing sales reps.",
+        "embedding_text": "Top Salespersons | Rank salespersons by sales. | Top | Highest | Leading | Best | Champion | Leaderboard | Ranking | Top Performer | Salesperson | Sales Rep"
+    },
+    {
+        "id": "r037",
+        "pattern_id": "top_salespersons",
+        "pattern_name": "Top Salespersons",
+        "question": "Sales performance ranking.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "sales_person",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.98
+            },
+            {
+                "type": "table",
+                "score": 0.93
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_sales",
+            "top_performer_count",
+            "average_deal_size"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "salesperson",
+            "sales_rep",
+            "performance",
+            "sales",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Leading",
+            "Best",
+            "Champion",
+            "Leaderboard",
+            "Ranking",
+            "Top Performer",
+            "Salesperson",
+            "Sales Rep"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank salespersons by revenue generated to identify top performing sales reps.",
+        "embedding_text": "Top Salespersons | Sales performance ranking. | Top | Highest | Leading | Best | Champion | Leaderboard | Ranking | Top Performer | Salesperson | Sales Rep"
+    },
+    {
+        "id": "r038",
+        "pattern_id": "top_salespersons",
+        "pattern_name": "Top Salespersons",
+        "question": "Top selling reps.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "sales_person",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.98
+            },
+            {
+                "type": "table",
+                "score": 0.93
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_sales",
+            "top_performer_count",
+            "average_deal_size"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "salesperson",
+            "sales_rep",
+            "performance",
+            "sales",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Leading",
+            "Best",
+            "Champion",
+            "Leaderboard",
+            "Ranking",
+            "Top Performer",
+            "Salesperson",
+            "Sales Rep"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank salespersons by revenue generated to identify top performing sales reps.",
+        "embedding_text": "Top Salespersons | Top selling reps. | Top | Highest | Leading | Best | Champion | Leaderboard | Ranking | Top Performer | Salesperson | Sales Rep"
+    },
+    {
+        "id": "r039",
+        "pattern_id": "top_salespersons",
+        "pattern_name": "Top Salespersons",
+        "question": "Leading sales team members.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "sales_person",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.98
+            },
+            {
+                "type": "table",
+                "score": 0.93
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_sales",
+            "top_performer_count",
+            "average_deal_size"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "salesperson",
+            "sales_rep",
+            "performance",
+            "sales",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Leading",
+            "Best",
+            "Champion",
+            "Leaderboard",
+            "Ranking",
+            "Top Performer",
+            "Salesperson",
+            "Sales Rep"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank salespersons by revenue generated to identify top performing sales reps.",
+        "embedding_text": "Top Salespersons | Leading sales team members. | Top | Highest | Leading | Best | Champion | Leaderboard | Ranking | Top Performer | Salesperson | Sales Rep"
+    },
+    {
+        "id": "r040",
+        "pattern_id": "top_salespersons",
+        "pattern_name": "Top Salespersons",
+        "question": "Most valuable sales reps.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "sales_person",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.98
+            },
+            {
+                "type": "table",
+                "score": 0.93
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_sales",
+            "top_performer_count",
+            "average_deal_size"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "salesperson",
+            "sales_rep",
+            "performance",
+            "sales",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Leading",
+            "Best",
+            "Champion",
+            "Leaderboard",
+            "Ranking",
+            "Top Performer",
+            "Salesperson",
+            "Sales Rep"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank salespersons by revenue generated to identify top performing sales reps.",
+        "embedding_text": "Top Salespersons | Most valuable sales reps. | Top | Highest | Leading | Best | Champion | Leaderboard | Ranking | Top Performer | Salesperson | Sales Rep"
+    },
+    {
+        "id": "r041",
+        "pattern_id": "top_branches",
+        "pattern_name": "Top Branches",
+        "question": "Which branches perform best?",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Operations",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "branch",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.98
+            },
+            {
+                "type": "table",
+                "score": 0.93
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "top_branch_count",
+            "average_revenue_per_branch"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "branch",
+            "office",
+            "business_unit",
+            "revenue",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Leading",
+            "Best",
+            "Leaderboard",
+            "Ranking",
+            "Most Valuable",
+            "Branch",
+            "Office",
+            "Business Unit"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank branches by revenue to identify the best performing locations.",
+        "embedding_text": "Top Branches | Which branches perform best? | Top | Highest | Leading | Best | Leaderboard | Ranking | Most Valuable | Branch | Office | Business Unit"
+    },
+    {
+        "id": "r042",
+        "pattern_id": "top_branches",
+        "pattern_name": "Top Branches",
+        "question": "Show top branches.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Operations",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "branch",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.98
+            },
+            {
+                "type": "table",
+                "score": 0.93
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "top_branch_count",
+            "average_revenue_per_branch"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "branch",
+            "office",
+            "business_unit",
+            "revenue",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Leading",
+            "Best",
+            "Leaderboard",
+            "Ranking",
+            "Most Valuable",
+            "Branch",
+            "Office",
+            "Business Unit"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank branches by revenue to identify the best performing locations.",
+        "embedding_text": "Top Branches | Show top branches. | Top | Highest | Leading | Best | Leaderboard | Ranking | Most Valuable | Branch | Office | Business Unit"
+    },
+    {
+        "id": "r043",
+        "pattern_id": "top_branches",
+        "pattern_name": "Top Branches",
+        "question": "Best performing branches.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Operations",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "branch",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.98
+            },
+            {
+                "type": "table",
+                "score": 0.93
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "top_branch_count",
+            "average_revenue_per_branch"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "branch",
+            "office",
+            "business_unit",
+            "revenue",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Leading",
+            "Best",
+            "Leaderboard",
+            "Ranking",
+            "Most Valuable",
+            "Branch",
+            "Office",
+            "Business Unit"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank branches by revenue to identify the best performing locations.",
+        "embedding_text": "Top Branches | Best performing branches. | Top | Highest | Leading | Best | Leaderboard | Ranking | Most Valuable | Branch | Office | Business Unit"
+    },
+    {
+        "id": "r044",
+        "pattern_id": "top_branches",
+        "pattern_name": "Top Branches",
+        "question": "Highest revenue branches.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Operations",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "branch",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.98
+            },
+            {
+                "type": "table",
+                "score": 0.93
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "top_branch_count",
+            "average_revenue_per_branch"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "branch",
+            "office",
+            "business_unit",
+            "revenue",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Leading",
+            "Best",
+            "Leaderboard",
+            "Ranking",
+            "Most Valuable",
+            "Branch",
+            "Office",
+            "Business Unit"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank branches by revenue to identify the best performing locations.",
+        "embedding_text": "Top Branches | Highest revenue branches. | Top | Highest | Leading | Best | Leaderboard | Ranking | Most Valuable | Branch | Office | Business Unit"
+    },
+    {
+        "id": "r045",
+        "pattern_id": "top_branches",
+        "pattern_name": "Top Branches",
+        "question": "Branch leaderboard.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Operations",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "branch",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.98
+            },
+            {
+                "type": "table",
+                "score": 0.93
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "top_branch_count",
+            "average_revenue_per_branch"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "branch",
+            "office",
+            "business_unit",
+            "revenue",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Leading",
+            "Best",
+            "Leaderboard",
+            "Ranking",
+            "Most Valuable",
+            "Branch",
+            "Office",
+            "Business Unit"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank branches by revenue to identify the best performing locations.",
+        "embedding_text": "Top Branches | Branch leaderboard. | Top | Highest | Leading | Best | Leaderboard | Ranking | Most Valuable | Branch | Office | Business Unit"
+    },
+    {
+        "id": "r046",
+        "pattern_id": "top_branches",
+        "pattern_name": "Top Branches",
+        "question": "Rank branches by revenue.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Operations",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "branch",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.98
+            },
+            {
+                "type": "table",
+                "score": 0.93
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "top_branch_count",
+            "average_revenue_per_branch"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "branch",
+            "office",
+            "business_unit",
+            "revenue",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Leading",
+            "Best",
+            "Leaderboard",
+            "Ranking",
+            "Most Valuable",
+            "Branch",
+            "Office",
+            "Business Unit"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank branches by revenue to identify the best performing locations.",
+        "embedding_text": "Top Branches | Rank branches by revenue. | Top | Highest | Leading | Best | Leaderboard | Ranking | Most Valuable | Branch | Office | Business Unit"
+    },
+    {
+        "id": "r047",
+        "pattern_id": "top_branches",
+        "pattern_name": "Top Branches",
+        "question": "Branch performance ranking.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Operations",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "branch",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.98
+            },
+            {
+                "type": "table",
+                "score": 0.93
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "top_branch_count",
+            "average_revenue_per_branch"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "branch",
+            "office",
+            "business_unit",
+            "revenue",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Leading",
+            "Best",
+            "Leaderboard",
+            "Ranking",
+            "Most Valuable",
+            "Branch",
+            "Office",
+            "Business Unit"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank branches by revenue to identify the best performing locations.",
+        "embedding_text": "Top Branches | Branch performance ranking. | Top | Highest | Leading | Best | Leaderboard | Ranking | Most Valuable | Branch | Office | Business Unit"
+    },
+    {
+        "id": "r048",
+        "pattern_id": "top_branches",
+        "pattern_name": "Top Branches",
+        "question": "Top revenue offices.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Operations",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "branch",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.98
+            },
+            {
+                "type": "table",
+                "score": 0.93
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "top_branch_count",
+            "average_revenue_per_branch"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "branch",
+            "office",
+            "business_unit",
+            "revenue",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Leading",
+            "Best",
+            "Leaderboard",
+            "Ranking",
+            "Most Valuable",
+            "Branch",
+            "Office",
+            "Business Unit"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank branches by revenue to identify the best performing locations.",
+        "embedding_text": "Top Branches | Top revenue offices. | Top | Highest | Leading | Best | Leaderboard | Ranking | Most Valuable | Branch | Office | Business Unit"
+    },
+    {
+        "id": "r049",
+        "pattern_id": "top_branches",
+        "pattern_name": "Top Branches",
+        "question": "Leading business units.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Operations",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "branch",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.98
+            },
+            {
+                "type": "table",
+                "score": 0.93
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "top_branch_count",
+            "average_revenue_per_branch"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "branch",
+            "office",
+            "business_unit",
+            "revenue",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Leading",
+            "Best",
+            "Leaderboard",
+            "Ranking",
+            "Most Valuable",
+            "Branch",
+            "Office",
+            "Business Unit"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank branches by revenue to identify the best performing locations.",
+        "embedding_text": "Top Branches | Leading business units. | Top | Highest | Leading | Best | Leaderboard | Ranking | Most Valuable | Branch | Office | Business Unit"
+    },
+    {
+        "id": "r050",
+        "pattern_id": "top_branches",
+        "pattern_name": "Top Branches",
+        "question": "Most valuable branches.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Operations",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "branch",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.98
+            },
+            {
+                "type": "table",
+                "score": 0.93
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "top_branch_count",
+            "average_revenue_per_branch"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "branch",
+            "office",
+            "business_unit",
+            "revenue",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Leading",
+            "Best",
+            "Leaderboard",
+            "Ranking",
+            "Most Valuable",
+            "Branch",
+            "Office",
+            "Business Unit"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank branches by revenue to identify the best performing locations.",
+        "embedding_text": "Top Branches | Most valuable branches. | Top | Highest | Leading | Best | Leaderboard | Ranking | Most Valuable | Branch | Office | Business Unit"
+    },
+    {
+        "id": "r051",
+        "pattern_id": "top_warehouses",
+        "pattern_name": "Top Warehouses",
+        "question": "Which warehouses hold the most stock?",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Warehouse",
+        "primary_measure": "inventory_value",
+        "primary_dimension": "warehouse",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.97
+            },
+            {
+                "type": "table",
+                "score": 0.92
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_stock_value",
+            "top_warehouse_count",
+            "stock_concentration"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "warehouse",
+            "store",
+            "inventory_hub",
+            "stock",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Leading",
+            "Best",
+            "Leaderboard",
+            "Ranking",
+            "Most Valuable",
+            "Warehouse",
+            "Store",
+            "Inventory Hub"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank warehouses by stock value to identify the largest inventory hubs.",
+        "embedding_text": "Top Warehouses | Which warehouses hold the most stock? | Top | Highest | Leading | Best | Leaderboard | Ranking | Most Valuable | Warehouse | Store | Inventory Hub"
+    },
+    {
+        "id": "r052",
+        "pattern_id": "top_warehouses",
+        "pattern_name": "Top Warehouses",
+        "question": "Show top warehouses.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Warehouse",
+        "primary_measure": "inventory_value",
+        "primary_dimension": "warehouse",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.97
+            },
+            {
+                "type": "table",
+                "score": 0.92
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_stock_value",
+            "top_warehouse_count",
+            "stock_concentration"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "warehouse",
+            "store",
+            "inventory_hub",
+            "stock",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Leading",
+            "Best",
+            "Leaderboard",
+            "Ranking",
+            "Most Valuable",
+            "Warehouse",
+            "Store",
+            "Inventory Hub"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank warehouses by stock value to identify the largest inventory hubs.",
+        "embedding_text": "Top Warehouses | Show top warehouses. | Top | Highest | Leading | Best | Leaderboard | Ranking | Most Valuable | Warehouse | Store | Inventory Hub"
+    },
+    {
+        "id": "r053",
+        "pattern_id": "top_warehouses",
+        "pattern_name": "Top Warehouses",
+        "question": "Best performing warehouses.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Warehouse",
+        "primary_measure": "inventory_value",
+        "primary_dimension": "warehouse",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.97
+            },
+            {
+                "type": "table",
+                "score": 0.92
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_stock_value",
+            "top_warehouse_count",
+            "stock_concentration"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "warehouse",
+            "store",
+            "inventory_hub",
+            "stock",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Leading",
+            "Best",
+            "Leaderboard",
+            "Ranking",
+            "Most Valuable",
+            "Warehouse",
+            "Store",
+            "Inventory Hub"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank warehouses by stock value to identify the largest inventory hubs.",
+        "embedding_text": "Top Warehouses | Best performing warehouses. | Top | Highest | Leading | Best | Leaderboard | Ranking | Most Valuable | Warehouse | Store | Inventory Hub"
+    },
+    {
+        "id": "r054",
+        "pattern_id": "top_warehouses",
+        "pattern_name": "Top Warehouses",
+        "question": "Highest value warehouses.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Warehouse",
+        "primary_measure": "inventory_value",
+        "primary_dimension": "warehouse",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.97
+            },
+            {
+                "type": "table",
+                "score": 0.92
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_stock_value",
+            "top_warehouse_count",
+            "stock_concentration"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "warehouse",
+            "store",
+            "inventory_hub",
+            "stock",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Leading",
+            "Best",
+            "Leaderboard",
+            "Ranking",
+            "Most Valuable",
+            "Warehouse",
+            "Store",
+            "Inventory Hub"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank warehouses by stock value to identify the largest inventory hubs.",
+        "embedding_text": "Top Warehouses | Highest value warehouses. | Top | Highest | Leading | Best | Leaderboard | Ranking | Most Valuable | Warehouse | Store | Inventory Hub"
+    },
+    {
+        "id": "r055",
+        "pattern_id": "top_warehouses",
+        "pattern_name": "Top Warehouses",
+        "question": "Warehouse leaderboard.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Warehouse",
+        "primary_measure": "inventory_value",
+        "primary_dimension": "warehouse",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.97
+            },
+            {
+                "type": "table",
+                "score": 0.92
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_stock_value",
+            "top_warehouse_count",
+            "stock_concentration"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "warehouse",
+            "store",
+            "inventory_hub",
+            "stock",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Leading",
+            "Best",
+            "Leaderboard",
+            "Ranking",
+            "Most Valuable",
+            "Warehouse",
+            "Store",
+            "Inventory Hub"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank warehouses by stock value to identify the largest inventory hubs.",
+        "embedding_text": "Top Warehouses | Warehouse leaderboard. | Top | Highest | Leading | Best | Leaderboard | Ranking | Most Valuable | Warehouse | Store | Inventory Hub"
+    },
+    {
+        "id": "r056",
+        "pattern_id": "top_warehouses",
+        "pattern_name": "Top Warehouses",
+        "question": "Rank warehouses by stock value.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Warehouse",
+        "primary_measure": "inventory_value",
+        "primary_dimension": "warehouse",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.97
+            },
+            {
+                "type": "table",
+                "score": 0.92
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_stock_value",
+            "top_warehouse_count",
+            "stock_concentration"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "warehouse",
+            "store",
+            "inventory_hub",
+            "stock",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Leading",
+            "Best",
+            "Leaderboard",
+            "Ranking",
+            "Most Valuable",
+            "Warehouse",
+            "Store",
+            "Inventory Hub"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank warehouses by stock value to identify the largest inventory hubs.",
+        "embedding_text": "Top Warehouses | Rank warehouses by stock value. | Top | Highest | Leading | Best | Leaderboard | Ranking | Most Valuable | Warehouse | Store | Inventory Hub"
+    },
+    {
+        "id": "r057",
+        "pattern_id": "top_warehouses",
+        "pattern_name": "Top Warehouses",
+        "question": "Warehouse performance ranking.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Warehouse",
+        "primary_measure": "inventory_value",
+        "primary_dimension": "warehouse",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.97
+            },
+            {
+                "type": "table",
+                "score": 0.92
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_stock_value",
+            "top_warehouse_count",
+            "stock_concentration"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "warehouse",
+            "store",
+            "inventory_hub",
+            "stock",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Leading",
+            "Best",
+            "Leaderboard",
+            "Ranking",
+            "Most Valuable",
+            "Warehouse",
+            "Store",
+            "Inventory Hub"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank warehouses by stock value to identify the largest inventory hubs.",
+        "embedding_text": "Top Warehouses | Warehouse performance ranking. | Top | Highest | Leading | Best | Leaderboard | Ranking | Most Valuable | Warehouse | Store | Inventory Hub"
+    },
+    {
+        "id": "r058",
+        "pattern_id": "top_warehouses",
+        "pattern_name": "Top Warehouses",
+        "question": "Top stocked warehouses.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Warehouse",
+        "primary_measure": "inventory_value",
+        "primary_dimension": "warehouse",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.97
+            },
+            {
+                "type": "table",
+                "score": 0.92
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_stock_value",
+            "top_warehouse_count",
+            "stock_concentration"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "warehouse",
+            "store",
+            "inventory_hub",
+            "stock",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Leading",
+            "Best",
+            "Leaderboard",
+            "Ranking",
+            "Most Valuable",
+            "Warehouse",
+            "Store",
+            "Inventory Hub"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank warehouses by stock value to identify the largest inventory hubs.",
+        "embedding_text": "Top Warehouses | Top stocked warehouses. | Top | Highest | Leading | Best | Leaderboard | Ranking | Most Valuable | Warehouse | Store | Inventory Hub"
+    },
+    {
+        "id": "r059",
+        "pattern_id": "top_warehouses",
+        "pattern_name": "Top Warehouses",
+        "question": "Leading inventory hubs.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Warehouse",
+        "primary_measure": "inventory_value",
+        "primary_dimension": "warehouse",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.97
+            },
+            {
+                "type": "table",
+                "score": 0.92
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_stock_value",
+            "top_warehouse_count",
+            "stock_concentration"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "warehouse",
+            "store",
+            "inventory_hub",
+            "stock",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Leading",
+            "Best",
+            "Leaderboard",
+            "Ranking",
+            "Most Valuable",
+            "Warehouse",
+            "Store",
+            "Inventory Hub"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank warehouses by stock value to identify the largest inventory hubs.",
+        "embedding_text": "Top Warehouses | Leading inventory hubs. | Top | Highest | Leading | Best | Leaderboard | Ranking | Most Valuable | Warehouse | Store | Inventory Hub"
+    },
+    {
+        "id": "r060",
+        "pattern_id": "top_warehouses",
+        "pattern_name": "Top Warehouses",
+        "question": "Most valuable warehouses.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Warehouse",
+        "primary_measure": "inventory_value",
+        "primary_dimension": "warehouse",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.97
+            },
+            {
+                "type": "table",
+                "score": 0.92
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_stock_value",
+            "top_warehouse_count",
+            "stock_concentration"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "warehouse",
+            "store",
+            "inventory_hub",
+            "stock",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Leading",
+            "Best",
+            "Leaderboard",
+            "Ranking",
+            "Most Valuable",
+            "Warehouse",
+            "Store",
+            "Inventory Hub"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank warehouses by stock value to identify the largest inventory hubs.",
+        "embedding_text": "Top Warehouses | Most valuable warehouses. | Top | Highest | Leading | Best | Leaderboard | Ranking | Most Valuable | Warehouse | Store | Inventory Hub"
+    },
+    {
+        "id": "r061",
+        "pattern_id": "top_regions",
+        "pattern_name": "Top Regions",
+        "question": "Which regions generate the most revenue?",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "territory",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.97
+            },
+            {
+                "type": "table",
+                "score": 0.92
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "top_region_count",
+            "revenue_concentration"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "region",
+            "territory",
+            "sales",
+            "geography",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Leading",
+            "Best",
+            "Leaderboard",
+            "Ranking",
+            "Most Valuable",
+            "Region",
+            "Territory",
+            "Location"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank regions or territories by revenue to identify the strongest geographic markets.",
+        "embedding_text": "Top Regions | Which regions generate the most revenue? | Top | Highest | Leading | Best | Leaderboard | Ranking | Most Valuable | Region | Territory | Location"
+    },
+    {
+        "id": "r062",
+        "pattern_id": "top_regions",
+        "pattern_name": "Top Regions",
+        "question": "Show top regions.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "territory",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.97
+            },
+            {
+                "type": "table",
+                "score": 0.92
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "top_region_count",
+            "revenue_concentration"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "region",
+            "territory",
+            "sales",
+            "geography",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Leading",
+            "Best",
+            "Leaderboard",
+            "Ranking",
+            "Most Valuable",
+            "Region",
+            "Territory",
+            "Location"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank regions or territories by revenue to identify the strongest geographic markets.",
+        "embedding_text": "Top Regions | Show top regions. | Top | Highest | Leading | Best | Leaderboard | Ranking | Most Valuable | Region | Territory | Location"
+    },
+    {
+        "id": "r063",
+        "pattern_id": "top_regions",
+        "pattern_name": "Top Regions",
+        "question": "Best performing territories.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "territory",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.97
+            },
+            {
+                "type": "table",
+                "score": 0.92
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "top_region_count",
+            "revenue_concentration"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "region",
+            "territory",
+            "sales",
+            "geography",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Leading",
+            "Best",
+            "Leaderboard",
+            "Ranking",
+            "Most Valuable",
+            "Region",
+            "Territory",
+            "Location"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank regions or territories by revenue to identify the strongest geographic markets.",
+        "embedding_text": "Top Regions | Best performing territories. | Top | Highest | Leading | Best | Leaderboard | Ranking | Most Valuable | Region | Territory | Location"
+    },
+    {
+        "id": "r064",
+        "pattern_id": "top_regions",
+        "pattern_name": "Top Regions",
+        "question": "Highest revenue regions.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "territory",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.97
+            },
+            {
+                "type": "table",
+                "score": 0.92
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "top_region_count",
+            "revenue_concentration"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "region",
+            "territory",
+            "sales",
+            "geography",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Leading",
+            "Best",
+            "Leaderboard",
+            "Ranking",
+            "Most Valuable",
+            "Region",
+            "Territory",
+            "Location"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank regions or territories by revenue to identify the strongest geographic markets.",
+        "embedding_text": "Top Regions | Highest revenue regions. | Top | Highest | Leading | Best | Leaderboard | Ranking | Most Valuable | Region | Territory | Location"
+    },
+    {
+        "id": "r065",
+        "pattern_id": "top_regions",
+        "pattern_name": "Top Regions",
+        "question": "Region leaderboard.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "territory",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.97
+            },
+            {
+                "type": "table",
+                "score": 0.92
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "top_region_count",
+            "revenue_concentration"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "region",
+            "territory",
+            "sales",
+            "geography",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Leading",
+            "Best",
+            "Leaderboard",
+            "Ranking",
+            "Most Valuable",
+            "Region",
+            "Territory",
+            "Location"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank regions or territories by revenue to identify the strongest geographic markets.",
+        "embedding_text": "Top Regions | Region leaderboard. | Top | Highest | Leading | Best | Leaderboard | Ranking | Most Valuable | Region | Territory | Location"
+    },
+    {
+        "id": "r066",
+        "pattern_id": "top_regions",
+        "pattern_name": "Top Regions",
+        "question": "Rank regions by sales.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "territory",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.97
+            },
+            {
+                "type": "table",
+                "score": 0.92
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "top_region_count",
+            "revenue_concentration"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "region",
+            "territory",
+            "sales",
+            "geography",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Leading",
+            "Best",
+            "Leaderboard",
+            "Ranking",
+            "Most Valuable",
+            "Region",
+            "Territory",
+            "Location"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank regions or territories by revenue to identify the strongest geographic markets.",
+        "embedding_text": "Top Regions | Rank regions by sales. | Top | Highest | Leading | Best | Leaderboard | Ranking | Most Valuable | Region | Territory | Location"
+    },
+    {
+        "id": "r067",
+        "pattern_id": "top_regions",
+        "pattern_name": "Top Regions",
+        "question": "Regional performance ranking.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "territory",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.97
+            },
+            {
+                "type": "table",
+                "score": 0.92
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "top_region_count",
+            "revenue_concentration"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "region",
+            "territory",
+            "sales",
+            "geography",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Leading",
+            "Best",
+            "Leaderboard",
+            "Ranking",
+            "Most Valuable",
+            "Region",
+            "Territory",
+            "Location"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank regions or territories by revenue to identify the strongest geographic markets.",
+        "embedding_text": "Top Regions | Regional performance ranking. | Top | Highest | Leading | Best | Leaderboard | Ranking | Most Valuable | Region | Territory | Location"
+    },
+    {
+        "id": "r068",
+        "pattern_id": "top_regions",
+        "pattern_name": "Top Regions",
+        "question": "Top revenue territories.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "territory",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.97
+            },
+            {
+                "type": "table",
+                "score": 0.92
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "top_region_count",
+            "revenue_concentration"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "region",
+            "territory",
+            "sales",
+            "geography",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Leading",
+            "Best",
+            "Leaderboard",
+            "Ranking",
+            "Most Valuable",
+            "Region",
+            "Territory",
+            "Location"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank regions or territories by revenue to identify the strongest geographic markets.",
+        "embedding_text": "Top Regions | Top revenue territories. | Top | Highest | Leading | Best | Leaderboard | Ranking | Most Valuable | Region | Territory | Location"
+    },
+    {
+        "id": "r069",
+        "pattern_id": "top_regions",
+        "pattern_name": "Top Regions",
+        "question": "Leading sales regions.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "territory",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.97
+            },
+            {
+                "type": "table",
+                "score": 0.92
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "top_region_count",
+            "revenue_concentration"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "region",
+            "territory",
+            "sales",
+            "geography",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Leading",
+            "Best",
+            "Leaderboard",
+            "Ranking",
+            "Most Valuable",
+            "Region",
+            "Territory",
+            "Location"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank regions or territories by revenue to identify the strongest geographic markets.",
+        "embedding_text": "Top Regions | Leading sales regions. | Top | Highest | Leading | Best | Leaderboard | Ranking | Most Valuable | Region | Territory | Location"
+    },
+    {
+        "id": "r070",
+        "pattern_id": "top_regions",
+        "pattern_name": "Top Regions",
+        "question": "Most valuable territories.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "territory",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.97
+            },
+            {
+                "type": "table",
+                "score": 0.92
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "top_region_count",
+            "revenue_concentration"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "region",
+            "territory",
+            "sales",
+            "geography",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Leading",
+            "Best",
+            "Leaderboard",
+            "Ranking",
+            "Most Valuable",
+            "Region",
+            "Territory",
+            "Location"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank regions or territories by revenue to identify the strongest geographic markets.",
+        "embedding_text": "Top Regions | Most valuable territories. | Top | Highest | Leading | Best | Leaderboard | Ranking | Most Valuable | Region | Territory | Location"
+    },
+    {
+        "id": "r071",
+        "pattern_id": "top_companies",
+        "pattern_name": "Top Companies",
+        "question": "Which companies are most profitable?",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Finance",
+        "primary_measure": "profit",
+        "primary_dimension": "company",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.97
+            },
+            {
+                "type": "table",
+                "score": 0.92
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_profit",
+            "top_company_count",
+            "profit_margin"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "company",
+            "organization",
+            "profit",
+            "finance",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Leading",
+            "Best",
+            "Champion",
+            "Leaderboard",
+            "Ranking",
+            "Most Valuable",
+            "Company",
+            "Organization"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank companies by profit to identify the most successful business entities.",
+        "embedding_text": "Top Companies | Which companies are most profitable? | Top | Highest | Leading | Best | Champion | Leaderboard | Ranking | Most Valuable | Company | Organization"
+    },
+    {
+        "id": "r072",
+        "pattern_id": "top_companies",
+        "pattern_name": "Top Companies",
+        "question": "Show top companies.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Finance",
+        "primary_measure": "profit",
+        "primary_dimension": "company",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.97
+            },
+            {
+                "type": "table",
+                "score": 0.92
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_profit",
+            "top_company_count",
+            "profit_margin"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "company",
+            "organization",
+            "profit",
+            "finance",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Leading",
+            "Best",
+            "Champion",
+            "Leaderboard",
+            "Ranking",
+            "Most Valuable",
+            "Company",
+            "Organization"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank companies by profit to identify the most successful business entities.",
+        "embedding_text": "Top Companies | Show top companies. | Top | Highest | Leading | Best | Champion | Leaderboard | Ranking | Most Valuable | Company | Organization"
+    },
+    {
+        "id": "r073",
+        "pattern_id": "top_companies",
+        "pattern_name": "Top Companies",
+        "question": "Best performing companies.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Finance",
+        "primary_measure": "profit",
+        "primary_dimension": "company",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.97
+            },
+            {
+                "type": "table",
+                "score": 0.92
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_profit",
+            "top_company_count",
+            "profit_margin"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "company",
+            "organization",
+            "profit",
+            "finance",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Leading",
+            "Best",
+            "Champion",
+            "Leaderboard",
+            "Ranking",
+            "Most Valuable",
+            "Company",
+            "Organization"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank companies by profit to identify the most successful business entities.",
+        "embedding_text": "Top Companies | Best performing companies. | Top | Highest | Leading | Best | Champion | Leaderboard | Ranking | Most Valuable | Company | Organization"
+    },
+    {
+        "id": "r074",
+        "pattern_id": "top_companies",
+        "pattern_name": "Top Companies",
+        "question": "Highest profit companies.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Finance",
+        "primary_measure": "profit",
+        "primary_dimension": "company",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.97
+            },
+            {
+                "type": "table",
+                "score": 0.92
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_profit",
+            "top_company_count",
+            "profit_margin"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "company",
+            "organization",
+            "profit",
+            "finance",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Leading",
+            "Best",
+            "Champion",
+            "Leaderboard",
+            "Ranking",
+            "Most Valuable",
+            "Company",
+            "Organization"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank companies by profit to identify the most successful business entities.",
+        "embedding_text": "Top Companies | Highest profit companies. | Top | Highest | Leading | Best | Champion | Leaderboard | Ranking | Most Valuable | Company | Organization"
+    },
+    {
+        "id": "r075",
+        "pattern_id": "top_companies",
+        "pattern_name": "Top Companies",
+        "question": "Company leaderboard.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Finance",
+        "primary_measure": "profit",
+        "primary_dimension": "company",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.97
+            },
+            {
+                "type": "table",
+                "score": 0.92
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_profit",
+            "top_company_count",
+            "profit_margin"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "company",
+            "organization",
+            "profit",
+            "finance",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Leading",
+            "Best",
+            "Champion",
+            "Leaderboard",
+            "Ranking",
+            "Most Valuable",
+            "Company",
+            "Organization"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank companies by profit to identify the most successful business entities.",
+        "embedding_text": "Top Companies | Company leaderboard. | Top | Highest | Leading | Best | Champion | Leaderboard | Ranking | Most Valuable | Company | Organization"
+    },
+    {
+        "id": "r076",
+        "pattern_id": "top_companies",
+        "pattern_name": "Top Companies",
+        "question": "Rank companies by profit.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Finance",
+        "primary_measure": "profit",
+        "primary_dimension": "company",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.97
+            },
+            {
+                "type": "table",
+                "score": 0.92
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_profit",
+            "top_company_count",
+            "profit_margin"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "company",
+            "organization",
+            "profit",
+            "finance",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Leading",
+            "Best",
+            "Champion",
+            "Leaderboard",
+            "Ranking",
+            "Most Valuable",
+            "Company",
+            "Organization"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank companies by profit to identify the most successful business entities.",
+        "embedding_text": "Top Companies | Rank companies by profit. | Top | Highest | Leading | Best | Champion | Leaderboard | Ranking | Most Valuable | Company | Organization"
+    },
+    {
+        "id": "r077",
+        "pattern_id": "top_companies",
+        "pattern_name": "Top Companies",
+        "question": "Company performance ranking.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Finance",
+        "primary_measure": "profit",
+        "primary_dimension": "company",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.97
+            },
+            {
+                "type": "table",
+                "score": 0.92
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_profit",
+            "top_company_count",
+            "profit_margin"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "company",
+            "organization",
+            "profit",
+            "finance",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Leading",
+            "Best",
+            "Champion",
+            "Leaderboard",
+            "Ranking",
+            "Most Valuable",
+            "Company",
+            "Organization"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank companies by profit to identify the most successful business entities.",
+        "embedding_text": "Top Companies | Company performance ranking. | Top | Highest | Leading | Best | Champion | Leaderboard | Ranking | Most Valuable | Company | Organization"
+    },
+    {
+        "id": "r078",
+        "pattern_id": "top_companies",
+        "pattern_name": "Top Companies",
+        "question": "Top profit-generating companies.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Finance",
+        "primary_measure": "profit",
+        "primary_dimension": "company",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.97
+            },
+            {
+                "type": "table",
+                "score": 0.92
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_profit",
+            "top_company_count",
+            "profit_margin"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "company",
+            "organization",
+            "profit",
+            "finance",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Leading",
+            "Best",
+            "Champion",
+            "Leaderboard",
+            "Ranking",
+            "Most Valuable",
+            "Company",
+            "Organization"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank companies by profit to identify the most successful business entities.",
+        "embedding_text": "Top Companies | Top profit-generating companies. | Top | Highest | Leading | Best | Champion | Leaderboard | Ranking | Most Valuable | Company | Organization"
+    },
+    {
+        "id": "r079",
+        "pattern_id": "top_companies",
+        "pattern_name": "Top Companies",
+        "question": "Leading organizations by profit.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Finance",
+        "primary_measure": "profit",
+        "primary_dimension": "company",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.97
+            },
+            {
+                "type": "table",
+                "score": 0.92
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_profit",
+            "top_company_count",
+            "profit_margin"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "company",
+            "organization",
+            "profit",
+            "finance",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Leading",
+            "Best",
+            "Champion",
+            "Leaderboard",
+            "Ranking",
+            "Most Valuable",
+            "Company",
+            "Organization"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank companies by profit to identify the most successful business entities.",
+        "embedding_text": "Top Companies | Leading organizations by profit. | Top | Highest | Leading | Best | Champion | Leaderboard | Ranking | Most Valuable | Company | Organization"
+    },
+    {
+        "id": "r080",
+        "pattern_id": "top_companies",
+        "pattern_name": "Top Companies",
+        "question": "Most valuable companies.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Finance",
+        "primary_measure": "profit",
+        "primary_dimension": "company",
+        "ranking_type": "top",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.97
+            },
+            {
+                "type": "table",
+                "score": 0.92
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.8
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_profit",
+            "top_company_count",
+            "profit_margin"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "company",
+            "organization",
+            "profit",
+            "finance",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Top",
+            "Highest",
+            "Leading",
+            "Best",
+            "Champion",
+            "Leaderboard",
+            "Ranking",
+            "Most Valuable",
+            "Company",
+            "Organization"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank companies by profit to identify the most successful business entities.",
+        "embedding_text": "Top Companies | Most valuable companies. | Top | Highest | Leading | Best | Champion | Leaderboard | Ranking | Most Valuable | Company | Organization"
+    },
+    {
+        "id": "r081",
+        "pattern_id": "bottom_customers",
+        "pattern_name": "Bottom Customers",
+        "question": "Who are my bottom customers?",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "customer",
+        "ranking_type": "bottom",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.96
+            },
+            {
+                "type": "table",
+                "score": 0.93
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "bottom_customer_count",
+            "revenue_gap"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "customer",
+            "client",
+            "revenue",
+            "sales",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Bottom",
+            "Lowest",
+            "Weakest",
+            "Worst",
+            "Least",
+            "Ranking",
+            "Customer",
+            "Client",
+            "Account"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank customers from lowest to highest revenue to identify underperforming accounts.",
+        "embedding_text": "Bottom Customers | Who are my bottom customers? | Bottom | Lowest | Weakest | Worst | Least | Ranking | Customer | Client | Account"
+    },
+    {
+        "id": "r082",
+        "pattern_id": "bottom_customers",
+        "pattern_name": "Bottom Customers",
+        "question": "Show lowest revenue customers.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "customer",
+        "ranking_type": "bottom",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.96
+            },
+            {
+                "type": "table",
+                "score": 0.93
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "bottom_customer_count",
+            "revenue_gap"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "customer",
+            "client",
+            "revenue",
+            "sales",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Bottom",
+            "Lowest",
+            "Weakest",
+            "Worst",
+            "Least",
+            "Ranking",
+            "Customer",
+            "Client",
+            "Account"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank customers from lowest to highest revenue to identify underperforming accounts.",
+        "embedding_text": "Bottom Customers | Show lowest revenue customers. | Bottom | Lowest | Weakest | Worst | Least | Ranking | Customer | Client | Account"
+    },
+    {
+        "id": "r083",
+        "pattern_id": "bottom_customers",
+        "pattern_name": "Bottom Customers",
+        "question": "Worst performing customers.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "customer",
+        "ranking_type": "bottom",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.96
+            },
+            {
+                "type": "table",
+                "score": 0.93
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "bottom_customer_count",
+            "revenue_gap"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "customer",
+            "client",
+            "revenue",
+            "sales",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Bottom",
+            "Lowest",
+            "Weakest",
+            "Worst",
+            "Least",
+            "Ranking",
+            "Customer",
+            "Client",
+            "Account"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank customers from lowest to highest revenue to identify underperforming accounts.",
+        "embedding_text": "Bottom Customers | Worst performing customers. | Bottom | Lowest | Weakest | Worst | Least | Ranking | Customer | Client | Account"
+    },
+    {
+        "id": "r084",
+        "pattern_id": "bottom_customers",
+        "pattern_name": "Bottom Customers",
+        "question": "Least valuable customers.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "customer",
+        "ranking_type": "bottom",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.96
+            },
+            {
+                "type": "table",
+                "score": 0.93
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "bottom_customer_count",
+            "revenue_gap"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "customer",
+            "client",
+            "revenue",
+            "sales",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Bottom",
+            "Lowest",
+            "Weakest",
+            "Worst",
+            "Least",
+            "Ranking",
+            "Customer",
+            "Client",
+            "Account"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank customers from lowest to highest revenue to identify underperforming accounts.",
+        "embedding_text": "Bottom Customers | Least valuable customers. | Bottom | Lowest | Weakest | Worst | Least | Ranking | Customer | Client | Account"
+    },
+    {
+        "id": "r085",
+        "pattern_id": "bottom_customers",
+        "pattern_name": "Bottom Customers",
+        "question": "Bottom customer leaderboard.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "customer",
+        "ranking_type": "bottom",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.96
+            },
+            {
+                "type": "table",
+                "score": 0.93
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "bottom_customer_count",
+            "revenue_gap"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "customer",
+            "client",
+            "revenue",
+            "sales",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Bottom",
+            "Lowest",
+            "Weakest",
+            "Worst",
+            "Least",
+            "Ranking",
+            "Customer",
+            "Client",
+            "Account"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank customers from lowest to highest revenue to identify underperforming accounts.",
+        "embedding_text": "Bottom Customers | Bottom customer leaderboard. | Bottom | Lowest | Weakest | Worst | Least | Ranking | Customer | Client | Account"
+    },
+    {
+        "id": "r086",
+        "pattern_id": "bottom_customers",
+        "pattern_name": "Bottom Customers",
+        "question": "Rank customers from lowest to highest.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "customer",
+        "ranking_type": "bottom",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.96
+            },
+            {
+                "type": "table",
+                "score": 0.93
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "bottom_customer_count",
+            "revenue_gap"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "customer",
+            "client",
+            "revenue",
+            "sales",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Bottom",
+            "Lowest",
+            "Weakest",
+            "Worst",
+            "Least",
+            "Ranking",
+            "Customer",
+            "Client",
+            "Account"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank customers from lowest to highest revenue to identify underperforming accounts.",
+        "embedding_text": "Bottom Customers | Rank customers from lowest to highest. | Bottom | Lowest | Weakest | Worst | Least | Ranking | Customer | Client | Account"
+    },
+    {
+        "id": "r087",
+        "pattern_id": "bottom_customers",
+        "pattern_name": "Bottom Customers",
+        "question": "Customers with the lowest sales.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "customer",
+        "ranking_type": "bottom",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.96
+            },
+            {
+                "type": "table",
+                "score": 0.93
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "bottom_customer_count",
+            "revenue_gap"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "customer",
+            "client",
+            "revenue",
+            "sales",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Bottom",
+            "Lowest",
+            "Weakest",
+            "Worst",
+            "Least",
+            "Ranking",
+            "Customer",
+            "Client",
+            "Account"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank customers from lowest to highest revenue to identify underperforming accounts.",
+        "embedding_text": "Bottom Customers | Customers with the lowest sales. | Bottom | Lowest | Weakest | Worst | Least | Ranking | Customer | Client | Account"
+    },
+    {
+        "id": "r088",
+        "pattern_id": "bottom_customers",
+        "pattern_name": "Bottom Customers",
+        "question": "Weakest revenue accounts.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "customer",
+        "ranking_type": "bottom",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.96
+            },
+            {
+                "type": "table",
+                "score": 0.93
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "bottom_customer_count",
+            "revenue_gap"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "customer",
+            "client",
+            "revenue",
+            "sales",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Bottom",
+            "Lowest",
+            "Weakest",
+            "Worst",
+            "Least",
+            "Ranking",
+            "Customer",
+            "Client",
+            "Account"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank customers from lowest to highest revenue to identify underperforming accounts.",
+        "embedding_text": "Bottom Customers | Weakest revenue accounts. | Bottom | Lowest | Weakest | Worst | Least | Ranking | Customer | Client | Account"
+    },
+    {
+        "id": "r089",
+        "pattern_id": "bottom_customers",
+        "pattern_name": "Bottom Customers",
+        "question": "Underperforming customers.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "customer",
+        "ranking_type": "bottom",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.96
+            },
+            {
+                "type": "table",
+                "score": 0.93
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "bottom_customer_count",
+            "revenue_gap"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "customer",
+            "client",
+            "revenue",
+            "sales",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Bottom",
+            "Lowest",
+            "Weakest",
+            "Worst",
+            "Least",
+            "Ranking",
+            "Customer",
+            "Client",
+            "Account"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank customers from lowest to highest revenue to identify underperforming accounts.",
+        "embedding_text": "Bottom Customers | Underperforming customers. | Bottom | Lowest | Weakest | Worst | Least | Ranking | Customer | Client | Account"
+    },
+    {
+        "id": "r090",
+        "pattern_id": "bottom_customers",
+        "pattern_name": "Bottom Customers",
+        "question": "Lowest contributing customers.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "customer",
+        "ranking_type": "bottom",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.96
+            },
+            {
+                "type": "table",
+                "score": 0.93
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "bottom_customer_count",
+            "revenue_gap"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "customer",
+            "client",
+            "revenue",
+            "sales",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Bottom",
+            "Lowest",
+            "Weakest",
+            "Worst",
+            "Least",
+            "Ranking",
+            "Customer",
+            "Client",
+            "Account"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank customers from lowest to highest revenue to identify underperforming accounts.",
+        "embedding_text": "Bottom Customers | Lowest contributing customers. | Bottom | Lowest | Weakest | Worst | Least | Ranking | Customer | Client | Account"
+    },
+    {
+        "id": "r091",
+        "pattern_id": "lowest_performing_products",
+        "pattern_name": "Lowest Performing Products",
+        "question": "What are my lowest selling products?",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "item_group",
+        "ranking_type": "lowest",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.96
+            },
+            {
+                "type": "table",
+                "score": 0.93
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "bottom_product_count",
+            "units_sold"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "product",
+            "item",
+            "category",
+            "sales",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Bottom",
+            "Lowest",
+            "Weakest",
+            "Worst",
+            "Least",
+            "Ranking",
+            "Product",
+            "Item",
+            "Category"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank products from lowest to highest sales to identify underperforming items.",
+        "embedding_text": "Lowest Performing Products | What are my lowest selling products? | Bottom | Lowest | Weakest | Worst | Least | Ranking | Product | Item | Category"
+    },
+    {
+        "id": "r092",
+        "pattern_id": "lowest_performing_products",
+        "pattern_name": "Lowest Performing Products",
+        "question": "Show least selling items.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "item_group",
+        "ranking_type": "lowest",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.96
+            },
+            {
+                "type": "table",
+                "score": 0.93
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "bottom_product_count",
+            "units_sold"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "product",
+            "item",
+            "category",
+            "sales",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Bottom",
+            "Lowest",
+            "Weakest",
+            "Worst",
+            "Least",
+            "Ranking",
+            "Product",
+            "Item",
+            "Category"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank products from lowest to highest sales to identify underperforming items.",
+        "embedding_text": "Lowest Performing Products | Show least selling items. | Bottom | Lowest | Weakest | Worst | Least | Ranking | Product | Item | Category"
+    },
+    {
+        "id": "r093",
+        "pattern_id": "lowest_performing_products",
+        "pattern_name": "Lowest Performing Products",
+        "question": "Worst performing products.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "item_group",
+        "ranking_type": "lowest",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.96
+            },
+            {
+                "type": "table",
+                "score": 0.93
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "bottom_product_count",
+            "units_sold"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "product",
+            "item",
+            "category",
+            "sales",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Bottom",
+            "Lowest",
+            "Weakest",
+            "Worst",
+            "Least",
+            "Ranking",
+            "Product",
+            "Item",
+            "Category"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank products from lowest to highest sales to identify underperforming items.",
+        "embedding_text": "Lowest Performing Products | Worst performing products. | Bottom | Lowest | Weakest | Worst | Least | Ranking | Product | Item | Category"
+    },
+    {
+        "id": "r094",
+        "pattern_id": "lowest_performing_products",
+        "pattern_name": "Lowest Performing Products",
+        "question": "Least valuable product lines.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "item_group",
+        "ranking_type": "lowest",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.96
+            },
+            {
+                "type": "table",
+                "score": 0.93
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "bottom_product_count",
+            "units_sold"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "product",
+            "item",
+            "category",
+            "sales",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Bottom",
+            "Lowest",
+            "Weakest",
+            "Worst",
+            "Least",
+            "Ranking",
+            "Product",
+            "Item",
+            "Category"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank products from lowest to highest sales to identify underperforming items.",
+        "embedding_text": "Lowest Performing Products | Least valuable product lines. | Bottom | Lowest | Weakest | Worst | Least | Ranking | Product | Item | Category"
+    },
+    {
+        "id": "r095",
+        "pattern_id": "lowest_performing_products",
+        "pattern_name": "Lowest Performing Products",
+        "question": "Bottom product leaderboard.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "item_group",
+        "ranking_type": "lowest",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.96
+            },
+            {
+                "type": "table",
+                "score": 0.93
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "bottom_product_count",
+            "units_sold"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "product",
+            "item",
+            "category",
+            "sales",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Bottom",
+            "Lowest",
+            "Weakest",
+            "Worst",
+            "Least",
+            "Ranking",
+            "Product",
+            "Item",
+            "Category"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank products from lowest to highest sales to identify underperforming items.",
+        "embedding_text": "Lowest Performing Products | Bottom product leaderboard. | Bottom | Lowest | Weakest | Worst | Least | Ranking | Product | Item | Category"
+    },
+    {
+        "id": "r096",
+        "pattern_id": "lowest_performing_products",
+        "pattern_name": "Lowest Performing Products",
+        "question": "Rank products from lowest to highest sales.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "item_group",
+        "ranking_type": "lowest",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.96
+            },
+            {
+                "type": "table",
+                "score": 0.93
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "bottom_product_count",
+            "units_sold"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "product",
+            "item",
+            "category",
+            "sales",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Bottom",
+            "Lowest",
+            "Weakest",
+            "Worst",
+            "Least",
+            "Ranking",
+            "Product",
+            "Item",
+            "Category"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank products from lowest to highest sales to identify underperforming items.",
+        "embedding_text": "Lowest Performing Products | Rank products from lowest to highest sales. | Bottom | Lowest | Weakest | Worst | Least | Ranking | Product | Item | Category"
+    },
+    {
+        "id": "r097",
+        "pattern_id": "lowest_performing_products",
+        "pattern_name": "Lowest Performing Products",
+        "question": "Products with the lowest sales.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "item_group",
+        "ranking_type": "lowest",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.96
+            },
+            {
+                "type": "table",
+                "score": 0.93
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "bottom_product_count",
+            "units_sold"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "product",
+            "item",
+            "category",
+            "sales",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Bottom",
+            "Lowest",
+            "Weakest",
+            "Worst",
+            "Least",
+            "Ranking",
+            "Product",
+            "Item",
+            "Category"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank products from lowest to highest sales to identify underperforming items.",
+        "embedding_text": "Lowest Performing Products | Products with the lowest sales. | Bottom | Lowest | Weakest | Worst | Least | Ranking | Product | Item | Category"
+    },
+    {
+        "id": "r098",
+        "pattern_id": "lowest_performing_products",
+        "pattern_name": "Lowest Performing Products",
+        "question": "Weakest revenue products.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "item_group",
+        "ranking_type": "lowest",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.96
+            },
+            {
+                "type": "table",
+                "score": 0.93
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "bottom_product_count",
+            "units_sold"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "product",
+            "item",
+            "category",
+            "sales",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Bottom",
+            "Lowest",
+            "Weakest",
+            "Worst",
+            "Least",
+            "Ranking",
+            "Product",
+            "Item",
+            "Category"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank products from lowest to highest sales to identify underperforming items.",
+        "embedding_text": "Lowest Performing Products | Weakest revenue products. | Bottom | Lowest | Weakest | Worst | Least | Ranking | Product | Item | Category"
+    },
+    {
+        "id": "r099",
+        "pattern_id": "lowest_performing_products",
+        "pattern_name": "Lowest Performing Products",
+        "question": "Underperforming items.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "item_group",
+        "ranking_type": "lowest",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.96
+            },
+            {
+                "type": "table",
+                "score": 0.93
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "bottom_product_count",
+            "units_sold"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "product",
+            "item",
+            "category",
+            "sales",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Bottom",
+            "Lowest",
+            "Weakest",
+            "Worst",
+            "Least",
+            "Ranking",
+            "Product",
+            "Item",
+            "Category"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank products from lowest to highest sales to identify underperforming items.",
+        "embedding_text": "Lowest Performing Products | Underperforming items. | Bottom | Lowest | Weakest | Worst | Least | Ranking | Product | Item | Category"
+    },
+    {
+        "id": "r100",
+        "pattern_id": "lowest_performing_products",
+        "pattern_name": "Lowest Performing Products",
+        "question": "Lowest contributing products.",
+        "intent": "ranking",
+        "dashboard_type": "ranking",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "item_group",
+        "ranking_type": "lowest",
+        "top_n": 10,
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.96
+            },
+            {
+                "type": "table",
+                "score": 0.93
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "bottom_product_count",
+            "units_sold"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "product",
+            "item",
+            "category",
+            "sales",
+            "ranking",
+            "leaderboard",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Bottom",
+            "Lowest",
+            "Weakest",
+            "Worst",
+            "Least",
+            "Ranking",
+            "Product",
+            "Item",
+            "Category"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Rank products from lowest to highest sales to identify underperforming items.",
+        "embedding_text": "Lowest Performing Products | Lowest contributing products. | Bottom | Lowest | Weakest | Worst | Least | Ranking | Product | Item | Category"
+    }
+]

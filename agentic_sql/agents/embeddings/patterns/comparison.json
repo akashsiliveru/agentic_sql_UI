@@ -1,0 +1,4263 @@
+[
+    {
+        "id": "c001",
+        "question": "Customer revenue insights",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Sales",
+        "primary_measure": "revenue",
+        "primary_dimension": "customer",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "average_order_value",
+            "customer_count"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "customer",
+            "client",
+            "revenue",
+            "sales",
+            "turnover",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Customer",
+            "Client",
+            "Account",
+            "Buyer",
+            "Revenue",
+            "Sales",
+            "Turnover",
+            "Income"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Analyze and compare revenue contribution across customers to identify top accounts and revenue concentration."
+    },
+    {
+        "id": "c002",
+        "question": "Revenue contribution by customer",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Sales",
+        "primary_measure": "revenue",
+        "primary_dimension": "customer",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "average_order_value",
+            "customer_count"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "customer",
+            "client",
+            "revenue",
+            "sales",
+            "turnover",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Customer",
+            "Client",
+            "Account",
+            "Buyer",
+            "Revenue",
+            "Sales",
+            "Turnover",
+            "Income"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Analyze and compare revenue contribution across customers to identify top accounts and revenue concentration."
+    },
+    {
+        "id": "c003",
+        "question": "Customer sales leaderboard",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Sales",
+        "primary_measure": "revenue",
+        "primary_dimension": "customer",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "average_order_value",
+            "customer_count"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "customer",
+            "client",
+            "revenue",
+            "sales",
+            "turnover",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Customer",
+            "Client",
+            "Account",
+            "Buyer",
+            "Revenue",
+            "Sales",
+            "Turnover",
+            "Income"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Analyze and compare revenue contribution across customers to identify top accounts and revenue concentration."
+    },
+    {
+        "id": "c004",
+        "question": "Top revenue accounts",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Sales",
+        "primary_measure": "revenue",
+        "primary_dimension": "customer",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "average_order_value",
+            "customer_count"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "customer",
+            "client",
+            "revenue",
+            "sales",
+            "turnover",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Customer",
+            "Client",
+            "Account",
+            "Buyer",
+            "Revenue",
+            "Sales",
+            "Turnover",
+            "Income"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Analyze and compare revenue contribution across customers to identify top accounts and revenue concentration."
+    },
+    {
+        "id": "c005",
+        "question": "High-value customers",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Sales",
+        "primary_measure": "revenue",
+        "primary_dimension": "customer",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "average_order_value",
+            "customer_count"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "customer",
+            "client",
+            "revenue",
+            "sales",
+            "turnover",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Customer",
+            "Client",
+            "Account",
+            "Buyer",
+            "Revenue",
+            "Sales",
+            "Turnover",
+            "Income"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Analyze and compare revenue contribution across customers to identify top accounts and revenue concentration."
+    },
+    {
+        "id": "c006",
+        "question": "Best customers",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Sales",
+        "primary_measure": "revenue",
+        "primary_dimension": "customer",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "average_order_value",
+            "customer_count"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "customer",
+            "client",
+            "revenue",
+            "sales",
+            "turnover",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Customer",
+            "Client",
+            "Account",
+            "Buyer",
+            "Revenue",
+            "Sales",
+            "Turnover",
+            "Income"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Analyze and compare revenue contribution across customers to identify top accounts and revenue concentration."
+    },
+    {
+        "id": "c007",
+        "question": "Customer business performance",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Sales",
+        "primary_measure": "revenue",
+        "primary_dimension": "customer",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "average_order_value",
+            "customer_count"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "customer",
+            "client",
+            "revenue",
+            "sales",
+            "turnover",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Customer",
+            "Client",
+            "Account",
+            "Buyer",
+            "Revenue",
+            "Sales",
+            "Turnover",
+            "Income"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Analyze and compare revenue contribution across customers to identify top accounts and revenue concentration."
+    },
+    {
+        "id": "c008",
+        "question": "Supplier performance insights",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Purchasing",
+        "primary_measure": "purchase_amount",
+        "primary_dimension": "supplier",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_purchase_value",
+            "on_time_delivery_rate",
+            "supplier_count"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "supplier",
+            "vendor",
+            "procurement",
+            "purchase",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Supplier",
+            "Vendor",
+            "Procurement Partner"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Compare suppliers based on purchase value and delivery performance to evaluate procurement partners."
+    },
+    {
+        "id": "c009",
+        "question": "Vendor spend leaderboard",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Purchasing",
+        "primary_measure": "purchase_amount",
+        "primary_dimension": "supplier",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_purchase_value",
+            "on_time_delivery_rate",
+            "supplier_count"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "supplier",
+            "vendor",
+            "procurement",
+            "purchase",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Supplier",
+            "Vendor",
+            "Procurement Partner"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Compare suppliers based on purchase value and delivery performance to evaluate procurement partners."
+    },
+    {
+        "id": "c010",
+        "question": "Top procurement partners by value",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Purchasing",
+        "primary_measure": "purchase_amount",
+        "primary_dimension": "supplier",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_purchase_value",
+            "on_time_delivery_rate",
+            "supplier_count"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "supplier",
+            "vendor",
+            "procurement",
+            "purchase",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Supplier",
+            "Vendor",
+            "Procurement Partner"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Compare suppliers based on purchase value and delivery performance to evaluate procurement partners."
+    },
+    {
+        "id": "c011",
+        "question": "Which vendors deliver the best value?",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Purchasing",
+        "primary_measure": "purchase_amount",
+        "primary_dimension": "supplier",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_purchase_value",
+            "on_time_delivery_rate",
+            "supplier_count"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "supplier",
+            "vendor",
+            "procurement",
+            "purchase",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Supplier",
+            "Vendor",
+            "Procurement Partner"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Compare suppliers based on purchase value and delivery performance to evaluate procurement partners."
+    },
+    {
+        "id": "c012",
+        "question": "Supplier contribution analysis",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Purchasing",
+        "primary_measure": "purchase_amount",
+        "primary_dimension": "supplier",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_purchase_value",
+            "on_time_delivery_rate",
+            "supplier_count"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "supplier",
+            "vendor",
+            "procurement",
+            "purchase",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Supplier",
+            "Vendor",
+            "Procurement Partner"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Compare suppliers based on purchase value and delivery performance to evaluate procurement partners."
+    },
+    {
+        "id": "c013",
+        "question": "Best performing suppliers",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Purchasing",
+        "primary_measure": "purchase_amount",
+        "primary_dimension": "supplier",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_purchase_value",
+            "on_time_delivery_rate",
+            "supplier_count"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "supplier",
+            "vendor",
+            "procurement",
+            "purchase",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Supplier",
+            "Vendor",
+            "Procurement Partner"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Compare suppliers based on purchase value and delivery performance to evaluate procurement partners."
+    },
+    {
+        "id": "c014",
+        "question": "Procurement partner comparison",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Purchasing",
+        "primary_measure": "purchase_amount",
+        "primary_dimension": "supplier",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_purchase_value",
+            "on_time_delivery_rate",
+            "supplier_count"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "supplier",
+            "vendor",
+            "procurement",
+            "purchase",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Supplier",
+            "Vendor",
+            "Procurement Partner"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Compare suppliers based on purchase value and delivery performance to evaluate procurement partners."
+    },
+    {
+        "id": "c015",
+        "question": "Branch performance leaderboard",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Operations",
+        "primary_measure": "revenue",
+        "primary_dimension": "branch",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "branch_count",
+            "average_revenue_per_branch"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "branch",
+            "office",
+            "business_unit",
+            "location",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Branch",
+            "Business Unit",
+            "Office",
+            "Location"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Compare revenue and performance across branches or business units to identify high and low performing locations."
+    },
+    {
+        "id": "c016",
+        "question": "Which office generates the most revenue?",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Operations",
+        "primary_measure": "revenue",
+        "primary_dimension": "branch",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "branch_count",
+            "average_revenue_per_branch"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "branch",
+            "office",
+            "business_unit",
+            "location",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Branch",
+            "Business Unit",
+            "Office",
+            "Location"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Compare revenue and performance across branches or business units to identify high and low performing locations."
+    },
+    {
+        "id": "c017",
+        "question": "Business unit revenue comparison",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Operations",
+        "primary_measure": "revenue",
+        "primary_dimension": "branch",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "branch_count",
+            "average_revenue_per_branch"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "branch",
+            "office",
+            "business_unit",
+            "location",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Branch",
+            "Business Unit",
+            "Office",
+            "Location"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Compare revenue and performance across branches or business units to identify high and low performing locations."
+    },
+    {
+        "id": "c018",
+        "question": "Top performing branches",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Operations",
+        "primary_measure": "revenue",
+        "primary_dimension": "branch",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "branch_count",
+            "average_revenue_per_branch"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "branch",
+            "office",
+            "business_unit",
+            "location",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Branch",
+            "Business Unit",
+            "Office",
+            "Location"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Compare revenue and performance across branches or business units to identify high and low performing locations."
+    },
+    {
+        "id": "c019",
+        "question": "Location-wise performance insights",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Operations",
+        "primary_measure": "revenue",
+        "primary_dimension": "branch",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "branch_count",
+            "average_revenue_per_branch"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "branch",
+            "office",
+            "business_unit",
+            "location",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Branch",
+            "Business Unit",
+            "Office",
+            "Location"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Compare revenue and performance across branches or business units to identify high and low performing locations."
+    },
+    {
+        "id": "c020",
+        "question": "Branch contribution analysis",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Operations",
+        "primary_measure": "revenue",
+        "primary_dimension": "branch",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "branch_count",
+            "average_revenue_per_branch"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "branch",
+            "office",
+            "business_unit",
+            "location",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Branch",
+            "Business Unit",
+            "Office",
+            "Location"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Compare revenue and performance across branches or business units to identify high and low performing locations."
+    },
+    {
+        "id": "c021",
+        "question": "Best performing business units",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Operations",
+        "primary_measure": "revenue",
+        "primary_dimension": "branch",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "branch_count",
+            "average_revenue_per_branch"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "branch",
+            "office",
+            "business_unit",
+            "location",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Branch",
+            "Business Unit",
+            "Office",
+            "Location"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Compare revenue and performance across branches or business units to identify high and low performing locations."
+    },
+    {
+        "id": "c022",
+        "question": "Warehouse stock leaderboard",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Warehouse",
+        "primary_measure": "inventory_value",
+        "primary_dimension": "warehouse",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_stock_value",
+            "warehouse_count",
+            "stock_turnover_rate"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "warehouse",
+            "store",
+            "inventory_hub",
+            "stock",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Warehouse",
+            "Store",
+            "Inventory Hub"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Analyze inventory value and stock distribution across warehouses or inventory hubs."
+    },
+    {
+        "id": "c023",
+        "question": "Which store holds the most inventory?",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Warehouse",
+        "primary_measure": "inventory_value",
+        "primary_dimension": "warehouse",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_stock_value",
+            "warehouse_count",
+            "stock_turnover_rate"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "warehouse",
+            "store",
+            "inventory_hub",
+            "stock",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Warehouse",
+            "Store",
+            "Inventory Hub"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Analyze inventory value and stock distribution across warehouses or inventory hubs."
+    },
+    {
+        "id": "c024",
+        "question": "Inventory hub comparison",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Warehouse",
+        "primary_measure": "inventory_value",
+        "primary_dimension": "warehouse",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_stock_value",
+            "warehouse_count",
+            "stock_turnover_rate"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "warehouse",
+            "store",
+            "inventory_hub",
+            "stock",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Warehouse",
+            "Store",
+            "Inventory Hub"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Analyze inventory value and stock distribution across warehouses or inventory hubs."
+    },
+    {
+        "id": "c025",
+        "question": "Top warehouses by stock value",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Warehouse",
+        "primary_measure": "inventory_value",
+        "primary_dimension": "warehouse",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_stock_value",
+            "warehouse_count",
+            "stock_turnover_rate"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "warehouse",
+            "store",
+            "inventory_hub",
+            "stock",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Warehouse",
+            "Store",
+            "Inventory Hub"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Analyze inventory value and stock distribution across warehouses or inventory hubs."
+    },
+    {
+        "id": "c026",
+        "question": "Warehouse contribution analysis",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Warehouse",
+        "primary_measure": "inventory_value",
+        "primary_dimension": "warehouse",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_stock_value",
+            "warehouse_count",
+            "stock_turnover_rate"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "warehouse",
+            "store",
+            "inventory_hub",
+            "stock",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Warehouse",
+            "Store",
+            "Inventory Hub"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Analyze inventory value and stock distribution across warehouses or inventory hubs."
+    },
+    {
+        "id": "c027",
+        "question": "Store-wise stock insights",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Warehouse",
+        "primary_measure": "inventory_value",
+        "primary_dimension": "warehouse",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_stock_value",
+            "warehouse_count",
+            "stock_turnover_rate"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "warehouse",
+            "store",
+            "inventory_hub",
+            "stock",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Warehouse",
+            "Store",
+            "Inventory Hub"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Analyze inventory value and stock distribution across warehouses or inventory hubs."
+    },
+    {
+        "id": "c028",
+        "question": "Best performing warehouses",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Warehouse",
+        "primary_measure": "inventory_value",
+        "primary_dimension": "warehouse",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_stock_value",
+            "warehouse_count",
+            "stock_turnover_rate"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "warehouse",
+            "store",
+            "inventory_hub",
+            "stock",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Warehouse",
+            "Store",
+            "Inventory Hub"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Analyze inventory value and stock distribution across warehouses or inventory hubs."
+    },
+    {
+        "id": "c029",
+        "question": "Regional sales leaderboard",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Sales",
+        "primary_measure": "revenue",
+        "primary_dimension": "region",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "region_count",
+            "average_revenue_per_region"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "region",
+            "territory",
+            "sales",
+            "geography",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Region",
+            "Territory",
+            "Location"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Compare sales performance across regions to identify strong and weak geographic markets."
+    },
+    {
+        "id": "c030",
+        "question": "Which territory generates the most revenue?",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Sales",
+        "primary_measure": "revenue",
+        "primary_dimension": "region",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "region_count",
+            "average_revenue_per_region"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "region",
+            "territory",
+            "sales",
+            "geography",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Region",
+            "Territory",
+            "Location"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Compare sales performance across regions to identify strong and weak geographic markets."
+    },
+    {
+        "id": "c031",
+        "question": "Top performing regions",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Sales",
+        "primary_measure": "revenue",
+        "primary_dimension": "region",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "region_count",
+            "average_revenue_per_region"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "region",
+            "territory",
+            "sales",
+            "geography",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Region",
+            "Territory",
+            "Location"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Compare sales performance across regions to identify strong and weak geographic markets."
+    },
+    {
+        "id": "c032",
+        "question": "Territory-wise sales insights",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Sales",
+        "primary_measure": "revenue",
+        "primary_dimension": "region",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "region_count",
+            "average_revenue_per_region"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "region",
+            "territory",
+            "sales",
+            "geography",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Region",
+            "Territory",
+            "Location"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Compare sales performance across regions to identify strong and weak geographic markets."
+    },
+    {
+        "id": "c033",
+        "question": "Regional contribution analysis",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Sales",
+        "primary_measure": "revenue",
+        "primary_dimension": "region",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "region_count",
+            "average_revenue_per_region"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "region",
+            "territory",
+            "sales",
+            "geography",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Region",
+            "Territory",
+            "Location"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Compare sales performance across regions to identify strong and weak geographic markets."
+    },
+    {
+        "id": "c034",
+        "question": "Best performing sales territories",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Sales",
+        "primary_measure": "revenue",
+        "primary_dimension": "region",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "region_count",
+            "average_revenue_per_region"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "region",
+            "territory",
+            "sales",
+            "geography",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Region",
+            "Territory",
+            "Location"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Compare sales performance across regions to identify strong and weak geographic markets."
+    },
+    {
+        "id": "c035",
+        "question": "Geography-wise revenue comparison",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Sales",
+        "primary_measure": "revenue",
+        "primary_dimension": "region",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "region_count",
+            "average_revenue_per_region"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "region",
+            "territory",
+            "sales",
+            "geography",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Region",
+            "Territory",
+            "Location"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Compare sales performance across regions to identify strong and weak geographic markets."
+    },
+    {
+        "id": "c036",
+        "question": "Sales rep leaderboard",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "salesperson",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_sales",
+            "deal_count",
+            "average_deal_size"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "salesperson",
+            "sales_rep",
+            "performance",
+            "sales",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Salesperson",
+            "Sales Rep",
+            "Sales Executive"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Compare sales performance across salespersons or sales representatives to identify top performers."
+    },
+    {
+        "id": "c037",
+        "question": "Which salesperson closed the most deals?",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "salesperson",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_sales",
+            "deal_count",
+            "average_deal_size"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "salesperson",
+            "sales_rep",
+            "performance",
+            "sales",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Salesperson",
+            "Sales Rep",
+            "Sales Executive"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Compare sales performance across salespersons or sales representatives to identify top performers."
+    },
+    {
+        "id": "c038",
+        "question": "Top performing sales executives",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "salesperson",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_sales",
+            "deal_count",
+            "average_deal_size"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "salesperson",
+            "sales_rep",
+            "performance",
+            "sales",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Salesperson",
+            "Sales Rep",
+            "Sales Executive"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Compare sales performance across salespersons or sales representatives to identify top performers."
+    },
+    {
+        "id": "c039",
+        "question": "Salesperson contribution analysis",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "salesperson",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_sales",
+            "deal_count",
+            "average_deal_size"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "salesperson",
+            "sales_rep",
+            "performance",
+            "sales",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Salesperson",
+            "Sales Rep",
+            "Sales Executive"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Compare sales performance across salespersons or sales representatives to identify top performers."
+    },
+    {
+        "id": "c040",
+        "question": "Best performing sales reps",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "salesperson",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_sales",
+            "deal_count",
+            "average_deal_size"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "salesperson",
+            "sales_rep",
+            "performance",
+            "sales",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Salesperson",
+            "Sales Rep",
+            "Sales Executive"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Compare sales performance across salespersons or sales representatives to identify top performers."
+    },
+    {
+        "id": "c041",
+        "question": "Sales team performance insights",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "salesperson",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_sales",
+            "deal_count",
+            "average_deal_size"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "salesperson",
+            "sales_rep",
+            "performance",
+            "sales",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Salesperson",
+            "Sales Rep",
+            "Sales Executive"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Compare sales performance across salespersons or sales representatives to identify top performers."
+    },
+    {
+        "id": "c042",
+        "question": "Rep-wise revenue comparison",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Sales",
+        "primary_measure": "sales_amount",
+        "primary_dimension": "salesperson",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_sales",
+            "deal_count",
+            "average_deal_size"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "salesperson",
+            "sales_rep",
+            "performance",
+            "sales",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Salesperson",
+            "Sales Rep",
+            "Sales Executive"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Compare sales performance across salespersons or sales representatives to identify top performers."
+    },
+    {
+        "id": "c043",
+        "question": "Product category leaderboard",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Sales",
+        "primary_measure": "revenue",
+        "primary_dimension": "product_category",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "category_count",
+            "units_sold"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "product",
+            "category",
+            "product_line",
+            "sales",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Product Category",
+            "Category",
+            "Product Line"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Compare revenue and sales performance across product categories to identify top-selling categories."
+    },
+    {
+        "id": "c044",
+        "question": "Which category sells the most?",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Sales",
+        "primary_measure": "revenue",
+        "primary_dimension": "product_category",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "category_count",
+            "units_sold"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "product",
+            "category",
+            "product_line",
+            "sales",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Product Category",
+            "Category",
+            "Product Line"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Compare revenue and sales performance across product categories to identify top-selling categories."
+    },
+    {
+        "id": "c045",
+        "question": "Top performing product categories",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Sales",
+        "primary_measure": "revenue",
+        "primary_dimension": "product_category",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "category_count",
+            "units_sold"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "product",
+            "category",
+            "product_line",
+            "sales",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Product Category",
+            "Category",
+            "Product Line"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Compare revenue and sales performance across product categories to identify top-selling categories."
+    },
+    {
+        "id": "c046",
+        "question": "Category contribution analysis",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Sales",
+        "primary_measure": "revenue",
+        "primary_dimension": "product_category",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "category_count",
+            "units_sold"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "product",
+            "category",
+            "product_line",
+            "sales",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Product Category",
+            "Category",
+            "Product Line"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Compare revenue and sales performance across product categories to identify top-selling categories."
+    },
+    {
+        "id": "c047",
+        "question": "Best selling product lines",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Sales",
+        "primary_measure": "revenue",
+        "primary_dimension": "product_category",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "category_count",
+            "units_sold"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "product",
+            "category",
+            "product_line",
+            "sales",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Product Category",
+            "Category",
+            "Product Line"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Compare revenue and sales performance across product categories to identify top-selling categories."
+    },
+    {
+        "id": "c048",
+        "question": "Product line performance insights",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Sales",
+        "primary_measure": "revenue",
+        "primary_dimension": "product_category",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "category_count",
+            "units_sold"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "product",
+            "category",
+            "product_line",
+            "sales",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Product Category",
+            "Category",
+            "Product Line"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Compare revenue and sales performance across product categories to identify top-selling categories."
+    },
+    {
+        "id": "c049",
+        "question": "Category-wise revenue comparison",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Sales",
+        "primary_measure": "revenue",
+        "primary_dimension": "product_category",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "category_count",
+            "units_sold"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "product",
+            "category",
+            "product_line",
+            "sales",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Product Category",
+            "Category",
+            "Product Line"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Compare revenue and sales performance across product categories to identify top-selling categories."
+    },
+    {
+        "id": "c050",
+        "question": "Company performance leaderboard",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Finance",
+        "primary_measure": "revenue",
+        "primary_dimension": "company",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "net_profit",
+            "growth_rate"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "company",
+            "organization",
+            "business",
+            "performance",
+            "finance",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Company",
+            "Organization",
+            "Business"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Overview of overall company or organizational performance including revenue, profit, and growth trends."
+    },
+    {
+        "id": "c051",
+        "question": "Organization-wise performance insights",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Finance",
+        "primary_measure": "revenue",
+        "primary_dimension": "company",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "net_profit",
+            "growth_rate"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "company",
+            "organization",
+            "business",
+            "performance",
+            "finance",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Company",
+            "Organization",
+            "Business"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Overview of overall company or organizational performance including revenue, profit, and growth trends."
+    },
+    {
+        "id": "c052",
+        "question": "Overall business performance comparison",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Finance",
+        "primary_measure": "revenue",
+        "primary_dimension": "company",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "net_profit",
+            "growth_rate"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "company",
+            "organization",
+            "business",
+            "performance",
+            "finance",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Company",
+            "Organization",
+            "Business"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Overview of overall company or organizational performance including revenue, profit, and growth trends."
+    },
+    {
+        "id": "c053",
+        "question": "Company growth and profit analysis",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Finance",
+        "primary_measure": "revenue",
+        "primary_dimension": "company",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "net_profit",
+            "growth_rate"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "company",
+            "organization",
+            "business",
+            "performance",
+            "finance",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Company",
+            "Organization",
+            "Business"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Overview of overall company or organizational performance including revenue, profit, and growth trends."
+    },
+    {
+        "id": "c054",
+        "question": "Best performing companies",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Finance",
+        "primary_measure": "revenue",
+        "primary_dimension": "company",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "net_profit",
+            "growth_rate"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "company",
+            "organization",
+            "business",
+            "performance",
+            "finance",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Company",
+            "Organization",
+            "Business"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Overview of overall company or organizational performance including revenue, profit, and growth trends."
+    },
+    {
+        "id": "c055",
+        "question": "Business performance overview",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Finance",
+        "primary_measure": "revenue",
+        "primary_dimension": "company",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "net_profit",
+            "growth_rate"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "company",
+            "organization",
+            "business",
+            "performance",
+            "finance",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Company",
+            "Organization",
+            "Business"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Overview of overall company or organizational performance including revenue, profit, and growth trends."
+    },
+    {
+        "id": "c056",
+        "question": "Company contribution analysis",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Finance",
+        "primary_measure": "revenue",
+        "primary_dimension": "company",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_revenue",
+            "net_profit",
+            "growth_rate"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "company",
+            "organization",
+            "business",
+            "performance",
+            "finance",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Company",
+            "Organization",
+            "Business"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Overview of overall company or organizational performance including revenue, profit, and growth trends."
+    },
+    {
+        "id": "c057",
+        "question": "Inventory stock leaderboard",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Inventory",
+        "primary_measure": "stock_quantity",
+        "primary_dimension": "product",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_stock_quantity",
+            "stock_value",
+            "reorder_count"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "inventory",
+            "stock",
+            "product",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Inventory",
+            "Stock",
+            "Product"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Compare stock quantities and inventory levels across products to identify overstock and reorder needs."
+    },
+    {
+        "id": "c058",
+        "question": "Which products hold the most stock?",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Inventory",
+        "primary_measure": "stock_quantity",
+        "primary_dimension": "product",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_stock_quantity",
+            "stock_value",
+            "reorder_count"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "inventory",
+            "stock",
+            "product",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Inventory",
+            "Stock",
+            "Product"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Compare stock quantities and inventory levels across products to identify overstock and reorder needs."
+    },
+    {
+        "id": "c059",
+        "question": "Product-wise stock comparison",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Inventory",
+        "primary_measure": "stock_quantity",
+        "primary_dimension": "product",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_stock_quantity",
+            "stock_value",
+            "reorder_count"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "inventory",
+            "stock",
+            "product",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Inventory",
+            "Stock",
+            "Product"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Compare stock quantities and inventory levels across products to identify overstock and reorder needs."
+    },
+    {
+        "id": "c060",
+        "question": "Stock contribution analysis",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Inventory",
+        "primary_measure": "stock_quantity",
+        "primary_dimension": "product",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_stock_quantity",
+            "stock_value",
+            "reorder_count"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "inventory",
+            "stock",
+            "product",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Inventory",
+            "Stock",
+            "Product"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Compare stock quantities and inventory levels across products to identify overstock and reorder needs."
+    },
+    {
+        "id": "c061",
+        "question": "Best stocked products",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Inventory",
+        "primary_measure": "stock_quantity",
+        "primary_dimension": "product",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_stock_quantity",
+            "stock_value",
+            "reorder_count"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "inventory",
+            "stock",
+            "product",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Inventory",
+            "Stock",
+            "Product"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Compare stock quantities and inventory levels across products to identify overstock and reorder needs."
+    },
+    {
+        "id": "c062",
+        "question": "Inventory level insights",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Inventory",
+        "primary_measure": "stock_quantity",
+        "primary_dimension": "product",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_stock_quantity",
+            "stock_value",
+            "reorder_count"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "inventory",
+            "stock",
+            "product",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Inventory",
+            "Stock",
+            "Product"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Compare stock quantities and inventory levels across products to identify overstock and reorder needs."
+    },
+    {
+        "id": "c063",
+        "question": "Top products by stock quantity",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Inventory",
+        "primary_measure": "stock_quantity",
+        "primary_dimension": "product",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_stock_quantity",
+            "stock_value",
+            "reorder_count"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "inventory",
+            "stock",
+            "product",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Inventory",
+            "Stock",
+            "Product"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Compare stock quantities and inventory levels across products to identify overstock and reorder needs."
+    },
+    {
+        "id": "c064",
+        "question": "Payment method leaderboard",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Payments",
+        "primary_measure": "payment_amount",
+        "primary_dimension": "payment_method",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_payments",
+            "payment_count",
+            "average_payment_value"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "payment",
+            "transaction",
+            "receipt",
+            "finance",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Payment",
+            "Transaction",
+            "Receipt"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Analyze payment transactions and trends across different payment methods."
+    },
+    {
+        "id": "c065",
+        "question": "Which payment mode is most preferred?",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Payments",
+        "primary_measure": "payment_amount",
+        "primary_dimension": "payment_method",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_payments",
+            "payment_count",
+            "average_payment_value"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "payment",
+            "transaction",
+            "receipt",
+            "finance",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Payment",
+            "Transaction",
+            "Receipt"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Analyze payment transactions and trends across different payment methods."
+    },
+    {
+        "id": "c066",
+        "question": "Transaction volume comparison",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Payments",
+        "primary_measure": "payment_amount",
+        "primary_dimension": "payment_method",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_payments",
+            "payment_count",
+            "average_payment_value"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "payment",
+            "transaction",
+            "receipt",
+            "finance",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Payment",
+            "Transaction",
+            "Receipt"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Analyze payment transactions and trends across different payment methods."
+    },
+    {
+        "id": "c067",
+        "question": "Payment contribution analysis",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Payments",
+        "primary_measure": "payment_amount",
+        "primary_dimension": "payment_method",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_payments",
+            "payment_count",
+            "average_payment_value"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "payment",
+            "transaction",
+            "receipt",
+            "finance",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Payment",
+            "Transaction",
+            "Receipt"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Analyze payment transactions and trends across different payment methods."
+    },
+    {
+        "id": "c068",
+        "question": "Best performing payment channels",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Payments",
+        "primary_measure": "payment_amount",
+        "primary_dimension": "payment_method",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_payments",
+            "payment_count",
+            "average_payment_value"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "payment",
+            "transaction",
+            "receipt",
+            "finance",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Payment",
+            "Transaction",
+            "Receipt"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Analyze payment transactions and trends across different payment methods."
+    },
+    {
+        "id": "c069",
+        "question": "Payment trend insights",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Payments",
+        "primary_measure": "payment_amount",
+        "primary_dimension": "payment_method",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_payments",
+            "payment_count",
+            "average_payment_value"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "payment",
+            "transaction",
+            "receipt",
+            "finance",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Payment",
+            "Transaction",
+            "Receipt"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Analyze payment transactions and trends across different payment methods."
+    },
+    {
+        "id": "c070",
+        "question": "Receipt-wise payment comparison",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Payments",
+        "primary_measure": "payment_amount",
+        "primary_dimension": "payment_method",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_payments",
+            "payment_count",
+            "average_payment_value"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "payment",
+            "transaction",
+            "receipt",
+            "finance",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Payment",
+            "Transaction",
+            "Receipt"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Analyze payment transactions and trends across different payment methods."
+    },
+    {
+        "id": "c071",
+        "question": "Collections leaderboard",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Collections",
+        "primary_measure": "collected_amount",
+        "primary_dimension": "customer",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_collected",
+            "collection_efficiency",
+            "outstanding_balance"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "collections",
+            "receipts",
+            "customer",
+            "finance",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Collections",
+            "Receipts"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Analyze collection performance and receipts from customers to track collection efficiency."
+    },
+    {
+        "id": "c072",
+        "question": "Which customers have the highest receipts?",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Collections",
+        "primary_measure": "collected_amount",
+        "primary_dimension": "customer",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_collected",
+            "collection_efficiency",
+            "outstanding_balance"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "collections",
+            "receipts",
+            "customer",
+            "finance",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Collections",
+            "Receipts"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Analyze collection performance and receipts from customers to track collection efficiency."
+    },
+    {
+        "id": "c073",
+        "question": "Collection contribution analysis",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Collections",
+        "primary_measure": "collected_amount",
+        "primary_dimension": "customer",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_collected",
+            "collection_efficiency",
+            "outstanding_balance"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "collections",
+            "receipts",
+            "customer",
+            "finance",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Collections",
+            "Receipts"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Analyze collection performance and receipts from customers to track collection efficiency."
+    },
+    {
+        "id": "c074",
+        "question": "Best performing collection accounts",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Collections",
+        "primary_measure": "collected_amount",
+        "primary_dimension": "customer",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_collected",
+            "collection_efficiency",
+            "outstanding_balance"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "collections",
+            "receipts",
+            "customer",
+            "finance",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Collections",
+            "Receipts"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Analyze collection performance and receipts from customers to track collection efficiency."
+    },
+    {
+        "id": "c075",
+        "question": "Customer-wise receipt insights",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Collections",
+        "primary_measure": "collected_amount",
+        "primary_dimension": "customer",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_collected",
+            "collection_efficiency",
+            "outstanding_balance"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "collections",
+            "receipts",
+            "customer",
+            "finance",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Collections",
+            "Receipts"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Analyze collection performance and receipts from customers to track collection efficiency."
+    },
+    {
+        "id": "c076",
+        "question": "Collection efficiency comparison",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Collections",
+        "primary_measure": "collected_amount",
+        "primary_dimension": "customer",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_collected",
+            "collection_efficiency",
+            "outstanding_balance"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "collections",
+            "receipts",
+            "customer",
+            "finance",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Collections",
+            "Receipts"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Analyze collection performance and receipts from customers to track collection efficiency."
+    },
+    {
+        "id": "c077",
+        "question": "Receivables leaderboard",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Accounts Receivable",
+        "primary_measure": "receivable_amount",
+        "primary_dimension": "customer",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_receivables",
+            "overdue_amount",
+            "average_days_outstanding"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "receivables",
+            "outstanding",
+            "invoice",
+            "customer",
+            "finance",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Receivables",
+            "Outstanding",
+            "Invoice"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Analyze outstanding receivables across customers to monitor overdue balances and cash flow risk."
+    },
+    {
+        "id": "c078",
+        "question": "Which customers have the highest outstanding invoices?",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Accounts Receivable",
+        "primary_measure": "receivable_amount",
+        "primary_dimension": "customer",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_receivables",
+            "overdue_amount",
+            "average_days_outstanding"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "receivables",
+            "outstanding",
+            "invoice",
+            "customer",
+            "finance",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Receivables",
+            "Outstanding",
+            "Invoice"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Analyze outstanding receivables across customers to monitor overdue balances and cash flow risk."
+    },
+    {
+        "id": "c079",
+        "question": "Outstanding balance insights",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Accounts Receivable",
+        "primary_measure": "receivable_amount",
+        "primary_dimension": "customer",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_receivables",
+            "overdue_amount",
+            "average_days_outstanding"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "receivables",
+            "outstanding",
+            "invoice",
+            "customer",
+            "finance",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Receivables",
+            "Outstanding",
+            "Invoice"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Analyze outstanding receivables across customers to monitor overdue balances and cash flow risk."
+    },
+    {
+        "id": "c080",
+        "question": "Receivable contribution analysis",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Accounts Receivable",
+        "primary_measure": "receivable_amount",
+        "primary_dimension": "customer",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_receivables",
+            "overdue_amount",
+            "average_days_outstanding"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "receivables",
+            "outstanding",
+            "invoice",
+            "customer",
+            "finance",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Receivables",
+            "Outstanding",
+            "Invoice"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Analyze outstanding receivables across customers to monitor overdue balances and cash flow risk."
+    },
+    {
+        "id": "c081",
+        "question": "Customer-wise receivable comparison",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Accounts Receivable",
+        "primary_measure": "receivable_amount",
+        "primary_dimension": "customer",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_receivables",
+            "overdue_amount",
+            "average_days_outstanding"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "receivables",
+            "outstanding",
+            "invoice",
+            "customer",
+            "finance",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Receivables",
+            "Outstanding",
+            "Invoice"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Analyze outstanding receivables across customers to monitor overdue balances and cash flow risk."
+    },
+    {
+        "id": "c082",
+        "question": "Accounts receivable overview",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Accounts Receivable",
+        "primary_measure": "receivable_amount",
+        "primary_dimension": "customer",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_receivables",
+            "overdue_amount",
+            "average_days_outstanding"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "receivables",
+            "outstanding",
+            "invoice",
+            "customer",
+            "finance",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Receivables",
+            "Outstanding",
+            "Invoice"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Analyze outstanding receivables across customers to monitor overdue balances and cash flow risk."
+    },
+    {
+        "id": "c083",
+        "question": "Payables leaderboard",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Accounts Payable",
+        "primary_measure": "payable_amount",
+        "primary_dimension": "supplier",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_payables",
+            "overdue_payables",
+            "average_days_payable"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "payables",
+            "outstanding",
+            "bill",
+            "supplier",
+            "finance",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Payables",
+            "Outstanding",
+            "Bill"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Analyze outstanding payables across suppliers to monitor overdue obligations and cash outflow planning."
+    },
+    {
+        "id": "c084",
+        "question": "Which suppliers have the highest outstanding bills?",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Accounts Payable",
+        "primary_measure": "payable_amount",
+        "primary_dimension": "supplier",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_payables",
+            "overdue_payables",
+            "average_days_payable"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "payables",
+            "outstanding",
+            "bill",
+            "supplier",
+            "finance",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Payables",
+            "Outstanding",
+            "Bill"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Analyze outstanding payables across suppliers to monitor overdue obligations and cash outflow planning."
+    },
+    {
+        "id": "c085",
+        "question": "Outstanding payable insights",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Accounts Payable",
+        "primary_measure": "payable_amount",
+        "primary_dimension": "supplier",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_payables",
+            "overdue_payables",
+            "average_days_payable"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "payables",
+            "outstanding",
+            "bill",
+            "supplier",
+            "finance",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Payables",
+            "Outstanding",
+            "Bill"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Analyze outstanding payables across suppliers to monitor overdue obligations and cash outflow planning."
+    },
+    {
+        "id": "c086",
+        "question": "Payable contribution analysis",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Accounts Payable",
+        "primary_measure": "payable_amount",
+        "primary_dimension": "supplier",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_payables",
+            "overdue_payables",
+            "average_days_payable"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "payables",
+            "outstanding",
+            "bill",
+            "supplier",
+            "finance",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Payables",
+            "Outstanding",
+            "Bill"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Analyze outstanding payables across suppliers to monitor overdue obligations and cash outflow planning."
+    },
+    {
+        "id": "c087",
+        "question": "Supplier-wise payable comparison",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Accounts Payable",
+        "primary_measure": "payable_amount",
+        "primary_dimension": "supplier",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_payables",
+            "overdue_payables",
+            "average_days_payable"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "payables",
+            "outstanding",
+            "bill",
+            "supplier",
+            "finance",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Payables",
+            "Outstanding",
+            "Bill"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Analyze outstanding payables across suppliers to monitor overdue obligations and cash outflow planning."
+    },
+    {
+        "id": "c088",
+        "question": "Accounts payable overview",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Accounts Payable",
+        "primary_measure": "payable_amount",
+        "primary_dimension": "supplier",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_payables",
+            "overdue_payables",
+            "average_days_payable"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "payables",
+            "outstanding",
+            "bill",
+            "supplier",
+            "finance",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Payables",
+            "Outstanding",
+            "Bill"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Analyze outstanding payables across suppliers to monitor overdue obligations and cash outflow planning."
+    },
+    {
+        "id": "c089",
+        "question": "Tax liability leaderboard",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Taxation",
+        "primary_measure": "tax_amount",
+        "primary_dimension": "tax_type",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_tax",
+            "tax_rate",
+            "tax_liability"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "tax",
+            "taxation",
+            "compliance",
+            "finance",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Tax",
+            "Levy",
+            "Duty"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Compare tax amounts and liabilities across different tax types to support compliance reporting."
+    },
+    {
+        "id": "c090",
+        "question": "Which tax type contributes the most revenue?",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Taxation",
+        "primary_measure": "tax_amount",
+        "primary_dimension": "tax_type",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_tax",
+            "tax_rate",
+            "tax_liability"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "tax",
+            "taxation",
+            "compliance",
+            "finance",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Tax",
+            "Levy",
+            "Duty"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Compare tax amounts and liabilities across different tax types to support compliance reporting."
+    },
+    {
+        "id": "c091",
+        "question": "Tax contribution analysis",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Taxation",
+        "primary_measure": "tax_amount",
+        "primary_dimension": "tax_type",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_tax",
+            "tax_rate",
+            "tax_liability"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "tax",
+            "taxation",
+            "compliance",
+            "finance",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Tax",
+            "Levy",
+            "Duty"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Compare tax amounts and liabilities across different tax types to support compliance reporting."
+    },
+    {
+        "id": "c092",
+        "question": "Tax rate comparison across categories",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Taxation",
+        "primary_measure": "tax_amount",
+        "primary_dimension": "tax_type",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_tax",
+            "tax_rate",
+            "tax_liability"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "tax",
+            "taxation",
+            "compliance",
+            "finance",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Tax",
+            "Levy",
+            "Duty"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Compare tax amounts and liabilities across different tax types to support compliance reporting."
+    },
+    {
+        "id": "c093",
+        "question": "Best tax-performing categories",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Taxation",
+        "primary_measure": "tax_amount",
+        "primary_dimension": "tax_type",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_tax",
+            "tax_rate",
+            "tax_liability"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "tax",
+            "taxation",
+            "compliance",
+            "finance",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Tax",
+            "Levy",
+            "Duty"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Compare tax amounts and liabilities across different tax types to support compliance reporting."
+    },
+    {
+        "id": "c094",
+        "question": "Tax insights dashboard",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Taxation",
+        "primary_measure": "tax_amount",
+        "primary_dimension": "tax_type",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "total_tax",
+            "tax_rate",
+            "tax_liability"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "tax",
+            "taxation",
+            "compliance",
+            "finance",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Tax",
+            "Levy",
+            "Duty"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Compare tax amounts and liabilities across different tax types to support compliance reporting."
+    },
+    {
+        "id": "c095",
+        "question": "Profitability leaderboard",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Profitability",
+        "primary_measure": "profit_margin",
+        "primary_dimension": "business_unit",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "net_profit",
+            "gross_margin",
+            "profit_growth_rate"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "profitability",
+            "margin",
+            "earnings",
+            "profit",
+            "finance",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Profit",
+            "Margin",
+            "Earnings"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Compare profit margins and profitability across business units or segments to identify the most profitable areas."
+    },
+    {
+        "id": "c096",
+        "question": "Which business unit has the best margin?",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Profitability",
+        "primary_measure": "profit_margin",
+        "primary_dimension": "business_unit",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "net_profit",
+            "gross_margin",
+            "profit_growth_rate"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "profitability",
+            "margin",
+            "earnings",
+            "profit",
+            "finance",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Profit",
+            "Margin",
+            "Earnings"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Compare profit margins and profitability across business units or segments to identify the most profitable areas."
+    },
+    {
+        "id": "c097",
+        "question": "Profit contribution analysis",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Profitability",
+        "primary_measure": "profit_margin",
+        "primary_dimension": "business_unit",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "net_profit",
+            "gross_margin",
+            "profit_growth_rate"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "profitability",
+            "margin",
+            "earnings",
+            "profit",
+            "finance",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Profit",
+            "Margin",
+            "Earnings"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Compare profit margins and profitability across business units or segments to identify the most profitable areas."
+    },
+    {
+        "id": "c098",
+        "question": "Margin comparison across segments",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Profitability",
+        "primary_measure": "profit_margin",
+        "primary_dimension": "business_unit",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "net_profit",
+            "gross_margin",
+            "profit_growth_rate"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "profitability",
+            "margin",
+            "earnings",
+            "profit",
+            "finance",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Profit",
+            "Margin",
+            "Earnings"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Compare profit margins and profitability across business units or segments to identify the most profitable areas."
+    },
+    {
+        "id": "c099",
+        "question": "Best performing profit centers",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Profitability",
+        "primary_measure": "profit_margin",
+        "primary_dimension": "business_unit",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "net_profit",
+            "gross_margin",
+            "profit_growth_rate"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "profitability",
+            "margin",
+            "earnings",
+            "profit",
+            "finance",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Profit",
+            "Margin",
+            "Earnings"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Compare profit margins and profitability across business units or segments to identify the most profitable areas."
+    },
+    {
+        "id": "c100",
+        "question": "Profitability insights dashboard",
+        "intent": "comparison",
+        "dashboard_type": "comparison",
+        "business_domain": "Profitability",
+        "primary_measure": "profit_margin",
+        "primary_dimension": "business_unit",
+        "visualization_candidates": [
+            {
+                "type": "horizontal_bar_chart",
+                "score": 0.95
+            },
+            {
+                "type": "bar_chart",
+                "score": 0.82
+            }
+        ],
+        "secondary_chart": "table",
+        "kpis": [
+            "net_profit",
+            "gross_margin",
+            "profit_growth_rate"
+        ],
+        "layout": "dashboard",
+        "tags": [
+            "profitability",
+            "margin",
+            "earnings",
+            "profit",
+            "finance",
+            "comparison",
+            "dashboard",
+            "analytics"
+        ],
+        "aliases": [
+            "Profit",
+            "Margin",
+            "Earnings"
+        ],
+        "retrieval_confidence": 1.0,
+        "description": "Compare profit margins and profitability across business units or segments to identify the most profitable areas."
+    }
+]
