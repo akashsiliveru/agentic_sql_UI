@@ -701,7 +701,6 @@ function ChartShell({
 }: ChartShellProps) {
   const [selectedRow, setSelectedRow] = useState<ResultRow | null>(null);
   const [selectedRowKey, setSelectedRowKey] = useState<string | null>(null);
-  const [isOverlayTransitioning, setIsOverlayTransitioning] = useState(false);
   const chartFrameRef = useRef<HTMLDivElement | null>(null);
 
   useEffect(() => {
@@ -729,23 +728,6 @@ function ChartShell({
     return () => {
       document.removeEventListener("mousedown", handleDocumentMouseDown);
       document.removeEventListener("keydown", handleDocumentKeyDown);
-    };
-  }, [selectedRow]);
-
-  useEffect(() => {
-    if (!selectedRow) {
-      setIsOverlayTransitioning(false);
-      return;
-    }
-
-    setIsOverlayTransitioning(true);
-
-    const timerId = window.setTimeout(() => {
-      setIsOverlayTransitioning(false);
-    }, 180);
-
-    return () => {
-      window.clearTimeout(timerId);
     };
   }, [selectedRow]);
 
@@ -793,16 +775,11 @@ function ChartShell({
                 {children(handleSelectRow, selectedRowKey)}
               </ResponsiveContainer>
               {selectedRow ? (
-                <div
-                    className={`floating-record-details-shell${
-                        isOverlayTransitioning
-                        ? " floating-record-details-shell--updating"
-                        : ""
-                    }`}
-                    >
-                  <FloatingRecordDetails row={selectedRow} onClose={clearSelection} />
-                </div>
-              ) : null}
+                <FloatingRecordDetails
+                    row={selectedRow}
+                    onClose={clearSelection}
+                />
+                ) : null}
             </div>
           </div>
 

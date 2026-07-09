@@ -1,16 +1,9 @@
-.floating-record-details-shell {
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
-}
-
 
 .floating-record-details {
-  position: absolute;
+  position: fixed;
   pointer-events: auto;
-  top: 24px;
-  right: 24px;
   z-index: 1000;
+  will-change: left, top;
 
   width: 420px;
   max-width: calc(100vw - 48px);
@@ -20,7 +13,7 @@
   flex-direction: column;
 
   background: #ffffff;
-  border: 1px solid rgba(15, 23, 42, 0.08);
+  border: 1px solid rgba(37, 52, 86, 0.08);
   border-radius: 18px;
 
   box-shadow:
@@ -44,6 +37,13 @@
   gap: 16px;
 
   padding: 22px 22px 18px;
+  cursor: grab;
+  user-select: none;
+  touch-action: none;
+}
+
+.floating-record-details--dragging .floating-record-details__header {
+  cursor: grabbing;
 }
 
 .floating-record-details__header-content {
